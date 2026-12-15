@@ -1,0 +1,6 @@
+[
+ {"task_id": "T01", "intent": "把当前文档保存到原来的位置", "mock_terms": ["保存", "文档", "文件"], "mock_category": "Document"},
+ {"task_id": "T05", "intent": "在当前文档里搜索一段文字", "mock_terms": ["查找", "搜索", "文字"], "mock_category": "Editing"},
+ {"task_id": "T07", "intent": "撤销我刚才的修改", "mock_terms": ["撤销", "回退", "修改"], "mock_category": "Editing"},
+ {"task_id": "T08", "intent": "把编辑区分成左右两个视图", "mock_terms": ["拆分", "视图", "左右"], "mock_category": "View"}
+]

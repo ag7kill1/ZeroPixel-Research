@@ -1,0 +1,17 @@
+group,task_id,purpose,prompt_tokens,completion_tokens,cache_hit,cache_miss,provider_ms
+G1,T01,rewrite,70,22,0,70,1306.1
+G0,T01,decide,278,21,0,278,610.1
+G1,T01,decide,269,11,0,269,712.0
+G2,T01,decide,269,11,128,141,746.6
+G1,T05,rewrite,69,22,0,69,1032.3
+G0,T05,decide,295,5,0,295,658.9
+G1,T05,decide,295,5,128,167,673.9
+G2,T05,decide,302,5,0,302,1279.3
+G1,T07,rewrite,67,21,0,67,3126.0
+G0,T07,decide,254,11,0,254,670.5
+G1,T07,decide,248,11,0,248,585.9
+G2,T07,decide,216,11,0,216,1075.5
+G1,T08,rewrite,70,26,0,70,1012.1
+G0,T08,decide,259,15,0,259,604.0
+G1,T08,decide,273,15,0,273,597.1
+G2,T08,decide,273,15,128,145,618.6

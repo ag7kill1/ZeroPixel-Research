@@ -1,0 +1,65 @@
+service=org.kde.kate-2 action_objects=62
+action                                 en  vis chk shortcut       text
+activate_next_pin_document             T   T   F                  打开下一个固定文档
+detach_active_view_doc                 T   T   F                  分离显示活动文档
+file_close                             T   T   F   Ctrl+W         关闭(&C)
+file_close_all                         T   T   F                  关闭所有文档(&E)
+file_close_orphaned                    T   T   F                  关闭孤立文档(&H)
+file_close_other                       T   T   F                  关闭其他文档(&T)
+file_close_window                      T   T   F   Ctrl+Shift+W   关闭窗口(&W)
+file_compare                           T   T   F                  比较
+file_copy_filename                     F   T   F                  复制文件名
+file_copy_filepath                     F   T   F                  复制位置
+file_delete                            F   T   F                  删除
+file_new                               T   T   F   Ctrl+N         新建(&N)
+file_open                              T   T   F   Ctrl+O         打开(&O)…
+file_open_containing_folder            F   T   F                  打开所在文件夹(&O)
+file_properties                        F   T   F                  属性
+file_quit                              T   T   F   Ctrl+Q         退出(&Q)
+file_reload_all                        T   T   F                  重新加载所有文档(&L)
+file_rename                            F   T   F                  重命名...
+file_save_all                          T   T   F   Ctrl+L         保存所有文档(&V)
+git_show_file_history                  T   T   F                  显示文件Git历史
+go_downward_split_view                 T   T   F                  下方拆分视图
+go_left_split_view                     T   T   F                  左侧拆分视图
+go_next_split_view                     F   T   F   F8             下一个拆分视图
+go_prev_split_view                     F   T   F   Shift+F8       上一个拆分视图
+go_right_split_view                    T   T   F                  右侧拆分视图
+go_upward_split_view                   T   T   F                  上方拆分视图
+hamburger_menu                         T   T   F   F10            打开菜单(&M)
+help_plugins_contents                  T   T   F                  插件手册(&P)
+help_welcome_page                      T   T   F                  欢迎页面
+open_kcommand_bar                      T   T   F   Ctrl+Alt+I     查找操作…
+options_configure                      T   T   F   Ctrl+Shift+,   配置 Kate(&C)…
+options_configure_keybinding           T   T   F   Ctrl+Alt+,     配置键盘快捷键(&H)…
+options_configure_toolbars             T   T   F                  配置工具栏(&B)...
+options_show_menubar                   T   T   T   Ctrl+M         显示菜单栏(&M)
+options_show_statusbar                 T   T   T                  显示状态栏(&A)
+pin_active_document                    T   T   F                  固定/取消固定活动文档
+reopen_latest_closed_document          T   T   F                  重新打开最近关闭的文档(&R)
+sessions                               T   T   F                  会话(&I)
+sessions_manage                        T   T   F                  管理会话(&M)...
+sessions_new                           T   T   F                  新建会话(&N)
+sessions_save                          T   T   F                  保存会话(&S)
+sessions_save_as                       T   T   F                  会话另存为(&A)...
+toggle_active_viewspace_scroll_sync    T   T   F                  打开/关闭滚动同步
+view_close_current_space               F   T   F   Ctrl+Shift+R   关闭当前视图(&O)
+view_close_others                      F   T   F                  关闭不活动视图
+view_hide_others                       F   T   F                  隐藏不活动视图
+view_history_back                      T   T   F   Ctrl+1         跳转到上一个位置
+view_history_forward                   T   T   F   Ctrl+Shift+1   跳转到下一个位置
+view_new_view                          T   T   F   Ctrl+Shift+N   新建窗口(&W)
+view_next_tab                          T   T   F   Alt+Right      下一个标签页(&N)
+view_prev_tab                          T   T   F   Alt+Left       上一个标签页(&P)
+view_quick_open                        T   T   F   Ctrl+Alt+O     快速打开(&Q)
+view_split_horiz                       T   T   F   Ctrl+Shift+T   水平拆分(&H)
+view_split_horiz_move_doc              T   T   F                  移动文档到新的水平拆分视图
+view_split_move_down                   T   T   F                  下移拆分线
+view_split_move_left                   T   T   F                  左移拆分线
+view_split_move_right                  T   T   F                  右移拆分线
+view_split_move_up                     T   T   F                  上移拆分线
+view_split_toggle                      F   T   F                  切换方向
+view_split_vert                        T   T   F   Ctrl+Shift+L   垂直拆分(&R)
+view_split_vert_move_doc               T   T   F                  移动文档到新的垂直拆分视图
+viewspace_focus_nav_bar                T   T   F   Ctrl+Shift+.   焦点移至导航栏
+json_written=logs/actions_frozen.json

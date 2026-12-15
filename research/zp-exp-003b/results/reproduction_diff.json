@@ -1,0 +1,69 @@
+{
+ "upstream_head": "7022ab7",
+ "note": "reproduced in a scratch copy; frozen files untouched",
+ "retrieval.csv": {
+  "rows": 108,
+  "repro_rows": 108,
+  "differing_rows": 96,
+  "sample": {
+   "0": {
+    "bytes": [
+     "401087",
+     "401021"
+    ],
+    "cum_bytes": [
+     "401087",
+     "401021"
+    ]
+   },
+   "1": {
+    "bytes": [
+     "401087",
+     "401021"
+    ],
+    "cum_bytes": [
+     "802174",
+     "802042"
+    ]
+   },
+   "2": {
+    "bytes": [
+     "401087",
+     "401021"
+    ],
+    "cum_bytes": [
+     "1203261",
+     "1203063"
+    ]
+   }
+  }
+ },
+ "budget.csv": {
+  "rows": 5,
+  "repro_rows": 5,
+  "differing_rows": 0,
+  "sample": {}
+ },
+ "corrupt.csv": {
+  "rows": 6,
+  "repro_rows": 6,
+  "differing_rows": 0,
+  "sample": {}
+ },
+ "summary_diff": {
+  "r0_total_bytes": [
+   10829349,
+   10827567
+  ],
+  "r1_recall": [
+   0.667,
+   0.667
+  ],
+  "r1_total_bytes": [
+   7852,
+   7852
+  ]
+ },
+ "root_cause": "tree_frozen.json redacted (/home/... -> ~, 19 occurrences) after evaluation; committed CSV no longer matches committed input",
+ "hash_seed_test": "PYTHONHASHSEED 1 vs 2 -> 0 differing rows"
+}

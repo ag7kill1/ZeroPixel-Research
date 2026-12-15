@@ -1,0 +1,40 @@
+{
+ "rule": "settled_total + this_reservation <= cap; each call settles its actual cost",
+ "cap_cny": "5.00",
+ "max_tokens": 64,
+ "history_note": "historical pricing, analysis only; not a valid live quote",
+ "scenarios": [
+  {
+   "label": "configured_ceiling_200k",
+   "ceiling": 200000,
+   "enabled": true,
+   "calls_replayed": 63,
+   "halt": null,
+   "settled_total": "1.262820576",
+   "cap": "5.00"
+  },
+  {
+   "label": "model_context_1M",
+   "ceiling": 1000000,
+   "enabled": true,
+   "calls_replayed": 63,
+   "halt": null,
+   "settled_total": "1.262820576",
+   "cap": "5.00"
+  },
+  {
+   "label": "counterfactual_observed_max_prompt",
+   "ceiling": 42123,
+   "enabled": false,
+   "calls_replayed": 63,
+   "halt": null,
+   "settled_total": "1.262820576",
+   "cap": "5.00"
+  }
+ ],
+ "naive_sum_of_all_reservations": {
+  "200k": "30.2787072",
+  "1M": "151.2387072",
+  "note": "summing every reservation as if spent is NOT the BudgetController rule"
+ }
+}

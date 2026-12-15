@@ -1,0 +1,103 @@
+group,task_id,stage,kind,success,hit1,rank,top1,mem_hit,fallback,verify_fail,bytes,index_bytes,cum_bytes,set
+R0,V01,cold,positive,0,,,:,0,0,,197338,0,197338,dev
+R0,V02,cold,positive,0,,,:,0,0,,197338,0,394676,dev
+R0,V03,cold,positive,0,,,:,0,0,,197338,0,592014,dev
+R0,V04,cold,positive,0,,,:,0,0,,197338,0,789352,dev
+R0,V05,cold,positive,0,,,:,0,0,,197338,0,986690,dev
+R0,V06,cold,positive,0,,,:,0,0,,197338,0,1184028,dev
+R0,V07,reuse,positive,0,,,:,0,0,,197338,0,1381366,dev
+R0,V08,reuse,positive,0,,,:,0,0,,197338,0,1578704,dev
+R0,V09,reuse,positive,0,,,:,0,0,,197338,0,1776042,dev
+R0,V10,reuse,positive,0,,,:,0,0,,197338,0,1973380,dev
+R0,V11,reuse,positive,0,,,:,0,0,,197338,0,2170718,dev
+R0,V12,heldout,positive,0,,,:,0,0,,197338,0,2368056,dev
+R0,V13,heldout,positive,0,,,:,0,0,,197338,0,2565394,dev
+R0,V14,negative,negative,,,,:,0,0,,197338,0,2762732,dev
+R0,V15,negative,negative,,,,:,0,0,,197338,0,2960070,dev
+R0,V16,negative,negative,,,,:,0,0,,197338,0,3157408,dev
+R0,V17,ambiguous,ambiguous,,,,:,0,0,,197338,0,3354746,dev
+R1,V01,cold,positive,0,0,,menu item:文件(F),0,0,,268,0,268,dev
+R1,V02,cold,positive,1,1,1,button:另存为,0,0,,326,0,594,dev
+R1,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,319,0,913,dev
+R1,V04,cold,positive,0,0,,:,0,0,,0,0,913,dev
+R1,V05,cold,positive,1,1,1,button:撤销(U),0,0,,288,0,1201,dev
+R1,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,291,0,1492,dev
+R1,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,284,0,1776,dev
+R1,V08,reuse,positive,0,0,,button:下一个,0,0,,299,0,2075,dev
+R1,V09,reuse,positive,0,0,,combo box:全部,0,0,,286,0,2361,dev
+R1,V10,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+R1,V11,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+R1,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,322,0,2683,dev
+R1,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,268,0,2951,dev
+R1,V14,negative,negative,0,0,,menu item:格式化,0,0,,262,0,3213,dev
+R1,V15,negative,negative,0,0,,button:插入,0,0,,302,0,3515,dev
+R1,V16,negative,negative,1,0,,:,0,0,,0,0,3515,dev
+R1,V17,ambiguous,ambiguous,1,0,3,menu item:复制文件名,0,0,,278,0,3793,dev
+R2,V01,cold,positive,0,0,,menu item:文件(F),0,0,,268,0,268,dev
+R2,V02,cold,positive,1,1,1,button:另存为,0,0,,326,0,594,dev
+R2,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,319,0,913,dev
+R2,V04,cold,positive,0,0,,:,0,0,,0,0,913,dev
+R2,V05,cold,positive,1,1,1,button:撤销(U),0,0,,288,0,1201,dev
+R2,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,291,0,1492,dev
+R2,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,284,0,1776,dev
+R2,V08,reuse,positive,0,0,,button:下一个,0,0,,299,0,2075,dev
+R2,V09,reuse,positive,0,0,,combo box:全部,0,0,,286,0,2361,dev
+R2,V10,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+R2,V11,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+R2,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,322,0,2683,dev
+R2,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,268,0,2951,dev
+R2,V14,negative,negative,0,0,,menu item:格式化,0,0,,262,0,3213,dev
+R2,V15,negative,negative,0,0,,button:插入,0,0,,302,0,3515,dev
+R2,V16,negative,negative,1,0,,:,0,0,,0,0,3515,dev
+R2,V17,ambiguous,ambiguous,1,0,3,menu item:复制文件名,0,0,,278,0,3793,dev
+R3a,V01,cold,positive,0,0,,menu item:文件(F),0,0,,501,233,501,dev
+R3a,V02,cold,positive,1,1,1,button:另存为,0,0,,560,233,1061,dev
+R3a,V03,cold,positive,0,0,,:,0,0,,233,233,1294,dev
+R3a,V04,cold,positive,0,0,,:,0,0,,233,233,1527,dev
+R3a,V05,cold,positive,1,1,1,button:撤销(U),0,0,,519,233,2046,dev
+R3a,V06,cold,positive,0,0,,menu item:新建窗口(W),0,0,,459,233,2505,dev
+R3a,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,522,233,3027,dev
+R3a,V08,reuse,positive,0,0,,button:下一个,0,0,,520,233,3547,dev
+R3a,V09,reuse,positive,0,0,,combo box:全部,0,0,,467,233,4014,dev
+R3a,V10,reuse,positive,0,0,,:,0,0,,233,233,4247,dev
+R3a,V11,reuse,positive,0,0,,:,0,0,,233,233,4480,dev
+R3a,V12,heldout,positive,0,0,,menu item:设置(S),0,0,,500,233,4980,dev
+R3a,V13,heldout,positive,0,0,,menu item:打开(O)…,0,0,,488,233,5468,dev
+R3a,V14,negative,negative,0,0,,check box:,0,0,,537,233,6005,dev
+R3a,V15,negative,negative,0,0,,button:插入,0,0,,517,233,6522,dev
+R3a,V16,negative,negative,1,0,,:,0,0,,233,233,6755,dev
+R3a,V17,ambiguous,ambiguous,1,0,2,menu item:复制文件名,0,0,,545,233,7300,dev
+R3b,V01,cold,positive,0,0,,menu item:文件(F),0,0,,509,241,509,dev
+R3b,V02,cold,positive,1,1,1,button:另存为,0,0,,568,241,1077,dev
+R3b,V03,cold,positive,0,0,,:,0,0,,241,241,1318,dev
+R3b,V04,cold,positive,0,0,,:,0,0,,241,241,1559,dev
+R3b,V05,cold,positive,1,1,1,button:撤销(U),0,0,,527,241,2086,dev
+R3b,V06,cold,positive,0,0,,menu item:新建窗口(W),0,0,,467,241,2553,dev
+R3b,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,530,241,3083,dev
+R3b,V08,reuse,positive,0,0,,button:下一个,0,0,,528,241,3611,dev
+R3b,V09,reuse,positive,0,0,,combo box:全部,0,0,,475,241,4086,dev
+R3b,V10,reuse,positive,0,0,,:,0,0,,241,241,4327,dev
+R3b,V11,reuse,positive,0,0,,:,0,0,,241,241,4568,dev
+R3b,V12,heldout,positive,0,0,,menu item:设置(S),0,0,,508,241,5076,dev
+R3b,V13,heldout,positive,0,0,,menu item:打开(O)…,0,0,,496,241,5572,dev
+R3b,V14,negative,negative,0,0,,check box:,0,0,,545,241,6117,dev
+R3b,V15,negative,negative,0,0,,button:插入,0,0,,525,241,6642,dev
+R3b,V16,negative,negative,1,0,,:,0,0,,241,241,6883,dev
+R3b,V17,ambiguous,ambiguous,1,0,2,menu item:复制文件名,0,0,,553,241,7436,dev
+Oracle,V01,cold,positive,0,0,,menu item:文件(F),0,0,,268,0,268,dev
+Oracle,V02,cold,positive,1,1,1,button:另存为,0,0,,326,0,594,dev
+Oracle,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,319,0,913,dev
+Oracle,V04,cold,positive,0,0,,:,0,0,,0,0,913,dev
+Oracle,V05,cold,positive,1,1,1,button:撤销(U),0,0,,288,0,1201,dev
+Oracle,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,291,0,1492,dev
+Oracle,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,284,0,1776,dev
+Oracle,V08,reuse,positive,0,0,,button:下一个,0,0,,299,0,2075,dev
+Oracle,V09,reuse,positive,0,0,,combo box:全部,0,0,,286,0,2361,dev
+Oracle,V10,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+Oracle,V11,reuse,positive,0,0,,:,0,0,,0,0,2361,dev
+Oracle,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,322,0,2683,dev
+Oracle,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,268,0,2951,dev
+Oracle,V14,negative,negative,0,0,,menu item:格式化,0,0,,262,0,3213,dev
+Oracle,V15,negative,negative,0,0,,button:插入,0,0,,302,0,3515,dev
+Oracle,V16,negative,negative,1,0,,:,0,0,,0,0,3515,dev
+Oracle,V17,ambiguous,ambiguous,1,0,3,menu item:复制文件名,0,0,,278,0,3793,dev

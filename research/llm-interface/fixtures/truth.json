@@ -1,0 +1,15 @@
+{
+  "t1": {
+    "acceptable": [
+      "n1"
+    ]
+  },
+  "t2": {
+    "acceptable": [
+      "n3"
+    ]
+  },
+  "t3": {
+    "acceptable": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "checks_failed": 0,
+ "notes": [],
+ "settled_cny": "0.000655200",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 1,
+ "not_run": 0,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 1,
+ "correct_refusal": 0
+}

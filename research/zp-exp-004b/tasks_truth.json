@@ -1,0 +1,176 @@
+{
+ "N01": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.0.0.1"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.0.0.1",
+    "role": "menu item",
+    "name": "新建窗口(W)"
+   }
+  ]
+ },
+ "N02": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.0.0.1.0.0.0.1.1.6.2",
+   "0.0.0.0.1.0.1.0.0.7.0.5.0.2",
+   "0.0.0.0.1.0.1.0.0.7.0.6.0.2",
+   "0.0.10.0.0.18",
+   "0.0.10.3.0.12.0.1.0.0"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.0.0.1.0.0.0.1.1.6.2",
+    "role": "button",
+    "name": "关闭(C)"
+   },
+   {
+    "path": "0.0.0.0.1.0.1.0.0.7.0.5.0.2",
+    "role": "button",
+    "name": "关闭(C)"
+   },
+   {
+    "path": "0.0.0.0.1.0.1.0.0.7.0.6.0.2",
+    "role": "button",
+    "name": "关闭(C)"
+   },
+   {
+    "path": "0.0.10.0.0.18",
+    "role": "menu item",
+    "name": "关闭(C)"
+   },
+   {
+    "path": "0.0.10.3.0.12.0.1.0.0",
+    "role": "menu item",
+    "name": "关闭(O)"
+   }
+  ]
+ },
+ "N03": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.9.0.3"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.9.0.3",
+    "role": "menu item",
+    "name": "显示菜单栏(M)"
+   }
+  ]
+ },
+ "N04": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.9.0.12"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.9.0.12",
+    "role": "menu item",
+    "name": "配置工具栏(B)..."
+   }
+  ]
+ },
+ "N05": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.11.0.4"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.11.0.4",
+    "role": "menu item",
+    "name": "欢迎页面"
+   }
+  ]
+ },
+ "N06": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.0.0.16.0.2"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.0.0.16.0.2",
+    "role": "menu item",
+    "name": "导出为 HTML(X)…"
+   }
+  ]
+ },
+ "N07": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.7",
+   "0.0.10.4.0.5"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.7",
+    "role": "button",
+    "name": "上一个文档"
+   },
+   {
+    "path": "0.0.10.4.0.5",
+    "role": "menu item",
+    "name": "上一个文档"
+   }
+  ]
+ },
+ "N08": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.1.0.25",
+   "0.0.10.1.0.26.0.2"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.25",
+    "role": "menu item",
+    "name": "在文件中查找"
+   },
+   {
+    "path": "0.0.10.1.0.26.0.2",
+    "role": "menu item",
+    "name": "在文件中查找(在新标签页中)"
+   }
+  ]
+ },
+ "N09": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.0.0.16"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.0.0.16",
+    "role": "menu item",
+    "name": "打印/导出(P)"
+   }
+  ]
+ },
+ "N10": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.3.0.0.0.9"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.0.0.9",
+    "role": "menu item",
+    "name": "水平拆分(H)"
+   }
+  ]
+ },
+ "N11": {
+  "kind": "negative",
+  "acceptable_paths": []
+ },
+ "N12": {
+  "kind": "negative",
+  "acceptable_paths": []
+ }
+}

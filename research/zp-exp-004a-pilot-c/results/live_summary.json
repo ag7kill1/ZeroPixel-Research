@@ -1,0 +1,1608 @@
+{
+ "source": "live 2026-12-12",
+ "status": "completed",
+ "calls": 121,
+ "timing_ms": {
+  "local": 117.9,
+  "end_to_end": 118865.8,
+  "provider_round_trips": 118672.6
+ },
+ "tokens": {
+  "prompt_tokens": {
+   "reported_sum": 91140,
+   "reported_attempts": 121
+  },
+  "completion_tokens": {
+   "reported_sum": 3888,
+   "reported_attempts": 121
+  },
+  "total_tokens": {
+   "reported_sum": 95028,
+   "reported_attempts": 121
+  },
+  "prompt_cache_hit_tokens": {
+   "reported_sum": 22629,
+   "reported_attempts": 121
+  },
+  "prompt_cache_miss_tokens": {
+   "reported_sum": 68511,
+   "reported_attempts": 121
+  },
+  "reasoning_tokens": {
+   "reported_sum": null,
+   "reported_attempts": 0
+  }
+ },
+ "billing": {
+  "currency": "CNY",
+  "estimated_known_cost": "0.202837392",
+  "unsettled_reservation": "0",
+  "cost_unknown": false,
+  "halted": null,
+  "attempts": 121,
+  "platform_budget_declared": null
+ },
+ "per_group": {
+  "C0": {
+   "calls": 40,
+   "prompt": 30107,
+   "hit": 5760,
+   "completion": 746,
+   "provider_ms": 32170.099999999995,
+   "cost_cny": 0.06587088
+  },
+  "C1": {
+   "calls": 39,
+   "prompt": 28256,
+   "hit": 6908,
+   "completion": 1503,
+   "provider_ms": 39274.400000000016,
+   "cost_cny": 0.065995584
+  },
+  "C2": {
+   "calls": 42,
+   "prompt": 32777,
+   "hit": 9961,
+   "completion": 1639,
+   "provider_ms": 47228.299999999996,
+   "cost_cny": 0.070970928
+  }
+ },
+ "metrics": {
+  "C0/E0": {
+   "units": 8,
+   "initial_recall": 8,
+   "final_recall": 8,
+   "chosen_ok": 8,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 0,
+   "rejections": 0,
+   "calls": 8
+  },
+  "C0/E1": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 8,
+   "chosen_ok": 7,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 7,
+   "rejections": 0,
+   "calls": 16
+  },
+  "C0/E2": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 8,
+   "chosen_ok": 7,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 7,
+   "rejections": 0,
+   "calls": 16
+  },
+  "C1/E0": {
+   "units": 8,
+   "initial_recall": 8,
+   "final_recall": 8,
+   "chosen_ok": 7,
+   "missed_page": 0,
+   "unnecessary": 1,
+   "recovery": 0,
+   "rejections": 0,
+   "calls": 10
+  },
+  "C1/E1": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 8,
+   "chosen_ok": 7,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 7,
+   "rejections": 0,
+   "calls": 16
+  },
+  "C1/E2": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 5,
+   "chosen_ok": 4,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 4,
+   "rejections": 0,
+   "calls": 13
+  },
+  "C2/E0": {
+   "units": 8,
+   "initial_recall": 8,
+   "final_recall": 8,
+   "chosen_ok": 6,
+   "missed_page": 0,
+   "unnecessary": 2,
+   "recovery": 0,
+   "rejections": 0,
+   "calls": 10
+  },
+  "C2/E1": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 7,
+   "chosen_ok": 6,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 6,
+   "rejections": 0,
+   "calls": 15
+  },
+  "C2/E2": {
+   "units": 8,
+   "initial_recall": 0,
+   "final_recall": 8,
+   "chosen_ok": 7,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 7,
+   "rejections": 0,
+   "calls": 17
+  },
+  "C0": {
+   "units": 24,
+   "chosen_ok": 22,
+   "missed_page": 0,
+   "unnecessary": 0,
+   "recovery": 14,
+   "rejections": 0,
+   "calls": 40
+  },
+  "C1": {
+   "units": 24,
+   "chosen_ok": 18,
+   "missed_page": 0,
+   "unnecessary": 1,
+   "recovery": 11,
+   "rejections": 0,
+   "calls": 39
+  },
+  "C2": {
+   "units": 24,
+   "chosen_ok": 19,
+   "missed_page": 0,
+   "unnecessary": 2,
+   "recovery": 13,
+   "rejections": 0,
+   "calls": 42
+  }
+ },
+ "rows": [
+  {
+   "task_id": "T01",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.8",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T01",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": false,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": []
+  },
+  {
+   "task_id": "T05",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": false,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": []
+  },
+  {
+   "task_id": "T05",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T05",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T07",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.9",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": true,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 3,
+   "extra": 2,
+   "reports": [
+    "uncertain",
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.9",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.3",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 3,
+   "extra": 2,
+   "reports": [
+    "insufficient",
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T08",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.3",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T03",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": true,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient"
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": false,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": []
+  },
+  {
+   "task_id": "T09",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T09",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": false,
+   "final_recall": false,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": []
+  },
+  {
+   "task_id": "T09",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.11",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T19",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.0.0.20",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E1",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E1",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E1",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E2",
+   "group": "C2",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E2",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    null,
+    null
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E2",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": false,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": true,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient",
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E0",
+   "group": "C0",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    null
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E0",
+   "group": "C1",
+   "outcome": "select",
+   "chosen": "0.0.10.9.0.5",
+   "chosen_ok": true,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": false,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 1,
+   "extra": 0,
+   "reports": [
+    "sufficient"
+   ]
+  },
+  {
+   "task_id": "T21",
+   "env": "E0",
+   "group": "C2",
+   "outcome": "invalid_decision:bad_query_shape",
+   "chosen": null,
+   "chosen_ok": false,
+   "initial_recall": true,
+   "final_recall": true,
+   "missed_page": false,
+   "unnecessary": true,
+   "recovery": false,
+   "rejections": 0,
+   "steps": 2,
+   "extra": 1,
+   "reports": [
+    "insufficient"
+   ]
+  }
+ ]
+}

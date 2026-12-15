@@ -1,0 +1,103 @@
+group,task_id,stage,kind,success,hit1,rank,top1,mem_hit,fallback,verify_fail,route_fallback,bytes,index_bytes,cum_bytes,set
+R0,V01,cold,positive,1,,,:,0,0,,0,197338,0,197338,diagnostic_v2
+R0,V02,cold,positive,1,,,:,0,0,,0,197338,0,394676,diagnostic_v2
+R0,V03,cold,positive,1,,,:,0,0,,0,197338,0,592014,diagnostic_v2
+R0,V04,cold,positive,1,,,:,0,0,,0,197338,0,789352,diagnostic_v2
+R0,V05,cold,positive,1,,,:,0,0,,0,197338,0,986690,diagnostic_v2
+R0,V06,cold,positive,1,,,:,0,0,,0,197338,0,1184028,diagnostic_v2
+R0,V07,reuse,positive,1,,,:,0,0,,0,197338,0,1381366,diagnostic_v2
+R0,V08,reuse,positive,1,,,:,0,0,,0,197338,0,1578704,diagnostic_v2
+R0,V09,reuse,positive,1,,,:,0,0,,0,197338,0,1776042,diagnostic_v2
+R0,V10,reuse,positive,1,,,:,0,0,,0,197338,0,1973380,diagnostic_v2
+R0,V11,reuse,positive,1,,,:,0,0,,0,197338,0,2170718,diagnostic_v2
+R0,V12,heldout,positive,1,,,:,0,0,,0,197338,0,2368056,diagnostic_v2
+R0,V13,heldout,positive,1,,,:,0,0,,0,197338,0,2565394,diagnostic_v2
+R0,V14,negative,negative,,,,:,0,0,,0,197338,0,2762732,diagnostic_v2
+R0,V15,negative,negative,,,,:,0,0,,0,197338,0,2960070,diagnostic_v2
+R0,V16,negative,negative,,,,:,0,0,,0,197338,0,3157408,diagnostic_v2
+R0,V17,ambiguous,ambiguous,,,,:,0,0,,0,197338,0,3354746,diagnostic_v2
+R1,V01,cold,positive,0,0,,menu item:文件(F),0,0,,0,268,0,268,diagnostic_v2
+R1,V02,cold,positive,1,1,1,button:另存为,0,0,,0,326,0,594,diagnostic_v2
+R1,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,0,319,0,913,diagnostic_v2
+R1,V04,cold,positive,0,0,,:,0,0,,0,0,0,913,diagnostic_v2
+R1,V05,cold,positive,1,1,1,button:撤销(U),0,0,,0,288,0,1201,diagnostic_v2
+R1,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,0,230,0,1431,diagnostic_v2
+R1,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,0,284,0,1715,diagnostic_v2
+R1,V08,reuse,positive,0,0,,button:下一个,0,0,,0,299,0,2014,diagnostic_v2
+R1,V09,reuse,positive,0,0,,combo box:全部,0,0,,0,286,0,2300,diagnostic_v2
+R1,V10,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+R1,V11,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+R1,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,0,229,0,2529,diagnostic_v2
+R1,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,0,268,0,2797,diagnostic_v2
+R1,V14,negative,negative,0,0,,menu item:格式化,0,0,,0,262,0,3059,diagnostic_v2
+R1,V15,negative,negative,0,0,,button:插入,0,0,,0,302,0,3361,diagnostic_v2
+R1,V16,negative,negative,1,0,,:,0,0,,0,0,0,3361,diagnostic_v2
+R1,V17,ambiguous,ambiguous,0,0,3,menu item:复制文件名,0,0,,0,278,0,3639,diagnostic_v2
+R2,V01,cold,positive,0,0,,menu item:文件(F),0,0,,0,268,0,268,diagnostic_v2
+R2,V02,cold,positive,1,1,1,button:另存为,0,0,,0,326,0,594,diagnostic_v2
+R2,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,0,319,0,913,diagnostic_v2
+R2,V04,cold,positive,0,0,,:,0,0,,0,0,0,913,diagnostic_v2
+R2,V05,cold,positive,1,1,1,button:撤销(U),0,0,,0,288,0,1201,diagnostic_v2
+R2,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,0,230,0,1431,diagnostic_v2
+R2,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,0,284,0,1715,diagnostic_v2
+R2,V08,reuse,positive,0,0,,button:下一个,0,0,,0,299,0,2014,diagnostic_v2
+R2,V09,reuse,positive,0,0,,combo box:全部,0,0,,0,286,0,2300,diagnostic_v2
+R2,V10,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+R2,V11,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+R2,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,0,229,0,2529,diagnostic_v2
+R2,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,0,268,0,2797,diagnostic_v2
+R2,V14,negative,negative,0,0,,menu item:格式化,0,0,,0,262,0,3059,diagnostic_v2
+R2,V15,negative,negative,0,0,,button:插入,0,0,,0,302,0,3361,diagnostic_v2
+R2,V16,negative,negative,1,0,,:,0,0,,0,0,0,3361,diagnostic_v2
+R2,V17,ambiguous,ambiguous,0,0,3,menu item:复制文件名,0,0,,0,278,0,3639,diagnostic_v2
+R3a,V01,cold,positive,0,0,,menu item:文件(F),0,0,,0,501,233,501,diagnostic_v2
+R3a,V02,cold,positive,1,1,1,button:另存为,0,0,,1,559,233,1060,diagnostic_v2
+R3a,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,1,552,233,1612,diagnostic_v2
+R3a,V04,cold,positive,0,0,,:,0,0,,1,233,233,1845,diagnostic_v2
+R3a,V05,cold,positive,1,1,1,button:撤销(U),0,0,,1,521,233,2366,diagnostic_v2
+R3a,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,1,463,233,2829,diagnostic_v2
+R3a,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,1,517,233,3346,diagnostic_v2
+R3a,V08,reuse,positive,0,0,,button:下一个,0,0,,1,532,233,3878,diagnostic_v2
+R3a,V09,reuse,positive,0,0,,combo box:全部,0,0,,1,519,233,4397,diagnostic_v2
+R3a,V10,reuse,positive,0,0,,:,0,0,,1,233,233,4630,diagnostic_v2
+R3a,V11,reuse,positive,0,0,,:,0,0,,1,233,233,4863,diagnostic_v2
+R3a,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,0,462,233,5325,diagnostic_v2
+R3a,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,1,501,233,5826,diagnostic_v2
+R3a,V14,negative,negative,0,0,,menu item:格式化,0,0,,1,495,233,6321,diagnostic_v2
+R3a,V15,negative,negative,0,0,,button:插入,0,0,,1,535,233,6856,diagnostic_v2
+R3a,V16,negative,negative,1,0,,:,0,0,,1,233,233,7089,diagnostic_v2
+R3a,V17,ambiguous,ambiguous,0,0,2,menu item:复制文件名,0,0,,0,545,233,7634,diagnostic_v2
+R3b,V01,cold,positive,0,0,,menu item:文件(F),0,0,,0,519,251,519,diagnostic_v2
+R3b,V02,cold,positive,1,1,1,button:另存为,0,0,,1,577,251,1096,diagnostic_v2
+R3b,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,1,570,251,1666,diagnostic_v2
+R3b,V04,cold,positive,0,0,,:,0,0,,1,251,251,1917,diagnostic_v2
+R3b,V05,cold,positive,1,1,1,button:撤销(U),0,0,,1,539,251,2456,diagnostic_v2
+R3b,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,1,481,251,2937,diagnostic_v2
+R3b,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,1,535,251,3472,diagnostic_v2
+R3b,V08,reuse,positive,0,0,,button:下一个,0,0,,1,550,251,4022,diagnostic_v2
+R3b,V09,reuse,positive,0,0,,combo box:全部,0,0,,1,537,251,4559,diagnostic_v2
+R3b,V10,reuse,positive,0,0,,:,0,0,,1,251,251,4810,diagnostic_v2
+R3b,V11,reuse,positive,0,0,,:,0,0,,1,251,251,5061,diagnostic_v2
+R3b,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,0,480,251,5541,diagnostic_v2
+R3b,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,1,519,251,6060,diagnostic_v2
+R3b,V14,negative,negative,0,0,,menu item:格式化,0,0,,1,513,251,6573,diagnostic_v2
+R3b,V15,negative,negative,0,0,,button:插入,0,0,,1,553,251,7126,diagnostic_v2
+R3b,V16,negative,negative,1,0,,:,0,0,,1,251,251,7377,diagnostic_v2
+R3b,V17,ambiguous,ambiguous,0,0,2,menu item:复制文件名,0,0,,0,563,251,7940,diagnostic_v2
+Oracle,V01,cold,positive,0,0,,menu item:文件(F),0,0,,0,268,0,268,diagnostic_v2
+Oracle,V02,cold,positive,1,1,1,button:另存为,0,0,,0,326,0,594,diagnostic_v2
+Oracle,V03,cold,positive,0,0,,menu item:复制选中的文本,0,0,,0,319,0,913,diagnostic_v2
+Oracle,V04,cold,positive,0,0,,:,0,0,,0,0,0,913,diagnostic_v2
+Oracle,V05,cold,positive,1,1,1,button:撤销(U),0,0,,0,288,0,1201,diagnostic_v2
+Oracle,V06,cold,positive,0,0,,menu item:窗口(W),0,0,,0,230,0,1431,diagnostic_v2
+Oracle,V07,reuse,positive,1,1,1,menu item:重新加载(D),0,0,,0,284,0,1715,diagnostic_v2
+Oracle,V08,reuse,positive,0,0,,button:下一个,0,0,,0,299,0,2014,diagnostic_v2
+Oracle,V09,reuse,positive,0,0,,combo box:全部,0,0,,0,286,0,2300,diagnostic_v2
+Oracle,V10,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+Oracle,V11,reuse,positive,0,0,,:,0,0,,0,0,0,2300,diagnostic_v2
+Oracle,V12,heldout,positive,1,1,1,menu item:配置键盘快捷键(H)…,0,0,,0,229,0,2529,diagnostic_v2
+Oracle,V13,heldout,positive,1,0,2,menu item:按照行号(L),0,0,,0,268,0,2797,diagnostic_v2
+Oracle,V14,negative,negative,0,0,,menu item:格式化,0,0,,0,262,0,3059,diagnostic_v2
+Oracle,V15,negative,negative,0,0,,button:插入,0,0,,0,302,0,3361,diagnostic_v2
+Oracle,V16,negative,negative,1,0,,:,0,0,,0,0,0,3361,diagnostic_v2
+Oracle,V17,ambiguous,ambiguous,0,0,3,menu item:复制文件名,0,0,,0,278,0,3639,diagnostic_v2

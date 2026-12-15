@@ -1,0 +1,110 @@
+{
+  "base_url": "https://api.deepseek.com",
+  "options": {
+    "model": "deepseek-flash",
+    "max_tokens": 64,
+    "thinking": false
+  },
+  "limits": {
+    "max_calls": 8,
+    "max_input_bytes": 8192,
+    "max_output_per_call": 64,
+    "max_total_output": 512,
+    "max_seconds": 60,
+    "max_retries": 0
+  },
+  "timeout_seconds": 10,
+  "pricing": {
+    "currency": "CNY",
+    "max_estimated_cost": "1",
+    "uncached_input_per_million": "2.40",
+    "cache_hit_input_per_million": "0.048",
+    "output_per_million": "9.60",
+    "input_token_ceiling": 8192,
+    "valid_from_utc": "2020-01-01T00:00:00Z",
+    "valid_until_utc": "2020-01-02T00:00:00Z"
+  },
+  "price_source": "synthetic-only",
+  "seed": 17,
+  "split": "fixture",
+  "retrieval": {
+    "name_weight": 2,
+    "desc_weight": 1
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "role": "menu",
+      "name": "文件",
+      "actions": []
+    },
+    {
+      "id": "n1",
+      "role": "menu item",
+      "name": "保存",
+      "parent": "n0",
+      "actions": [
+        "Press"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "n2",
+      "role": "button",
+      "name": "帮助"
+    },
+    {
+      "id": "n3",
+      "role": "button",
+      "name": "打印",
+      "actions": [
+        "Press"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "task": "t1",
+      "intent": "保存",
+      "env": "e1",
+      "group": "g1",
+      "repeat": 1,
+      "k": 2,
+      "steps": 3,
+      "extra": 2,
+      "initial": [
+        "n0"
+      ],
+      "reject_containers": true
+    },
+    {
+      "id": "u2",
+      "task": "t2",
+      "intent": "打印",
+      "env": "e2",
+      "group": "g1",
+      "repeat": 1,
+      "k": 2,
+      "steps": 2,
+      "extra": 1,
+      "initial": [
+        "n2"
+      ]
+    },
+    {
+      "id": "u3",
+      "task": "t3",
+      "intent": "不存在的入口",
+      "env": "e3",
+      "group": "g1",
+      "repeat": 1,
+      "k": 2,
+      "steps": 1,
+      "extra": 0,
+      "initial": [
+        "n2"
+      ]
+    }
+  ]
+}

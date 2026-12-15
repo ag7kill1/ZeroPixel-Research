@@ -1,0 +1,264 @@
+{
+  "A01": {
+    "evidence": [
+      ["atspi","0.0","name","欢迎使用  — Kate"],
+      ["atspi","0.0","role","frame"]
+    ]
+  },
+  "A02": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","role","spin button"],
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","text.snippet","128MB"],
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","text.chars",5]
+    ]
+  },
+  "A03": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.0.1.3","role","text"],
+      ["atspi","0.0.0.0.1.0.0.0.0.1.3","description","搜索..."],
+      ["atspi","0.0.0.0.1.0.0.0.0.1.3","text.chars",0]
+    ]
+  },
+  "A04": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.0.1.0","role","label"],
+      ["atspi","0.0.0.0.1.0.0.0.0.1.0","name",""],
+      ["atspi","0.0.0.0.1.0.0.0.0.1.0","text.chars",559]
+    ]
+  },
+  "A05": {
+    "evidence": [
+      ["atspi","0.0.10.0","name","文件(F)"],
+      ["atspi","0.0.10.0","action.0","Show Menu:Alt+F"]
+    ]
+  },
+  "A06": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","role","spin button"],
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","action.1","Increase"],
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","action.2","Decrease"],
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","state.enabled",true]
+    ]
+  },
+  "A07": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.0.1.1","role","button"],
+      ["atspi","0.0.0.0.1.0.0.0.0.1.1","description","复制所有文本到剪贴板"]
+    ]
+  },
+  "A08": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.3","name","打开(O)…"],
+      ["atspi","0.0.10.0.0.3","parent","0.0.10.0.0"],
+      ["atspi","0.0.10.0.0","role","popup menu"],
+      ["atspi","0.0.10.0.0","parent","0.0.10.0"],
+      ["atspi","0.0.10.0","name","文件(F)"]
+    ]
+  },
+  "A09": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.18.0.5","name","复制文件名"],
+      ["atspi","0.0.10.0.0.18.0.5","parent","0.0.10.0.0.18.0"],
+      ["atspi","0.0.10.0.0.18.0","parent","0.0.10.0.0.18"],
+      ["atspi","0.0.10.0.0.18","name","文件操作(I)"]
+    ]
+  },
+  "A10": {
+    "evidence": [
+      ["atspi","0.0.10.1.0.5.0.2","name","在文件中查找(在新标签页中)"],
+      ["atspi","0.0.10.1.0.5.0.2","parent","0.0.10.1.0.5.0"],
+      ["atspi","0.0.10.1.0.5.0","parent","0.0.10.1.0.5"],
+      ["atspi","0.0.10.1.0.5","name","在文件变体中查找"]
+    ]
+  },
+  "A11": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.0","name","新建(N)"],
+      ["atspi","0.0.10.0.0.0","action.0","Press:Ctrl+N"]
+    ]
+  },
+  "A12": {
+    "evidence": [
+      ["atspi","0.0.10.3.0.8","name","全屏模式(U)"],
+      ["atspi","0.0.10.3.0.8","action.0","Press:F11"]
+    ]
+  },
+  "A13": {
+    "evidence": [
+      ["atspi","0.0.10.11","name","帮助(H)"],
+      ["atspi","0.0.10.11","action.0","Show Menu:Alt+H"]
+    ]
+  },
+  "A14": {
+    "evidence": [
+      ["atspi","0.0.10.11","extents",[665,0,65,31]],
+      ["atspi","0.0","extents",[0,0,640,480]]
+    ]
+  },
+  "A15": {
+    "evidence": [
+      ["atspi","0.0.10.0","extents",[0,0,62,31]],
+      ["atspi","0.0.10.0.0","extents",[0,0,0,0]],
+      ["atspi","0.0.10.0.0","state.showing",false]
+    ]
+  },
+  "A16": {
+    "evidence": [
+      ["atspi","0.0.11","name","主工具栏"],
+      ["atspi","0.0.11","extents",[0,31,171,46]],
+      ["atspi","0.0.11","role","tool bar"]
+    ]
+  },
+  "A17": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.4","name","打开最近文件(R)"],
+      ["atspi","0.0.10.0.0.4","action.0","Show Menu:Alt+R"],
+      ["atspi","0.0.10.0.0.4","state.enabled",false]
+    ]
+  },
+  "A18": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.18.0.5","name","复制文件名"],
+      ["atspi","0.0.10.0.0.18.0.5","state.enabled",false],
+      ["atspi","0.0.10.0.0.18.0.5","state.sensitive",false]
+    ]
+  },
+  "A19": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.8","name","保存所有文档(V)"],
+      ["atspi","0.0.10.0.0.8","action.0","Press:Ctrl+L"],
+      ["atspi","0.0.10.0.0.8","state.showing",false]
+    ]
+  },
+  "A20": {
+    "evidence": [
+      ["atspi","0.0.10.1.0.5.0.2","action.0","Press"],
+      ["atspi","0.0.10.1.0.5.0.2","state.visible",false],
+      ["atspi","0.0.10.1.0.5.0.2","state.enabled",true]
+    ]
+  },
+  "A21": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.1.0.0.2.0","name","欢迎使用"],
+      ["atspi","0.0.0.0.1.0.1.0.0.2.0","state.selected",true],
+      ["atspi","0.0.0.0.1.0.1.0.0.2.0","state.focused",true]
+    ]
+  },
+  "A22": {
+    "evidence": [
+      ["atspi","0.0","state.active",false],
+      ["atspi","0.0","state.showing",true]
+    ]
+  },
+  "A23": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.1.0.0.7.0.0.0.0.4.0","name","新窗口显示欢迎页面"],
+      ["atspi","0.0.0.0.1.0.1.0.0.7.0.0.0.0.4.0","state.checked",true]
+    ]
+  },
+  "A24": {
+    "evidence": [
+      ["atspi","0.0.0.0.1.0.0.0.2.1.0.10.1.0.12","value",{"current":128.0,"max":8192.0,"min":1.0}]
+    ]
+  },
+  "A25": {
+    "unavailable": [
+      ["atspi","0.0","z_order"]
+    ],
+    "reason": "节点快照只包含该应用的层级与空间属性。"
+  },
+  "M01": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.0","name","新建(N)"],
+      ["atspi","0.0.10.0.0.0","action.0","Press:Ctrl+N"],
+      ["dbus","file_new","text","新建(&N)"],
+      ["dbus","file_new","shortcut","Ctrl+N"]
+    ]
+  },
+  "M02": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.18.0.5","state.enabled",false],
+      ["atspi","0.0.10.0.0.18.0.5","state.visible",false],
+      ["dbus","file_copy_filename","enabled",false],
+      ["dbus","file_copy_filename","visible",true]
+    ]
+  },
+  "M03": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.3","action.0","Press:Ctrl+O"],
+      ["dbus","file_open","path","/kate/MainWindow_1/actions/file_open"],
+      ["dbus","file_open","shortcut","Ctrl+O"]
+    ]
+  },
+  "M04": {
+    "evidence": [
+      ["dbus","view_split_vert_move_doc","text","移动文档到新的垂直拆分视图"],
+      ["dbus","view_split_vert_move_doc","enabled",false],
+      ["dbus","view_split_vert_move_doc","visible",true]
+    ]
+  },
+  "M05": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.8","parent","0.0.10.0.0"],
+      ["atspi","0.0.10.0.0","parent","0.0.10.0"],
+      ["dbus","file_save_all","shortcut","Ctrl+L"]
+    ]
+  },
+  "M06": {
+    "evidence": [
+      ["atspi","0.0.10.0.0.0","action.0","Press:Ctrl+N"],
+      ["dbus","file_new","shortcut","Ctrl+N"]
+    ],
+    "unavailable": [
+      ["dbus","file_new","atspi_object_path"]
+    ],
+    "reason": "采集结果没有两端共用的对象标识或配对验证。"
+  },
+  "D01": {
+    "evidence": [
+      ["03_typed",["atspi","kate","text_nodes",{"path":"0.0.0.0.1.0.1.0.0.7.0.0"},"snippet"],"ZeroPixel_2026_Test"],
+      ["03_typed",["atspi","kate","text_nodes",{"path":"0.0.0.0.1.0.1.0.0.7.0.0"},"chars"],19]
+    ]
+  },
+  "D02": {
+    "evidence": [
+      ["05_savedialog",["atspi","kate","roles","dialog"],2],
+      ["05_savedialog",["atspi","active_frame"],"kate: 保存文件 — Kate"]
+    ]
+  },
+  "D03": {
+    "evidence": [
+      ["04_filemenu",["atspi","active_frame"],null]
+    ]
+  },
+  "D04": {
+    "evidence": [
+      ["05_savedialog",["atspi","kate","nodes"],1131],
+      ["06_cancel",["atspi","kate","nodes"],996]
+    ]
+  },
+  "D05": {
+    "evidence": [
+      ["06_cancel",["dbus","actions",{"action":"file_rename"},"enabled"],false],
+      ["07_saved",["dbus","actions",{"action":"file_rename"},"enabled"],true]
+    ]
+  },
+  "D06": {
+    "evidence": [
+      ["07_saved",["atspi","kate","windows",{"role":"frame"},"name"],"无标题 (ZeroPixel_2026_Test)  — Kate"],
+      ["07_saved",["dbus","windowTitle"],"(<'无标题 (ZeroPixel_2026_Test) [*]'>,)"]
+    ]
+  },
+  "D07": {
+    "unavailable": [
+      ["04_filemenu",["atspi","kate","records"]]
+    ],
+    "reason": "只有汇总与选定节点。定向菜单日志也不足以重建每个后代。"
+  },
+  "D08": {
+    "unavailable": [
+      ["07_saved",["atspi","kate","records"]]
+    ],
+    "reason": "动态快照没有逐节点的 actions 数据。"
+  }
+}

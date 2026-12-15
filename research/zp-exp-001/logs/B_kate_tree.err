@@ -1,0 +1,2 @@
+/home/zpuser/ZeroPixelSandbox/zp-exp-001/scripts/atspi_dump.py:71: DeprecationWarning: Atspi.Action.get_action_name is deprecated
+  name = Atspi.Action.get_action_name(acc, i)

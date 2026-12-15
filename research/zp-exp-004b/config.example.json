@@ -1,0 +1,13 @@
+{
+  "base_url": "https://api.deepseek.com",
+  "options": {"model": "deepseek-flash", "thinking": false, "max_tokens": 64},
+  "timeout_seconds": 60.0,
+  "seed": 0,
+  "limits": {"max_calls": 84, "max_input_bytes": 200000, "max_output_per_call": 64,
+             "max_total_output": 5376, "max_seconds": 2400.0, "max_retries": 0},
+  "pricing": {"currency": "CNY", "max_estimated_cost": "5.00",
+              "uncached_input_per_million": "2.40", "output_per_million": "9.60",
+              "cache_hit_input_per_million": "0.048", "input_token_ceiling": 200000,
+              "valid_from_utc": "2026-12-12T00:00:00Z", "valid_until_utc": "2026-12-13T00:00:00Z"},
+  "payload_policy": "none"
+}

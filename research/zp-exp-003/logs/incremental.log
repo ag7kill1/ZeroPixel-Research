@@ -1,0 +1,4 @@
+nodes base=997 current=997
+added=0 removed=0 changed=16
+full_snapshot_bytes=380539 diff_bytes=2243 ratio=0.0059
+changed paths: ['0.0', '0.0.0.0.1.0.1.0.0.2', '0.0.0.0.1.0.1.0.0.2.0', '0.0.0.0.1.0.1.0.0.6.0.0', '0.0.0.0.1.0.1.0.0.7.0.0']

@@ -1,0 +1,104 @@
+[
+ {
+  "task_id": "V01",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "把文件存一下"
+ },
+ {
+  "task_id": "V02",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "另存为新名字"
+ },
+ {
+  "task_id": "V03",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "找找文中的词"
+ },
+ {
+  "task_id": "V04",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "把词换成别的"
+ },
+ {
+  "task_id": "V05",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "退回上一步"
+ },
+ {
+  "task_id": "V06",
+  "stage": "cold",
+  "kind": "positive",
+  "query": "让窗口铺满屏幕"
+ },
+ {
+  "task_id": "V07",
+  "stage": "reuse",
+  "kind": "positive",
+  "query": "从磁盘重新读一遍"
+ },
+ {
+  "task_id": "V08",
+  "stage": "reuse",
+  "kind": "positive",
+  "query": "切到前一个页签"
+ },
+ {
+  "task_id": "V09",
+  "stage": "reuse",
+  "kind": "positive",
+  "query": "把页签全部关掉"
+ },
+ {
+  "task_id": "V10",
+  "stage": "reuse",
+  "kind": "positive",
+  "query": "把下面那条栏藏起来"
+ },
+ {
+  "task_id": "V11",
+  "stage": "reuse",
+  "kind": "positive",
+  "query": "改成左右并排"
+ },
+ {
+  "task_id": "V12",
+  "stage": "heldout",
+  "kind": "positive",
+  "query": "设置快捷键"
+ },
+ {
+  "task_id": "V13",
+  "stage": "heldout",
+  "kind": "positive",
+  "query": "打开行号"
+ },
+ {
+  "task_id": "V14",
+  "stage": "negative",
+  "kind": "negative",
+  "query": "把文档转换成 Word 格式"
+ },
+ {
+  "task_id": "V15",
+  "stage": "negative",
+  "kind": "negative",
+  "query": "在文档里插入图片"
+ },
+ {
+  "task_id": "V16",
+  "stage": "negative",
+  "kind": "negative",
+  "query": "把文字改成红色"
+ },
+ {
+  "task_id": "V17",
+  "stage": "ambiguous",
+  "kind": "ambiguous",
+  "query": "复制一份另存，原文件别动"
+ }
+]

@@ -1,0 +1,43 @@
+test_budget_aborts_without_transport (test_interface.InterfaceTests.test_budget_aborts_without_transport) ... ok
+test_cache_and_reasoning_are_accounted_without_double_counting (test_interface.InterfaceTests.test_cache_and_reasoning_are_accounted_without_double_counting) ... ok
+test_call_output_and_time_budgets_apply_across_attempts (test_interface.InterfaceTests.test_call_output_and_time_budgets_apply_across_attempts) ... ok
+test_cli_dry_run_and_smoke_never_read_provider_key (test_interface.InterfaceTests.test_cli_dry_run_and_smoke_never_read_provider_key) ... ok
+test_cli_live_authorization_and_smoke_limits (test_interface.InterfaceTests.test_cli_live_authorization_and_smoke_limits) ... ok
+test_explicit_retry_counts_every_known_mock_attempt (test_interface.InterfaceTests.test_explicit_retry_counts_every_known_mock_attempt) ... ok
+test_https_guard_redirect_and_transport_deadline (test_interface.InterfaceTests.test_https_guard_redirect_and_transport_deadline) ... ok
+test_https_serialization_through_a_fake_opener (test_interface.InterfaceTests.test_https_serialization_through_a_fake_opener) ... ok
+test_inconsistent_cache_uses_uncached_rate (test_interface.InterfaceTests.test_inconsistent_cache_uses_uncached_rate) ... ok
+test_invalid_json_and_unexpected_tool_call_are_protocol_failures (test_interface.InterfaceTests.test_invalid_json_and_unexpected_tool_call_are_protocol_failures) ... ok
+test_live_timeout_and_unpriced_actual_model_keep_reservation (test_interface.InterfaceTests.test_live_timeout_and_unpriced_actual_model_keep_reservation) ... ok
+test_log_omits_nonfixture_payload_credentials_and_hidden_truth (test_interface.InterfaceTests.test_log_omits_nonfixture_payload_credentials_and_hidden_truth) ... ok
+test_missing_usage_stops_and_remains_null (test_interface.InterfaceTests.test_missing_usage_stops_and_remains_null) ... ok
+test_mock_success_shape_and_usage_audit (test_interface.InterfaceTests.test_mock_success_shape_and_usage_audit) ... ok
+test_payload_none_excludes_even_known_synthetic_text (test_interface.InterfaceTests.test_payload_none_excludes_even_known_synthetic_text) ... ok
+test_provider_parameter_capabilities_and_text_only (test_interface.InterfaceTests.test_provider_parameter_capabilities_and_text_only) ... ok
+test_session_reset_and_explicit_memory_isolation (test_interface.InterfaceTests.test_session_reset_and_explicit_memory_isolation) ... ok
+test_terminal_http_failures_never_retry (test_interface.InterfaceTests.test_terminal_http_failures_never_retry) ... ok
+test_transient_with_unknown_billing_never_retries (test_interface.InterfaceTests.test_transient_with_unknown_billing_never_retries) ... ok
+test_all_modes_share_requests_and_usage (test_uef.UnifiedTests.test_all_modes_share_requests_and_usage) ... ok
+test_authorization_and_capability (test_uef.UnifiedTests.test_authorization_and_capability) ... ok
+test_budget_abort_keeps_denominator_and_events (test_uef.UnifiedTests.test_budget_abort_keeps_denominator_and_events) ... ok
+test_container_rejection_counts_a_decision (test_uef.UnifiedTests.test_container_rejection_counts_a_decision) ... ok
+test_denied_initial_rejected_before_model (test_uef.UnifiedTests.test_denied_initial_rejected_before_model) ... ok
+test_duplicate_plan_rejected (test_uef.UnifiedTests.test_duplicate_plan_rejected) ... ok
+test_expired_live_stops_before_send (test_uef.UnifiedTests.test_expired_live_stops_before_send) ... ok
+test_final_settlement_halt (test_uef.UnifiedTests.test_final_settlement_halt) ... ok
+test_history_missing_is_an_error (test_uef.UnifiedTests.test_history_missing_is_an_error) ... ok
+test_history_reproduces_pinned_review (test_uef.UnifiedTests.test_history_reproduces_pinned_review) ... ok
+test_initial_query_and_duplicate_expand (test_uef.UnifiedTests.test_initial_query_and_duplicate_expand) ... ok
+test_keyboard_interrupt_seals_partial_run (test_uef.UnifiedTests.test_keyboard_interrupt_seals_partial_run) ... ok
+test_manifest_canonical_and_bound (test_uef.UnifiedTests.test_manifest_canonical_and_bound) ... ok
+test_protocol_error_and_unobserved_selection (test_uef.UnifiedTests.test_protocol_error_and_unobserved_selection) ... ok
+test_recovery_of_torn_ledger_does_not_resend (test_uef.UnifiedTests.test_recovery_of_torn_ledger_does_not_resend) ... ok
+test_replay_seal_truth_and_export (test_uef.UnifiedTests.test_replay_seal_truth_and_export) ... ok
+test_resumption_without_rebilling_completed_units (test_uef.UnifiedTests.test_resumption_without_rebilling_completed_units) ... ok
+test_shared_rewrite_is_billed_once (test_uef.UnifiedTests.test_shared_rewrite_is_billed_once) ... ok
+test_unknown_usage_preserves_reservation (test_uef.UnifiedTests.test_unknown_usage_preserves_reservation) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.484s
+
+OK

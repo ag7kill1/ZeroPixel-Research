@@ -1,0 +1,8 @@
+{
+ "name_weight": 4.0,
+ "desc_weight": 2.0,
+ "k1": 1.2,
+ "b": 0.75,
+ "per_term_pool": 20,
+ "merge": "max"
+}

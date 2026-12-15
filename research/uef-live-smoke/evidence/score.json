@@ -1,0 +1,122 @@
+{
+  "all_miss_estimate": "0.0006552",
+  "complete": true,
+  "cost_per_verified_gui_success": null,
+  "currency": "CNY",
+  "error": null,
+  "finished": 1,
+  "groups": {
+    "g1": {
+      "accuracy_all_planned": 1.0,
+      "acquisition_requests": 0,
+      "acquisitions": 0,
+      "correct": 1,
+      "correct_refusal": 0,
+      "correct_selection": 1,
+      "final_hits": 1,
+      "final_recall_positive": 1.0,
+      "finished": 1,
+      "initial_hits": 1,
+      "initial_observed": 1,
+      "initial_recall_positive": 1.0,
+      "invalid": 0,
+      "planned": 1,
+      "positive": 1
+    }
+  },
+  "ledger": "2dbd4667d9affa1fc20a7d55378475ef6986107432ebc52062a3d65dd149e4ef",
+  "manifest": "37ab88f05c1cd84ac455bc37e01c48af116f36158e829b93549da2f2143d41ab",
+  "mode": "live",
+  "outcomes": {
+    "select": 1
+  },
+  "planned": 1,
+  "rows": [
+    {
+      "acquisition_requests": 0,
+      "acquisitions": 0,
+      "chosen_ok": true,
+      "correct": true,
+      "correct_refusal": false,
+      "env": "e1",
+      "final_hit": true,
+      "group": "g1",
+      "initial_hit": true,
+      "outcome": "select",
+      "task": "t1",
+      "unit": "u1",
+      "verified_gui_success": null
+    }
+  ],
+  "standalone": {
+    "g1": {
+      "attempts": 1,
+      "cost_unknown": false,
+      "estimated_total": "0.0006552",
+      "finished_attempts": 1,
+      "known_subtotal": "0.0006552",
+      "reserved": "0",
+      "tokens": {
+        "completion_tokens": {
+          "reported": 1,
+          "reported_sum": 10
+        },
+        "prompt_cache_hit_tokens": {
+          "reported": 1,
+          "reported_sum": 0
+        },
+        "prompt_cache_miss_tokens": {
+          "reported": 1,
+          "reported_sum": 233
+        },
+        "prompt_tokens": {
+          "reported": 1,
+          "reported_sum": 233
+        },
+        "reasoning_tokens": {
+          "reported": 0,
+          "reported_sum": null
+        },
+        "total_tokens": {
+          "reported": 1,
+          "reported_sum": 243
+        }
+      }
+    }
+  },
+  "usage": {
+    "attempts": 1,
+    "cost_unknown": false,
+    "estimated_total": "0.0006552",
+    "finished_attempts": 1,
+    "known_subtotal": "0.0006552",
+    "reserved": "0",
+    "tokens": {
+      "completion_tokens": {
+        "reported": 1,
+        "reported_sum": 10
+      },
+      "prompt_cache_hit_tokens": {
+        "reported": 1,
+        "reported_sum": 0
+      },
+      "prompt_cache_miss_tokens": {
+        "reported": 1,
+        "reported_sum": 233
+      },
+      "prompt_tokens": {
+        "reported": 1,
+        "reported_sum": 233
+      },
+      "reasoning_tokens": {
+        "reported": 0,
+        "reported_sum": null
+      },
+      "total_tokens": {
+        "reported": 1,
+        "reported_sum": 243
+      }
+    }
+  },
+  "version": "uef-0.1"
+}

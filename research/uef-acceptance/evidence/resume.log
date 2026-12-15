@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/ZeroPixelSandbox/_uef/repo/research/llm-interface/uef/__main__.py", line 56, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "~/ZeroPixelSandbox/_uef/repo/research/llm-interface/uef/__main__.py", line 42, in main
+    ok = DecisionEngine(m, args.mode, Path(args.directory), responses=read(args.responses),
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        resume=args.resume).run()
+                        ^^^^^^^^^^^^^^^^^^^
+  File "~/ZeroPixelSandbox/_uef/repo/research/llm-interface/uef/engine.py", line 80, in __init__
+    raise ValueError("resume needs a clean, settled offline unit boundary")
+ValueError: resume needs a clean, settled offline unit boundary

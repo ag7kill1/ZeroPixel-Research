@@ -1,0 +1,128 @@
+{
+ "by_group": {
+  "R0": {
+   "tasks": 27,
+   "evidence_recall": 1.0,
+   "negative_correct": null,
+   "mem_hits": 0,
+   "total_bytes": 10829349,
+   "bytes_per_task": 401087.0
+  },
+  "R1": {
+   "tasks": 27,
+   "evidence_recall": 0.667,
+   "negative_correct": 0.0,
+   "mem_hits": 0,
+   "total_bytes": 7852,
+   "bytes_per_task": 290.8
+  },
+  "R2": {
+   "tasks": 27,
+   "evidence_recall": 0.667,
+   "negative_correct": 0.0,
+   "mem_hits": 6,
+   "total_bytes": 6425,
+   "bytes_per_task": 238.0
+  },
+  "R3": {
+   "tasks": 27,
+   "evidence_recall": 0.583,
+   "negative_correct": 0.0,
+   "mem_hits": 6,
+   "total_bytes": 182913,
+   "bytes_per_task": 6774.6
+  }
+ },
+ "by_stage": {
+  "cold": {
+   "R0": {
+    "success_rate": 1.0,
+    "bytes": 4010870
+   },
+   "R1": {
+    "success_rate": 0.6,
+    "bytes": 2983
+   },
+   "R2": {
+    "success_rate": 0.6,
+    "bytes": 1556
+   },
+   "R3": {
+    "success_rate": 0.6,
+    "bytes": 35613
+   }
+  },
+  "reuse": {
+   "R0": {
+    "success_rate": 1.0,
+    "bytes": 3208696
+   },
+   "R1": {
+    "success_rate": 0.875,
+    "bytes": 2112
+   },
+   "R2": {
+    "success_rate": 0.875,
+    "bytes": 2112
+   },
+   "R3": {
+    "success_rate": 0.75,
+    "bytes": 64482
+   }
+  },
+  "heldout": {
+   "R0": {
+    "success_rate": 1.0,
+    "bytes": 2005435
+   },
+   "R1": {
+    "success_rate": 0.4,
+    "bytes": 1526
+   },
+   "R2": {
+    "success_rate": 0.4,
+    "bytes": 1526
+   },
+   "R3": {
+    "success_rate": 0.2,
+    "bytes": 42805
+   }
+  },
+  "ambiguous": {
+   "R0": {
+    "success_rate": 1.0,
+    "bytes": 401087
+   },
+   "R1": {
+    "success_rate": 1.0,
+    "bytes": 303
+   },
+   "R2": {
+    "success_rate": 1.0,
+    "bytes": 303
+   },
+   "R3": {
+    "success_rate": 1.0,
+    "bytes": 8818
+   }
+  },
+  "negative": {
+   "R1": {
+    "success_rate": 0.0,
+    "bytes": 928
+   },
+   "R2": {
+    "success_rate": 0.0,
+    "bytes": 928
+   },
+   "R3": {
+    "success_rate": 0.0,
+    "bytes": 31195
+   }
+  }
+ },
+ "memory_entries": 6,
+ "index_modules": 11,
+ "index_bytes_full": 20229,
+ "k": 5
+}

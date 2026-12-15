@@ -1,0 +1,876 @@
+~/ZeroPixelSandbox/_e4b/src/research/zp-exp-001/scripts/atspi_dump.py:71: DeprecationWarning: Atspi.Action.get_action_name is deprecated
+  name = Atspi.Action.get_action_name(acc, i)
+=== ZP-EXP-001 AT-SPI DUMP v3 ===
+target_app='kate' pid=90003 role=application children=1 objpath=/org/a11y/atspi/accessible/root
+toolkit='Qt' toolkit_version='6.12.1' atspi_version='2.1'
+app_interfaces=['Accessible', 'Application', 'Collection']
+--- tree ---
+0 role=application name='kate' desc='~/ZeroPixelSandbox/zp-exp-001/opt/kate/…' ifaces=[Accessible,Application,Collection] states=[enabled,sensitive,showing,visible] ext=<none> actions=<none>
+  0.0 role=frame name='无标题  — Kate' ifaces=[Accessible,Action,Collection,Component] states=[active,enabled,resizable,sensitive,showing,visible] ext=(0,0,640,480) actions=[0]
+    0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,77,640,403) actions=[0]
+      0.0.0.0 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+        0.0.0.0.0 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.0.0.0.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.0.0.0.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+          0.0.0.0.1.0 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+            0.0.0.0.1.0.0 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.0.0.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.0.0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.0.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.0.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.0.1.0 role=label name='' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[enabled,focusable,multi_line,read_only,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[559ch] '[00:00:00 ￼ PATH 信息] ~/ZeroPixelSandbox/zp-exp-001/opt/kate/usr/bin:/home/zpusr…'
+                      0.0.0.0.1.0.0.0.0.1.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.0.1.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.0.1.0.2 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.0.1.0.3 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.0.1.0.3.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,horizontal,sensitive] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/24.0
+                      0.0.0.0.1.0.0.0.0.1.0.4 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.0.1.0.4.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,sensitive,vertical] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/10549.0
+                    0.0.0.0.1.0.0.0.0.1.1 role=button name='' desc='复制所有文本到剪贴板' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                    0.0.0.0.1.0.0.0.0.1.2 role=button name='' desc='清除所有消息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                    0.0.0.0.1.0.0.0.0.1.3 role=text name='' desc='搜索...' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                      0.0.0.0.1.0.0.0.0.1.3.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.1.0.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.1.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.1.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.1.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.1.1.0 role=tree name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,manages_descendants,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.1.1.0.0 role=table column header name='1' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+                    0.0.0.0.1.0.0.0.1.1.1 role=button name='' desc='清除诊断信息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                    0.0.0.0.1.0.0.0.1.1.2 role=text name='' desc='过滤…' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                      0.0.0.0.1.0.0.0.1.1.2.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                    0.0.0.0.1.0.0.0.1.1.3 role=combo box name='全部' ifaces=[Accessible,Action,Collection,Component] states=[enabled,expandable,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                      0.0.0.0.1.0.0.0.1.1.3.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                        0.0.0.0.1.0.0.0.1.1.3.0.0 role=list item name='全部' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,focused,selectable,selected,sensitive,showing,transient,visible] ext=(0,0,79,32) actions=[1]{Toggle}
+                        0.0.0.0.1.0.0.0.1.1.3.0.1 role=list item name='LSP' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,selectable,sensitive,transient] ext=(0,32,79,31) actions=[1]{Toggle}
+                    0.0.0.0.1.0.0.0.1.1.4 role=check box name='错误' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                    0.0.0.0.1.0.0.0.1.1.5 role=check box name='警告' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                    0.0.0.0.1.0.0.0.1.1.6 role=panel name='警告' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.1.1.6.0 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.1.1.6.1 role=label name='已达到诊断数量上限。诊断数量上限可在设置中配置。' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,read_only,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                      0.0.0.0.1.0.0.0.1.1.6.2 role=button name='关闭(C)' desc='关闭消息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                0.0.0.0.1.0.0.0.2 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.2.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.2.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.2.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.2.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.0 role=button name='搜索' desc='在当前标签页中查找；按住 Ctrl 键点击以在新建标签页中查找。' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.1 role=button name='替换选中项' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.2 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.2.1.0.2.0 role=button name='下一个' desc='下一个' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.2.1.0.2.1 role=button name='停止' desc='停止' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                      0.0.0.0.1.0.0.0.2.1.0.3 role=combo box name='' ifaces=[Accessible,Action,Collection,Component] states=[editable,enabled,expandable,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                        0.0.0.0.1.0.0.0.2.1.0.3.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                          0.0.0.0.1.0.0.0.2.1.0.3.0.0 role=list item name='' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,focused,selectable,selected,sensitive,showing,transient,visible] ext=(0,0,100,32) actions=[1]{Toggle}
+                        0.0.0.0.1.0.0.0.2.1.0.3.1 role=text name='' desc='替换' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                          0.0.0.0.1.0.0.0.2.1.0.3.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                          0.0.0.0.1.0.0.0.2.1.0.3.1.1 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.0.0.2.1.0.3.1.2 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                      0.0.0.0.1.0.0.0.2.1.0.4 role=combo box name='' ifaces=[Accessible,Action,Collection,Component] states=[editable,enabled,expandable,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                        0.0.0.0.1.0.0.0.2.1.0.4.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                          0.0.0.0.1.0.0.0.2.1.0.4.0.0 role=list item name='' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,focused,selectable,selected,sensitive,showing,transient,visible] ext=(0,0,100,32) actions=[1]{Toggle}
+                        0.0.0.0.1.0.0.0.2.1.0.4.1 role=text name='' desc='查找' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                          0.0.0.0.1.0.0.0.2.1.0.4.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                          0.0.0.0.1.0.0.0.2.1.0.4.1.1 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.5 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.2.1.0.5.0 role=check box name='' desc='区分大小写' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                        0.0.0.0.1.0.0.0.2.1.0.5.1 role=check box name='' desc='<html><head/><body><p>启用正则表达式。通过搜索和替换文本字段的按钮，找到帮助正…' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                        0.0.0.0.1.0.0.0.2.1.0.5.2 role=check box name='' desc='展开结果' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                        0.0.0.0.1.0.0.0.2.1.0.5.3 role=check box name='...' desc='点击过滤结果' ifaces=[Accessible,Action,Collection,Component] states=[checkable,focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.6 role=button name='替换' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.7 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.2.1.0.7.0 role=combo box name='在打开的文件中' ifaces=[Accessible,Action,Collection,Component] states=[enabled,expandable,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                          0.0.0.0.1.0.0.0.2.1.0.7.0.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                            0.0.0.0.1.0.0.0.2.1.0.7.0.0.0 role=list item name='当前文件' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,selectable,sensitive,showing,transient,visible] ext=(0,0,88,34) actions=[1]{Toggle}
+                            0.0.0.0.1.0.0.0.2.1.0.7.0.0.1 role=list item name='在打开的文件中' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,focused,selectable,selected,sensitive,transient] ext=(0,34,127,33) actions=[1]{Toggle}
+                            0.0.0.0.1.0.0.0.2.1.0.7.0.0.2 role=list item name='在文件夹中' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,selectable,sensitive,transient] ext=(0,67,101,33) actions=[1]{Toggle}
+                        0.0.0.0.1.0.0.0.2.1.0.7.1 role=button name='' desc='使用当前文档的路径。' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.8 role=check box name='...' desc='显示更多搜索选项' ifaces=[Accessible,Action,Collection,Component] states=[checkable,focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.0.9 role=button name='...' desc='添加新搜索标签页' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                      0.0.0.0.1.0.0.0.2.1.0.10 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.0.0.2.1.0.10.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.0.0.2.1.0.10.0.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.0.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                              0.0.0.0.1.0.0.0.2.1.0.10.0.0.0.0 role=tree name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                                0.0.0.0.1.0.0.0.2.1.0.10.0.0.0.0.0 role=table column header name='1' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+                              0.0.0.0.1.0.0.0.2.1.0.10.0.0.0.1 role=text name='' desc='过滤…' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                                0.0.0.0.1.0.0.0.2.1.0.10.0.0.0.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                        0.0.0.0.1.0.0.0.2.1.0.10.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.0.0.2.1.0.10.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.1 role=label name='文件夹：' ifaces=[Accessible,Action,Collection,Component] states=[read_only] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.2 role=filler name='文件夹：' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.2.0 role=combo box name='' ifaces=[Accessible,Action,Collection,Component] states=[editable,expandable,focusable] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                                0.0.0.0.1.0.0.0.2.1.0.10.1.0.2.0.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[focusable,manages_descendants] ext=(0,0,0,0) actions=[0]
+                                0.0.0.0.1.0.0.0.2.1.0.10.1.0.2.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                                  0.0.0.0.1.0.0.0.2.1.0.10.1.0.2.0.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.2.1 role=button name='' desc='打开文件对话框' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.3 role=button name='' desc='进入上层目录。' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.4 role=label name='过滤：' ifaces=[Accessible,Action,Collection,Component] states=[read_only] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.5 role=combo box name='过滤：' desc='以逗号分隔的列表，用于指定要搜索的文件类型。例如：“*.cpp,*.h”' ifaces=[Accessible,Action,Collection,Component] states=[editable,expandable,focusable] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.5.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[focusable,manages_descendants] ext=(0,0,0,0) actions=[0]
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.5.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                                0.0.0.0.1.0.0.0.2.1.0.10.1.0.5.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.6 role=label name='排除：' ifaces=[Accessible,Action,Collection,Component] states=[read_only] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.7 role=combo box name='排除：' desc='以逗号分隔的通配符模式列表，用于匹配要从搜索中排除的文件或目录名称。\\n示例：“build*”\\n如…' ifaces=[Accessible,Action,Collection,Component] states=[editable,expandable,focusable] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.7.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[focusable,manages_descendants] ext=(0,0,0,0) actions=[0]
+                              0.0.0.0.1.0.0.0.2.1.0.10.1.0.7.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                                0.0.0.0.1.0.0.0.2.1.0.10.1.0.7.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.8 role=check box name='递归' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.9 role=check box name='包含隐藏文件' ifaces=[Accessible,Action,Collection,Component] states=[checkable,focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.10 role=check box name='跟随符号链接' ifaces=[Accessible,Action,Collection,Component] states=[checkable,focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.11 role=check box name='包含二进制文件' ifaces=[Accessible,Action,Collection,Component] states=[checkable,focusable] ext=(0,0,0,0) actions=[0]
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.12 role=spin button name='' ifaces=[Accessible,Action,Collection,Component,EditableText,Text,Value] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Set Focus|Increase|Decrease} text=[5ch] '128MB' value=128.0/8192.0
+                            0.0.0.0.1.0.0.0.2.1.0.10.1.0.13 role=label name='大小限制' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.2.1.1 role=page tab list name='' ifaces=[Accessible,Action,Collection,Component,Selection] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                      0.0.0.0.1.0.0.0.2.1.1.0 role=page tab name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,selectable,selected,sensitive] ext=(342,446,80,30) actions=[1]{Press}
+                      0.0.0.0.1.0.0.0.2.1.1.1 role=button name='向左滚动' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.0.0.2.1.1.2 role=button name='向右滚动' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.0.0.0.3 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.3.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.3.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.3.1 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.0.0.0.4 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.4.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                    0.0.0.0.1.0.0.0.4.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.0.0.4.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.0.0.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focused,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+              0.0.0.0.1.0.1.0 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+                0.0.0.0.1.0.1.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,77,595,369) actions=[0]
+                  0.0.0.0.1.0.1.0.0.0 role=button name='' desc='跳转到上一个位置' ifaces=[Accessible,Action,Collection,Component] states=[focusable,showing,visible] ext=(45,78,28,28) actions=[0]
+                  0.0.0.0.1.0.1.0.0.1 role=button name='' desc='跳转到下一个位置' ifaces=[Accessible,Action,Collection,Component] states=[focusable,showing,visible] ext=(73,78,28,28) actions=[0]
+                  0.0.0.0.1.0.1.0.0.2 role=page tab list name='无标题' ifaces=[Accessible,Action,Collection,Component,Selection] states=[enabled,focusable,sensitive,showing,visible] ext=(101,77,483,30) actions=[1]{Set Focus}
+                    0.0.0.0.1.0.1.0.0.2.0 role=page tab name='无标题' desc='无标题' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,selectable,selected,sensitive,showing,visible] ext=(101,77,103,30) actions=[1]{Press}
+                    0.0.0.0.1.0.1.0.0.2.2 role=button name='向右滚动' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+                  0.0.0.0.1.0.1.0.0.3 role=check box name='' desc='同步滚动' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[3]{Toggle|Press|Set Focus}
+                  0.0.0.0.1.0.1.0.0.4 role=button name='+100' desc='快速打开(Q)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive,showing,visible] ext=(584,78,28,28) actions=[2]{Press|Set Focus}
+                  0.0.0.0.1.0.1.0.0.5 role=push button menu name='' desc='拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,has_popup,sensitive,showing,visible] ext=(612,78,28,28) actions=[1]{Show Menu}
+                  0.0.0.0.1.0.1.0.0.6 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,107,595,19) actions=[0]
+                    0.0.0.0.1.0.1.0.0.6.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,107,595,19) actions=[0]
+                      0.0.0.0.1.0.1.0.0.6.0.0 role=label name='无标题' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive,showing,visible] ext=(45,107,595,19) actions=[0]
+                      0.0.0.0.1.0.1.0.0.6.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.1.0.0.6.0.1.0 role=button name='…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                        0.0.0.0.1.0.1.0.0.6.0.1.1 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                        0.0.0.0.1.0.1.0.0.6.0.1.2 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                  0.0.0.0.1.0.1.0.0.7 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,126,595,320) actions=[0]
+                    0.0.0.0.1.0.1.0.0.7.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,sensitive,showing,visible] ext=(45,126,595,320) actions=[1]{Set Focus}
+                      0.0.0.0.1.0.1.0.0.7.0.0 role=text name='无标题' ifaces=[Accessible,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,focused,multi_line,sensitive,showing,visible] ext=(83,126,497,320) actions=<none> text=[0ch]
+                      0.0.0.0.1.0.1.0.0.7.0.1 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,sensitive,showing,vertical,visible] ext=(580,126,60,320) actions=[2]{Increase|Decrease} value=0.0/0.0
+                        0.0.0.0.1.0.1.0.0.7.0.1.0 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.1.0.0.7.0.2 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,horizontal,sensitive] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/99.0
+                      0.0.0.0.1.0.1.0.0.7.0.3 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.1.0.0.7.0.4 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,126,38,320) actions=[0]
+                      0.0.0.0.1.0.1.0.0.7.0.5 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.1.0.0.7.0.5.0 role=panel name='注意' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.1.0.0.7.0.5.0.0 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.1.0.0.7.0.5.0.1 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,read_only,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                          0.0.0.0.1.0.1.0.0.7.0.5.0.2 role=button name='关闭(C)' desc='关闭消息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                      0.0.0.0.1.0.1.0.0.7.0.6 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                        0.0.0.0.1.0.1.0.0.7.0.6.0 role=panel name='注意' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.1.0.0.7.0.6.0.0 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+                          0.0.0.0.1.0.1.0.0.7.0.6.0.1 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,read_only,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                          0.0.0.0.1.0.1.0.0.7.0.6.0.2 role=button name='关闭(C)' desc='关闭消息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+                      0.0.0.0.1.0.1.0.0.7.0.7 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                      0.0.0.0.1.0.1.0.0.7.0.8 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.0.1.0.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.0.1.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,446,595,0) actions=[0]
+                0.0.0.0.1.0.1.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(45,446,595,0) actions=[0]
+                  0.0.0.0.1.0.1.1.0.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.0.2 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.0.2.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.0.2.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.0.3 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.0.4 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.0.5 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.0.0.1.1 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.1.1.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.1.0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.1.1.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.1.1.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.0.2 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.0.0.2.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.2.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.0.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.0.1 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.1.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,has_popup,sensitive] ext=(0,0,0,0) actions=[1]{Show Menu}
+                0.0.0.0.2.0.0.1.1 role=button name='新建' desc='创建新文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.2.0.0.1.2 role=button name='打开(O)' desc='打开已有文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.1.3 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.1.4 role=button name='保存' desc='保存当前文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.2.0.0.1.5 role=button name='另存为' desc='用新名称保存文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.2.0.0.1.6 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.1.7 role=button name='上一个文档' desc='上一个文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.2.0.0.1.8 role=button name='下一个文档' desc='下一个文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+                0.0.0.0.2.0.0.1.9 role=button name='显示活动文档' desc='显示活动文档(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+              0.0.0.0.2.0.0.2 role=tree name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,manages_descendants,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.0.2.0 role=table column header name='name' desc='name' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+                0.0.0.0.2.0.0.2.1 role=table column header name='' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+                0.0.0.0.2.0.0.2.2 role=table cell name='无标题' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,expanded,focusable,focused,selectable,selected,sensitive,transient] ext=(57,262,66,27) actions=[1]{Toggle}
+                0.0.0.0.2.0.0.2.3 role=table cell name='' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,focusable,selectable,selected,sensitive,transient] ext=(123,262,1,27) actions=[1]{Toggle}
+              0.0.0.0.2.0.0.3 role=text name='' desc='过滤…' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+                0.0.0.0.2.0.0.3.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+            0.0.0.0.2.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.1.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.1.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.1.1 role=combo box name='' desc='打开项目列表' ifaces=[Accessible,Action,Collection,Component] states=[expandable,focusable] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+                0.0.0.0.2.0.1.1.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+              0.0.0.0.2.0.1.2 role=button name='' desc='重新加载项目' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.1.3 role=button name='' desc='关闭项目' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.1.4 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.1.5 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.2.0.2 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.2.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.2.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.2.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.2.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.2.1.1 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.0.2.0.3 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.3.0 role=tool bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.3.0.0 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,has_popup] ext=(0,0,0,0) actions=[0]
+              0.0.0.0.2.0.3.1 role=tree name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,manages_descendants,sensitive] ext=(0,0,0,0) actions=[0]
+                0.0.0.0.2.0.3.1.0 role=table column header name='符号' ifaces=[Accessible,Collection,Component] states=[enabled,sensitive] ext=(45,261,640,31) actions=<none>
+                0.0.0.0.2.0.3.1.1 role=table cell name='没有用于此文档的 LSP 服务器。' ifaces=[Accessible,Action,Collection,Component,TableCell] states=[enabled,expanded,focusable,focused,selectable,selected,sensitive,showing,transient,visible] ext=(55,292,630,25) actions=[1]{Toggle}
+              0.0.0.0.2.0.3.2 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+                0.0.0.0.2.0.3.2.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[1]{Press}
+          0.0.0.0.2.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.0.3 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.0.4 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.0.5 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.0.1 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,77,45,369) actions=[0]
+        0.0.0.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,77,45,369) actions=[0]
+          0.0.0.1.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,77,45,369) actions=[0]
+            0.0.0.1.0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,78,44,367) actions=[0]
+              0.0.0.1.0.0.0.0 role=check box name='' desc='文档' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(0,78,44,44) actions=[2]{Toggle|Press}
+              0.0.0.1.0.0.0.1 role=check box name='' desc='项目' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(0,122,44,44) actions=[2]{Toggle|Press}
+              0.0.0.1.0.0.0.2 role=check box name='' desc='Git' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(0,166,44,44) actions=[2]{Toggle|Press}
+              0.0.0.1.0.0.0.3 role=check box name='' desc='符号摘要' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(0,210,44,44) actions=[2]{Toggle|Press}
+            0.0.0.1.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.1.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.0.2 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.2.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.0.2.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.2.0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.0.2.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.2.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.0.3 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[showing,visible] ext=(0,446,640,1) actions=[0]
+      0.0.0.4 role=split pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,447,382,33) actions=[0]
+        0.0.0.4.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,447,382,33) actions=[0]
+          0.0.0.4.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,447,382,33) actions=[0]
+            0.0.0.4.0.0.0 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,448,382,31) actions=[0]
+              0.0.0.4.0.0.0.0 role=check box name='输出' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(0,448,60,31) actions=[2]{Toggle|Press}
+              0.0.0.4.0.0.0.1 role=check box name='诊断' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(60,448,60,31) actions=[2]{Toggle|Press}
+                0.0.0.4.0.0.0.1.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(60,448,60,31) actions=[0]
+              0.0.0.4.0.0.0.2 role=check box name='搜索' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(120,448,60,31) actions=[2]{Toggle|Press}
+              0.0.0.4.0.0.0.3 role=check box name='项目' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(180,448,60,31) actions=[2]{Toggle|Press}
+              0.0.0.4.0.0.0.4 role=check box name='终端' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive,showing,visible] ext=(240,448,60,31) actions=[2]{Toggle|Press}
+            0.0.0.4.0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.0.4.1 role=unknown name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.0.5 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(382,452,258,23) actions=[0]
+        0.0.0.5.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focused,sensitive,showing,visible] ext=(382,452,258,23) actions=[0]
+          0.0.0.5.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(382,452,258,23) actions=[0]
+            0.0.0.5.0.0.0 role=button name='1:1' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,sensitive,showing,visible] ext=(382,452,34,23) actions=[2]{Press|Set Focus}
+            0.0.0.5.0.0.1 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+            0.0.0.5.0.0.2 role=button name='插入' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,sensitive,showing,visible] ext=(416,452,42,23) actions=[2]{Press|Set Focus}
+            0.0.0.5.0.0.3 role=push button menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,has_popup,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu|Set Focus}
+            0.0.0.5.0.0.4 role=push button menu name='软制表符：4' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,has_popup,sensitive,showing,visible] ext=(458,452,88,23) actions=[2]{Show Menu|Set Focus}
+            0.0.0.5.0.0.5 role=push button menu name='UTF-8' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,has_popup,sensitive,showing,visible] ext=(546,452,52,23) actions=[2]{Show Menu|Set Focus}
+            0.0.0.5.0.0.6 role=push button menu name='LF' desc='行尾类型' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,has_popup,sensitive] ext=(0,0,0,0) actions=[2]{Show Menu|Set Focus}
+            0.0.0.5.0.0.7 role=push button menu name='正常' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,focused,has_popup,sensitive,showing,visible] ext=(598,452,42,23) actions=[2]{Show Menu|Set Focus}
+    0.0.1 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.2 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.3 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.4 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.5 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.6 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.7 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.8 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.9 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+    0.0.10 role=menu bar name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,0,640,31) actions=[0]
+      0.0.10.0 role=menu item name='文件(F)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,0,62,31) actions=[1]{Show Menu:Alt+F}
+        0.0.10.0.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.0.0.0 role=menu item name='新建(N)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,259,29) actions=[1]{Press:Ctrl+N}
+          0.0.10.0.0.1 role=menu item name='新建窗口(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,259,29) actions=[1]{Press:Ctrl+Shift+N}
+          0.0.10.0.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,259,5) actions=[0]
+          0.0.10.0.0.3 role=menu item name='打开(O)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,259,29) actions=[1]{Press:Ctrl+O}
+          0.0.10.0.0.4 role=menu item name='打开最近文件(R)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,259,29) actions=[1]{Show Menu:Alt+R}
+            0.0.10.0.0.4.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.0.0.4.0.0 role=menu item name='无项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,69,29) actions=[1]{Press}
+              0.0.10.0.0.4.0.1 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+              0.0.10.0.0.4.0.2 role=menu item name='清除列表' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press}
+          0.0.10.0.0.5 role=menu item name='打开方式(I)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,125,259,29) actions=[1]{Show Menu:Alt+I}
+            0.0.10.0.0.5.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.0.0.6 role=menu item name='打开文件夹(F)...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,259,29) actions=[1]{Press:Ctrl+T, O}
+          0.0.10.0.0.7 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,183,259,5) actions=[0]
+          0.0.10.0.0.8 role=menu item name='保存(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,188,259,29) actions=[1]{Press:Ctrl+S}
+          0.0.10.0.0.9 role=menu item name='另存为(A)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,259,29) actions=[1]{Press:Ctrl+Shift+S}
+          0.0.10.0.0.10 role=menu item name='另存为(指定编码)(G)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,246,259,29) actions=[1]{Show Menu:Alt+G}
+            0.0.10.0.0.10.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.0.0.11 role=menu item name='另存副本为(Y)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,275,259,29) actions=[1]{Press:Alt+Y}
+          0.0.10.0.0.12 role=menu item name='保存所有文档(V)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,304,259,29) actions=[1]{Press:Ctrl+L}
+          0.0.10.0.0.13 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,333,259,5) actions=[0]
+          0.0.10.0.0.14 role=menu item name='重新加载(D)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,338,259,29) actions=[1]{Press:F5}
+          0.0.10.0.0.15 role=menu item name='重新加载所有文档(L)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,367,259,29) actions=[1]{Press:Alt+L}
+          0.0.10.0.0.16 role=menu item name='打印/导出(P)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,396,259,29) actions=[1]{Show Menu:Alt+P}
+            0.0.10.0.0.16.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.0.0.16.0.0 role=menu item name='打印(P)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,195,29) actions=[1]{Press:Ctrl+P}
+              0.0.10.0.0.16.0.1 role=menu item name='打印预览(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,195,29) actions=[1]{Press:Alt+W}
+              0.0.10.0.0.16.0.2 role=menu item name='导出为 HTML(X)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,195,29) actions=[1]{Press:Alt+X}
+          0.0.10.0.0.17 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,425,259,5) actions=[0]
+          0.0.10.0.0.18 role=menu item name='关闭(C)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,430,259,29) actions=[1]{Press:Ctrl+W}
+          0.0.10.0.0.19 role=menu item name='关闭其他文档(T)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,459,259,29) actions=[1]{Press:Alt+T}
+          0.0.10.0.0.20 role=menu item name='关闭所有文档(E)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,488,259,29) actions=[1]{Press:Alt+E}
+          0.0.10.0.0.21 role=menu item name='关闭孤立文档(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,517,259,29) actions=[1]{Press:Alt+H}
+          0.0.10.0.0.22 role=menu item name='关闭窗口(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,546,259,29) actions=[1]{Press:Ctrl+Shift+W}
+          0.0.10.0.0.23 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,575,259,5) actions=[0]
+          0.0.10.0.0.24 role=menu item name='文件操作(I)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,580,259,29) actions=[1]{Show Menu:Alt+I}
+            0.0.10.0.0.24.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.0.0.24.0.0 role=menu item name='重命名...' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,162,29) actions=[1]{Press}
+              0.0.10.0.0.24.0.1 role=menu item name='删除' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,162,29) actions=[1]{Press}
+              0.0.10.0.0.24.0.2 role=menu item name='比较' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,162,29) actions=[1]{Press}
+              0.0.10.0.0.24.0.3 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,91,162,5) actions=[0]
+              0.0.10.0.0.24.0.4 role=menu item name='复制位置' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,162,29) actions=[1]{Press}
+              0.0.10.0.0.24.0.5 role=menu item name='复制文件名' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,125,162,29) actions=[1]{Press}
+              0.0.10.0.0.24.0.6 role=menu item name='打开所在文件夹(O)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,154,162,29) actions=[1]{Press:Alt+O}
+              0.0.10.0.0.24.0.7 role=menu item name='属性' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,183,162,29) actions=[1]{Press}
+          0.0.10.0.0.25 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,609,259,5) actions=[0]
+          0.0.10.0.0.26 role=menu item name='退出(Q)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,614,259,29) actions=[1]{Press:Ctrl+Q}
+      0.0.10.1 role=menu item name='编辑(E)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(62,0,63,31) actions=[1]{Show Menu:Alt+E}
+        0.0.10.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.1.0.0 role=menu item name='撤销(U)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,295,29) actions=[1]{Press:Ctrl+Z}
+          0.0.10.1.0.1 role=menu item name='重做(D)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,295,29) actions=[1]{Press:Ctrl+Shift+Z}
+          0.0.10.1.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,295,5) actions=[0]
+          0.0.10.1.0.3 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.1.0.4 role=menu item name='剪切(T)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,295,29) actions=[1]{Press:Ctrl+X}
+          0.0.10.1.0.5 role=menu item name='复制(C)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,96,295,29) actions=[1]{Press:Ctrl+C}
+          0.0.10.1.0.6 role=menu item name='复制为 HTML' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,125,295,29) actions=[1]{Press:Alt+H}
+          0.0.10.1.0.7 role=menu item name='复制文件位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,295,29) actions=[1]{Press}
+          0.0.10.1.0.8 role=menu item name='粘贴(P)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,183,295,29) actions=[1]{Press:Ctrl+V}
+          0.0.10.1.0.9 role=menu item name='粘贴选中内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,212,295,29) actions=[1]{Press:Ctrl+Shift+Ins}
+          0.0.10.1.0.10 role=menu item name='粘贴文件内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,241,295,29) actions=[1]{Press}
+          0.0.10.1.0.11 role=menu item name='交换剪贴板内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,270,295,29) actions=[1]{Press}
+          0.0.10.1.0.12 role=menu item name='粘贴剪贴板历史(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,299,295,29) actions=[1]{Press:Ctrl+Alt+Shift+V}
+          0.0.10.1.0.13 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,328,295,5) actions=[0]
+          0.0.10.1.0.14 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.1.0.15 role=menu item name='输入模式' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,333,295,29) actions=[1]{Show Menu}
+            0.0.10.1.0.15.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.1.0.15.0.0 role=menu item name='切换到下个输入模式' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,245,29) actions=[1]{Press:Ctrl+Alt+V}
+              0.0.10.1.0.15.0.1 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,245,5) actions=[0]
+              0.0.10.1.0.15.0.2 role=menu item name='正常' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,38,245,29) actions=[1]{Press}
+              0.0.10.1.0.15.0.3 role=menu item name='vi 模式' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,67,245,29) actions=[1]{Press}
+          0.0.10.1.0.16 role=menu item name='覆盖模式(I)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,362,295,29) actions=[1]{Press:Ins}
+          0.0.10.1.0.17 role=menu item name='只读模式(R)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,391,295,29) actions=[1]{Press:Alt+R}
+          0.0.10.1.0.18 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,420,295,5) actions=[0]
+          0.0.10.1.0.19 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.1.0.20 role=menu item name='查找(F)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,425,295,29) actions=[1]{Press:Ctrl+F}
+          0.0.10.1.0.21 role=menu item name='查找变体' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,454,295,29) actions=[1]{Show Menu}
+            0.0.10.1.0.21.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.1.0.21.0.0 role=menu item name='查找下一个(N)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,246,29) actions=[1]{Press:F3}
+              0.0.10.1.0.21.0.1 role=menu item name='查找上一个(V)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,246,29) actions=[1]{Press:Shift+F3}
+              0.0.10.1.0.21.0.2 role=menu item name='查找选中内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,246,29) actions=[1]{Press:Ctrl+H}
+              0.0.10.1.0.21.0.3 role=menu item name='向前查找选中内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,246,29) actions=[1]{Press:Ctrl+Shift+H}
+          0.0.10.1.0.22 role=menu item name='替换(R)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,483,295,29) actions=[1]{Press:Ctrl+R}
+          0.0.10.1.0.23 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,512,295,5) actions=[0]
+          0.0.10.1.0.24 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.1.0.25 role=menu item name='在文件中查找' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,517,295,29) actions=[1]{Press:Ctrl+Shift+F}
+          0.0.10.1.0.26 role=menu item name='在文件变体中查找' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,546,295,29) actions=[1]{Show Menu}
+            0.0.10.1.0.26.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.1.0.26.0.0 role=menu item name='跳到下一个匹配' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,267,29) actions=[1]{Press:F6}
+              0.0.10.1.0.26.0.1 role=menu item name='跳到上一个匹配' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,267,29) actions=[1]{Press:Shift+F6}
+              0.0.10.1.0.26.0.2 role=menu item name='在文件中查找(在新标签页中)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,267,29) actions=[1]{Press}
+              0.0.10.1.0.26.0.3 role=menu item name='剪切匹配的行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,267,29) actions=[1]{Press}
+              0.0.10.1.0.26.0.4 role=menu item name='复制匹配的行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,267,29) actions=[1]{Press}
+      0.0.10.2 role=menu item name='选择(C)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(125,0,64,31) actions=[1]{Show Menu:Alt+C}
+        0.0.10.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.2.0.0 role=menu item name='选择全部(A)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,328,29) actions=[1]{Press:Ctrl+A}
+          0.0.10.2.0.1 role=menu item name='取消选择(L)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,328,29) actions=[1]{Press:Ctrl+Shift+A}
+          0.0.10.2.0.2 role=menu item name='块选择方式(O)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,328,29) actions=[1]{Press:Ctrl+Shift+B}
+          0.0.10.2.0.3 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,91,328,5) actions=[0]
+          0.0.10.2.0.4 role=menu item name='切换注释' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,328,29) actions=[1]{Press:Ctrl+/}
+          0.0.10.2.0.5 role=menu item name='连接行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,328,29) actions=[1]{Press:Ctrl+J}
+          0.0.10.2.0.6 role=menu item name='大写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,328,29) actions=[1]{Show Menu}
+            0.0.10.2.0.6.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.2.0.6.0.0 role=menu item name='大写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,194,29) actions=[1]{Press:Ctrl+U}
+              0.0.10.2.0.6.0.1 role=menu item name='小写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,194,29) actions=[1]{Press:Ctrl+Shift+U}
+              0.0.10.2.0.6.0.2 role=menu item name='字首大写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,194,29) actions=[1]{Press:Ctrl+Alt+U}
+          0.0.10.2.0.7 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,183,328,5) actions=[0]
+          0.0.10.2.0.8 role=menu item name='清除缩进(C)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,188,328,29) actions=[1]{Press:Alt+C}
+          0.0.10.2.0.9 role=menu item name='将缩进转换为空格' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,328,29) actions=[1]{Press}
+          0.0.10.2.0.10 role=menu item name='将缩进转换为 Tab 空格' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,246,328,29) actions=[1]{Press}
+          0.0.10.2.0.11 role=menu item name='格式化缩进(F)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,275,328,29) actions=[1]{Press:Alt+F}
+          0.0.10.2.0.12 role=menu item name='对齐于(A)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,304,328,29) actions=[1]{Press}
+          0.0.10.2.0.13 role=menu item name='应用文本换行(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,333,328,29) actions=[1]{Press:Alt+W}
+          0.0.10.2.0.14 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,362,328,5) actions=[0]
+          0.0.10.2.0.15 role=menu item name='添加插入符到光标上方' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,367,328,29) actions=[1]{Press:Ctrl+Alt+Up}
+          0.0.10.2.0.16 role=menu item name='添加插入符到光标下方' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,396,328,29) actions=[1]{Press:Ctrl+Alt+Down}
+          0.0.10.2.0.17 role=menu item name='添加光标到行尾' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,425,328,29) actions=[1]{Press:Alt+Shift+I}
+          0.0.10.2.0.18 role=menu item name='查找并选中下一个匹配项' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,454,328,29) actions=[1]{Press:Alt+J}
+          0.0.10.2.0.19 role=menu item name='查找并选中所有匹配项' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,483,328,29) actions=[1]{Press:Ctrl+Alt+Shift+J}
+      0.0.10.3 role=menu item name='视图(V)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(189,0,63,31) actions=[1]{Show Menu:Alt+V}
+        0.0.10.3.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.3.0.0 role=menu item name='拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,268,29) actions=[1]{Show Menu}
+            0.0.10.3.0.0.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.0.0.0 role=menu item name='上一个拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,315,29) actions=[1]{Press:Shift+F8}
+              0.0.10.3.0.0.0.1 role=menu item name='下一个拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,315,29) actions=[1]{Press:F8}
+              0.0.10.3.0.0.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,315,5) actions=[0]
+              0.0.10.3.0.0.0.3 role=menu item name='左侧拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.4 role=menu item name='右侧拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,96,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.5 role=menu item name='上方拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.6 role=menu item name='下方拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.7 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,183,315,5) actions=[0]
+              0.0.10.3.0.0.0.8 role=menu item name='垂直拆分(R)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,188,315,29) actions=[1]{Press:Ctrl+Shift+L}
+              0.0.10.3.0.0.0.9 role=menu item name='水平拆分(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,315,29) actions=[1]{Press:Ctrl+Shift+T}
+              0.0.10.3.0.0.0.10 role=menu item name='移动文档到新的垂直拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,246,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.11 role=menu item name='移动文档到新的水平拆分视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,275,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.12 role=menu item name='切换方向' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,304,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.13 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,333,315,5) actions=[0]
+              0.0.10.3.0.0.0.14 role=menu item name='关闭当前视图(O)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,338,315,29) actions=[1]{Press:Ctrl+Shift+R}
+              0.0.10.3.0.0.0.15 role=menu item name='关闭不活动视图' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,367,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.16 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,396,315,5) actions=[0]
+              0.0.10.3.0.0.0.17 role=menu item name='隐藏不活动视图' ifaces=[Accessible,Action,Collection,Component] states=[checkable] ext=(4,401,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.18 role=menu item name='打开/关闭滚动同步' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,430,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.19 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,459,315,5) actions=[0]
+              0.0.10.3.0.0.0.20 role=menu item name='左移拆分线' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,464,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.21 role=menu item name='右移拆分线' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,493,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.22 role=menu item name='上移拆分线' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,522,315,29) actions=[1]{Press}
+              0.0.10.3.0.0.0.23 role=menu item name='下移拆分线' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,551,315,29) actions=[1]{Press}
+          0.0.10.3.0.1 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,268,5) actions=[0]
+          0.0.10.3.0.2 role=menu item name='工具视图(V)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,38,268,29) actions=[1]{Show Menu:Alt+V}
+            0.0.10.3.0.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.2.0.0 role=menu item name='显示侧边栏(B)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,251,29) actions=[1]{Press:Ctrl+Alt+Shift+F}
+              0.0.10.3.0.2.0.1 role=menu item name='隐藏所有工具视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,251,5) actions=[0]
+              0.0.10.3.0.2.0.3 role=menu item name='显示输出' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,67,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.4 role=menu item name='显示诊断' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,96,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.5 role=menu item name='显示文档' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,125,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.6 role=menu item name='显示搜索' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,154,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.7 role=menu item name='显示项目' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,183,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.8 role=menu item name='显示Git' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,212,251,29) actions=[1]{Press:Alt+G}
+              0.0.10.3.0.2.0.9 role=menu item name='显示项目' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,241,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.10 role=menu item name='显示终端' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,270,251,29) actions=[1]{Press}
+              0.0.10.3.0.2.0.11 role=menu item name='显示符号摘要' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,299,251,29) actions=[1]{Press}
+          0.0.10.3.0.3 role=menu item name='侧边栏按钮' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,268,29) actions=[1]{Show Menu}
+            0.0.10.3.0.3.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.3.0.0 role=menu item name='显示 输出 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.1 role=menu item name='显示 诊断 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,33,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.2 role=menu item name='显示 文档 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,62,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.3 role=menu item name='显示 搜索 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,91,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.4 role=menu item name='显示 项目 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,120,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.5 role=menu item name='显示 Git 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,149,162,29) actions=[1]{Press:Alt+G}
+              0.0.10.3.0.3.0.6 role=menu item name='显示 项目 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,178,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.7 role=menu item name='显示 终端 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,207,162,29) actions=[1]{Press}
+              0.0.10.3.0.3.0.8 role=menu item name='显示 符号摘要 按钮' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,236,162,29) actions=[1]{Press}
+          0.0.10.3.0.4 role=menu item name='聚焦工具视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,96,268,29) actions=[1]{Show Menu}
+            0.0.10.3.0.4.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.4.0.0 role=menu item name='聚焦 输出' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.1 role=menu item name='聚焦 诊断' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.2 role=menu item name='聚焦 文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.3 role=menu item name='聚焦 搜索' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.4 role=menu item name='聚焦 项目' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.5 role=menu item name='聚焦 Git' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,149,111,29) actions=[1]{Press:Alt+G}
+              0.0.10.3.0.4.0.6 role=menu item name='聚焦 项目' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,178,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.7 role=menu item name='聚焦 终端' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,207,111,29) actions=[1]{Press}
+              0.0.10.3.0.4.0.8 role=menu item name='聚焦 符号摘要' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,236,111,29) actions=[1]{Press}
+          0.0.10.3.0.5 role=menu item name='窗口(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,268,29) actions=[1]{Show Menu:Alt+W}
+            0.0.10.3.0.5.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.3.0.6 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,154,268,5) actions=[0]
+          0.0.10.3.0.7 role=menu item name='增大字体' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,159,268,29) actions=[1]{Press:Ctrl++}
+          0.0.10.3.0.8 role=menu item name='缩小字体' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,188,268,29) actions=[1]{Press:Ctrl+-}
+          0.0.10.3.0.9 role=menu item name='重置字体大小' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,268,29) actions=[1]{Press:Ctrl+0}
+          0.0.10.3.0.10 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,246,268,5) actions=[0]
+          0.0.10.3.0.11 role=menu item name='编辑器配色主题(E)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,251,268,29) actions=[1]{Show Menu:Alt+E}
+            0.0.10.3.0.11.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.3.0.12 role=menu item name='换行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,280,268,29) actions=[1]{Show Menu}
+            0.0.10.3.0.12.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.12.0.0 role=menu item name='动态文本换行(D)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,225,29) actions=[1]{Press:Alt+D}
+              0.0.10.3.0.12.0.1 role=menu item name='动态文本换行标识符' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,225,29) actions=[1]{Show Menu}
+                0.0.10.3.0.12.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.3.0.12.0.1.0.0 role=menu item name='关闭(O)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,4,121,29) actions=[1]{Press:Alt+O}
+                  0.0.10.3.0.12.0.1.0.1 role=menu item name='按照行号(L)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,33,121,29) actions=[1]{Press:Alt+L}
+                  0.0.10.3.0.12.0.1.0.2 role=menu item name='总是打开(A)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,121,29) actions=[1]{Press:Alt+A}
+              0.0.10.3.0.12.0.2 role=menu item name='静态文本折行' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,225,29) actions=[1]{Press}
+              0.0.10.3.0.12.0.3 role=menu item name='显示静态自动换行标记(W)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,91,225,29) actions=[1]{Press:Alt+W}
+          0.0.10.3.0.13 role=menu item name='边框' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,309,268,29) actions=[1]{Show Menu}
+            0.0.10.3.0.13.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.13.0.0 role=menu item name='显示图标边框(I)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,4,161,29) actions=[1]{Press:Alt+I}
+              0.0.10.3.0.13.0.1 role=menu item name='显示行号(L)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,33,161,29) actions=[1]{Press:Alt+L}
+              0.0.10.3.0.13.0.2 role=menu item name='显示滚动条标记(B)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,161,29) actions=[1]{Press:Alt+B}
+              0.0.10.3.0.13.0.3 role=menu item name='显示滚动条缩略图' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,91,161,29) actions=[1]{Press}
+          0.0.10.3.0.14 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,338,268,5) actions=[0]
+          0.0.10.3.0.15 role=menu item name='代码折叠(C)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,343,268,29) actions=[1]{Show Menu:Alt+C}
+            0.0.10.3.0.15.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.3.0.15.0.0 role=menu item name='显示折叠标记(M)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,150,29) actions=[1]{Press:Alt+M}
+              0.0.10.3.0.15.0.1 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,150,5) actions=[0]
+              0.0.10.3.0.15.0.2 role=menu item name='开关当前节点' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,38,150,29) actions=[1]{Press}
+              0.0.10.3.0.15.0.3 role=menu item name='开关包含的节点' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,150,29) actions=[1]{Press}
+              0.0.10.3.0.15.0.4 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,150,5) actions=[0]
+              0.0.10.3.0.15.0.5 role=menu item name='折叠顶层节点' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,101,150,29) actions=[1]{Press}
+              0.0.10.3.0.15.0.6 role=menu item name='展开顶层节点' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,130,150,29) actions=[1]{Press}
+          0.0.10.3.0.16 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,372,268,5) actions=[0]
+          0.0.10.3.0.17 role=menu item name='自动重新加载文档' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,377,268,29) actions=[1]{Press}
+          0.0.10.3.0.18 role=menu item name='显示不可打印空格' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,406,268,29) actions=[1]{Press}
+          0.0.10.3.0.19 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,435,268,5) actions=[0]
+          0.0.10.3.0.20 role=menu item name='全屏模式(U)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,440,268,29) actions=[1]{Press:F11}
+          0.0.10.3.0.21 role=menu item name='强制从右向左 (RTL) 方向(F)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,469,268,29) actions=[1]{Press:Alt+F}
+      0.0.10.4 role=menu item name='转到(G)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(252,0,64,31) actions=[1]{Show Menu:Alt+G}
+        0.0.10.4.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.4.0.0 role=menu item name='快速打开(Q)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,257,29) actions=[1]{Press:Ctrl+Alt+O}
+          0.0.10.4.0.1 role=menu item name='上次使用的视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,257,29) actions=[1]{Press:Ctrl+Tab}
+          0.0.10.4.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,257,5) actions=[0]
+          0.0.10.4.0.3 role=menu item name='跳转到行(G)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,257,29) actions=[1]{Press:Ctrl+G}
+          0.0.10.4.0.4 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,257,5) actions=[0]
+          0.0.10.4.0.5 role=menu item name='上一个文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,101,257,29) actions=[1]{Press:Alt+Up}
+          0.0.10.4.0.6 role=menu item name='下一个文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,130,257,29) actions=[1]{Press:Alt+Down}
+          0.0.10.4.0.7 role=menu item name='显示活动文档(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,159,257,29) actions=[1]{Press:Alt+S}
+          0.0.10.4.0.8 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,188,257,5) actions=[0]
+          0.0.10.4.0.9 role=menu item name='下一个标签页(N)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,193,257,29) actions=[1]{Press:Alt+Right}
+          0.0.10.4.0.10 role=menu item name='上一个标签页(P)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,222,257,29) actions=[1]{Press:Alt+Left}
+          0.0.10.4.0.11 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,251,257,5) actions=[0]
+          0.0.10.4.0.12 role=menu item name='跳转到上一个位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,256,257,29) actions=[1]{Press:Ctrl+1}
+          0.0.10.4.0.13 role=menu item name='跳转到下一个位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,285,257,29) actions=[1]{Press:Ctrl+Shift+1}
+          0.0.10.4.0.14 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,314,257,5) actions=[0]
+          0.0.10.4.0.15 role=menu item name='转到上一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,319,257,29) actions=[1]{Press:Ctrl+E}
+          0.0.10.4.0.16 role=menu item name='转到下一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,348,257,29) actions=[1]{Press:Ctrl+Shift+E}
+          0.0.10.4.0.17 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,377,257,5) actions=[0]
+          0.0.10.4.0.18 role=menu item name='转到上一个已修改行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,382,257,29) actions=[1]{Press}
+          0.0.10.4.0.19 role=menu item name='转到下一个已修改行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,411,257,29) actions=[1]{Press}
+          0.0.10.4.0.20 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,440,257,5) actions=[0]
+          0.0.10.4.0.21 role=menu item name='转到匹配的括号' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,445,257,29) actions=[1]{Press:Ctrl+6}
+          0.0.10.4.0.22 role=menu item name='选择到匹配的括号' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,474,257,29) actions=[1]{Press:Ctrl+Shift+6}
+          0.0.10.4.0.23 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,503,257,5) actions=[0]
+          0.0.10.4.0.24 role=menu item name='书签(B)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,508,257,29) actions=[1]{Show Menu:Alt+B}
+            0.0.10.4.0.24.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.4.0.24.0.0 role=menu item name='打开/关闭书签(B)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,206,29) actions=[1]{Press:Ctrl+B}
+              0.0.10.4.0.24.0.1 role=menu item name='清除全部书签(A)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,206,29) actions=[1]{Press:Alt+A}
+      0.0.10.5 role=menu item name='项目(P)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(316,0,63,31) actions=[1]{Show Menu:Alt+P}
+        0.0.10.5.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.5.0.0 role=menu item name='激活上一个项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,250,29) actions=[1]{Press:Ctrl+Alt+Left}
+          0.0.10.5.0.1 role=menu item name='激活下一个项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,250,29) actions=[1]{Press:Ctrl+Alt+Right}
+          0.0.10.5.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,250,5) actions=[0]
+          0.0.10.5.0.3 role=menu item name='查找' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press:Alt+1}
+          0.0.10.5.0.4 role=menu item name='跳转到(G)…' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press:Alt+G}
+          0.0.10.5.0.5 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.5.0.6 role=menu item name='关闭项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,67,250,29) actions=[1]{Press}
+          0.0.10.5.0.7 role=menu item name='关闭所有项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,96,250,29) actions=[1]{Press}
+          0.0.10.5.0.8 role=menu item name='关闭孤立项目' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,125,250,29) actions=[1]{Press}
+          0.0.10.5.0.9 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,154,250,5) actions=[0]
+          0.0.10.5.0.10 role=menu item name='重新加载所有项目' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,159,250,29) actions=[1]{Press}
+          0.0.10.5.0.11 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,188,250,5) actions=[0]
+          0.0.10.5.0.12 role=menu item name='项目任务列表' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,193,250,29) actions=[1]{Press}
+      0.0.10.6 role=menu item name='LSP 客户端(L)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(379,0,101,31) actions=[1]{Show Menu:Alt+L}
+        0.0.10.6.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.6.0.0 role=menu item name='跳转到定义' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,266,29) actions=[1]{Press}
+          0.0.10.6.0.1 role=menu item name='跳转到声明' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,266,29) actions=[1]{Press}
+          0.0.10.6.0.2 role=menu item name='转到类型定义' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,266,29) actions=[1]{Press}
+          0.0.10.6.0.3 role=menu item name='搜索引用' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press:Ctrl+Alt+L}
+          0.0.10.6.0.4 role=menu item name='查找实现' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,91,266,29) actions=[1]{Press}
+          0.0.10.6.0.5 role=menu item name='切换头文件/源文件' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press:F12}
+          0.0.10.6.0.6 role=menu item name='展开宏' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press}
+          0.0.10.6.0.7 role=menu item name='高亮' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,120,266,29) actions=[1]{Press}
+          0.0.10.6.0.8 role=menu item name='符号信息' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,149,266,29) actions=[1]{Press}
+          0.0.10.6.0.9 role=menu item name='搜索并转到符号' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,178,266,29) actions=[1]{Press:Ctrl+Alt+P}
+          0.0.10.6.0.10 role=menu item name='格式化' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,207,266,29) actions=[1]{Press:Ctrl+T, F}
+          0.0.10.6.0.11 role=menu item name='重命名' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press:F2}
+          0.0.10.6.0.12 role=menu item name='代码操作' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Show Menu:Alt+Return}
+            0.0.10.6.0.12.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.6.0.13 role=menu item name='展开所选' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,236,266,29) actions=[1]{Press:Ctrl+2}
+          0.0.10.6.0.14 role=menu item name='收缩所选' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,265,266,29) actions=[1]{Press:Ctrl+Shift+2}
+          0.0.10.6.0.15 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,294,266,5) actions=[0]
+          0.0.10.6.0.16 role=menu item name='关闭所有动态参考标签页' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,299,266,29) actions=[1]{Press}
+          0.0.10.6.0.17 role=menu item name='全部暂停' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,328,266,29) actions=[1]{Press}
+          0.0.10.6.0.18 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,357,266,5) actions=[0]
+          0.0.10.6.0.19 role=menu item name='重启 LSP 服务器' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,362,266,29) actions=[1]{Press:Alt+L}
+          0.0.10.6.0.20 role=menu item name='重启所有 LSP 服务器' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,391,266,29) actions=[1]{Press:Alt+S}
+          0.0.10.6.0.21 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,420,266,5) actions=[0]
+          0.0.10.6.0.22 role=menu item name='更多选项' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,425,266,29) actions=[1]{Show Menu}
+            0.0.10.6.0.22.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.6.0.22.0.0 role=menu item name='显示选定的完成文档' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked] ext=(4,4,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.1 role=menu item name='启用自动完成签名帮助' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,33,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.2 role=menu item name='引用中包含声明' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,62,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.3 role=menu item name='完成函数时添加圆括号' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,91,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.4 role=menu item name='显示悬停信息' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,120,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.5 role=menu item name='输入时格式化' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,149,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.6 role=menu item name='增量文档同步' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,178,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.7 role=menu item name='突出显示转到位置' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,207,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.8 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,236,182,5) actions=[0]
+              0.0.10.6.0.22.0.9 role=menu item name='显示诊断通知' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,241,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.10 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,270,182,5) actions=[0]
+              0.0.10.6.0.22.0.11 role=menu item name='显示消息' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,275,182,29) actions=[1]{Press}
+              0.0.10.6.0.22.0.12 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+              0.0.10.6.0.22.0.13 role=menu item name='服务器内存使用率' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press}
+      0.0.10.7 role=menu item name='会话(I)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(480,0,59,31) actions=[1]{Show Menu:Alt+I}
+        0.0.10.7.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.7.0.0 role=menu item name='新建会话(N)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,145,29) actions=[1]{Press:Alt+N}
+          0.0.10.7.0.1 role=menu item name='最近会话(R)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,145,29) actions=[1]{Show Menu:Alt+R}
+            0.0.10.7.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.7.0.2 role=menu item name='所有会话(A)' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,62,145,29) actions=[1]{Show Menu:Alt+A}
+            0.0.10.7.0.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.7.0.3 role=menu item name='管理会话(M)...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,145,29) actions=[1]{Press:Alt+M}
+          0.0.10.7.0.4 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,120,145,5) actions=[0]
+          0.0.10.7.0.5 role=menu item name='保存会话(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,145,29) actions=[1]{Press:Alt+S}
+          0.0.10.7.0.6 role=menu item name='会话另存为(A)...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,145,29) actions=[1]{Press:Alt+A}
+      0.0.10.8 role=menu item name='工具(T)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(539,0,63,31) actions=[1]{Show Menu:Alt+T}
+        0.0.10.8.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.8.0.0 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.8.0.1 role=menu item name='模式(M)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,318,29) actions=[1]{Show Menu:Alt+M}
+            0.0.10.8.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.8.0.2 role=menu item name='语法加亮(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,318,29) actions=[1]{Show Menu:Alt+H}
+            0.0.10.8.0.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.8.0.3 role=menu item name='缩进(I)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,318,29) actions=[1]{Show Menu:Alt+I}
+            0.0.10.8.0.3.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.8.0.4 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,91,318,5) actions=[0]
+          0.0.10.8.0.5 role=menu item name='编码(E)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,96,318,29) actions=[1]{Show Menu:Alt+E}
+            0.0.10.8.0.5.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.8.0.6 role=menu item name='添加字节顺序标记 (BOM) (B)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,125,318,29) actions=[1]{Press:Alt+B}
+          0.0.10.8.0.7 role=menu item name='行尾(E)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,154,318,29) actions=[1]{Show Menu:Alt+E}
+            0.0.10.8.0.7.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.7.0.0 role=menu item name='UNIX' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,139,29) actions=[1]{Press:Alt+U}
+              0.0.10.8.0.7.0.1 role=menu item name='Windows/DOS' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,33,139,29) actions=[1]{Press:Alt+W}
+              0.0.10.8.0.7.0.2 role=menu item name='Macintosh' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,139,29) actions=[1]{Press:Alt+M}
+          0.0.10.8.0.8 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,183,318,5) actions=[0]
+          0.0.10.8.0.9 role=menu item name='显示终端面板(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,188,318,29) actions=[1]{Press:F4}
+          0.0.10.8.0.10 role=menu item name='聚焦终端面板' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,318,29) actions=[1]{Press:Ctrl+Shift+F4}
+          0.0.10.8.0.11 role=menu item name='垂直拆分终端(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,246,318,29) actions=[1]{Press:Alt+S}
+          0.0.10.8.0.12 role=menu item name='水平拆分终端(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,275,318,29) actions=[1]{Press:Alt+S}
+          0.0.10.8.0.13 role=menu item name='新建终端标签页(N)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,304,318,29) actions=[1]{Press:Alt+N}
+          0.0.10.8.0.14 role=menu item name='管道到终端(P)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,333,318,29) actions=[1]{Press:Alt+P}
+          0.0.10.8.0.15 role=menu item name='以当前文档同步终端(Y)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,362,318,29) actions=[1]{Press:Alt+Y}
+          0.0.10.8.0.16 role=menu item name='运行当前文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,391,318,29) actions=[1]{Press}
+          0.0.10.8.0.17 role=menu item name='通过命令过滤(F)...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,420,318,29) actions=[1]{Press:Ctrl+\}
+          0.0.10.8.0.18 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,449,318,5) actions=[0]
+          0.0.10.8.0.19 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.8.0.20 role=menu item name='脚本(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,454,318,29) actions=[1]{Show Menu:Alt+S}
+            0.0.10.8.0.20.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.20.0.0 role=menu item name='Emmet' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,74,29) actions=[1]{Show Menu}
+                0.0.10.8.0.20.0.0.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.20.0.0.0.0 role=menu item name='展开缩写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.1 role=menu item name='用标签包围' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.2 role=menu item name='移动光标至匹配的标签' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.3 role=menu item name='选择 HTML/XML 标签内的内容' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.4 role=menu item name='选择 HTML/XML 标签内的内容与标签本身' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.5 role=menu item name='切换注释' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,149,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.6 role=menu item name='转到下一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,178,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.7 role=menu item name='转到上一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,207,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.8 role=menu item name='选中下一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,236,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.9 role=menu item name='选中上一个编辑位置' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,265,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.10 role=menu item name='删除光标所在处的标签' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,294,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.11 role=menu item name='拆分或合并标签' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,323,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.12 role=menu item name='计算简单的数学表达式' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,352,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.13 role=menu item name='数字减小1' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,381,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.14 role=menu item name='数字减小10' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,410,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.15 role=menu item name='数字减小0.1' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,439,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.16 role=menu item name='数字增加1' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,468,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.17 role=menu item name='数字增加10' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,497,270,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.0.0.18 role=menu item name='数字增加0.1' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,526,270,29) actions=[1]{Press}
+              0.0.10.8.0.20.0.1 role=menu item name='导航' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,74,29) actions=[1]{Show Menu}
+                0.0.10.8.0.20.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.20.0.1.0.0 role=menu item name='移动光标至上一个匹配的缩进' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,313,29) actions=[1]{Press:Alt+Shift+Up}
+                  0.0.10.8.0.20.0.1.0.1 role=menu item name='移动光标至下一个匹配的缩进' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,313,29) actions=[1]{Press:Alt+Shift+Down}
+                  0.0.10.8.0.20.0.1.0.2 role=menu item name='移动光标到下一个空白行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,313,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.1.0.3 role=menu item name='移动光标到上一个空白行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,313,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.1.0.4 role=menu item name='跳转到下一段落' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,313,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.1.0.5 role=menu item name='跳转到上一段落' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,149,313,29) actions=[1]{Press}
+              0.0.10.8.0.20.0.2 role=menu item name='编辑' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,74,29) actions=[1]{Show Menu}
+                0.0.10.8.0.20.0.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.20.0.2.0.0 role=menu item name='移除行末空格' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.1 role=menu item name='移除行首空格' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.2 role=menu item name='移除行末和行首空格' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.3 role=menu item name='连接行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.4 role=menu item name='向下移动一行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,367,29) actions=[1]{Press:Ctrl+Shift+Down}
+                  0.0.10.8.0.20.0.2.0.5 role=menu item name='向上移动一行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,149,367,29) actions=[1]{Press:Ctrl+Shift+Up}
+                  0.0.10.8.0.20.0.2.0.6 role=menu item name='向下复制选中的行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,178,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.7 role=menu item name='向上复制选中的行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,207,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.8 role=menu item name='复制选中的文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,236,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.9 role=menu item name='URI 编码选中的文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,265,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.10 role=menu item name='URI 解码选中的文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,294,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.11 role=menu item name='移除空行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,323,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.12 role=menu item name='移除重复行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,352,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.13 role=menu item name='移除重复行并按字母顺序排序选定的文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,381,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.14 role=menu item name='按语言习惯排序文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,410,367,29) actions=[1]{Press}
+                  0.0.10.8.0.20.0.2.0.15 role=menu item name='按字母顺序排序选定的文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,439,367,29) actions=[1]{Press}
+          0.0.10.8.0.21 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,483,318,5) actions=[0]
+          0.0.10.8.0.22 role=menu item name='切换到命令行' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,488,318,29) actions=[1]{Press:F7}
+          0.0.10.8.0.23 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,517,318,5) actions=[0]
+          0.0.10.8.0.24 role=menu item name='调用代码补全' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,522,318,29) actions=[1]{Press:Ctrl+Space}
+          0.0.10.8.0.25 role=menu item name='单词补全' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,551,318,29) actions=[1]{Show Menu}
+            0.0.10.8.0.25.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.25.0.0 role=menu item name='重新使用以下单词' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,186,29) actions=[1]{Press:Ctrl+9}
+              0.0.10.8.0.25.0.1 role=menu item name='重新使用以上单词' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,186,29) actions=[1]{Press:Ctrl+8}
+              0.0.10.8.0.25.0.2 role=menu item name='Shell 补全' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,186,29) actions=[1]{Press}
+          0.0.10.8.0.26 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,580,318,5) actions=[0]
+          0.0.10.8.0.27 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.8.0.28 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.8.0.29 role=separator name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[0]
+          0.0.10.8.0.30 role=menu item name='拼写' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,585,318,29) actions=[1]{Show Menu}
+            0.0.10.8.0.30.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.30.0.0 role=menu item name='自动拼写检查' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,4,316,29) actions=[1]{Press:Ctrl+Shift+O}
+              0.0.10.8.0.30.0.1 role=menu item name='拼写检查(S)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,316,29) actions=[1]{Press:Alt+S}
+              0.0.10.8.0.30.0.2 role=menu item name='拼写检查 (从光标位置开始)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,316,29) actions=[1]{Press}
+              0.0.10.8.0.30.0.3 role=menu item name='更改词典…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,316,29) actions=[1]{Press}
+              0.0.10.8.0.30.0.4 role=menu item name='清除词典序列' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,120,316,29) actions=[1]{Press}
+          0.0.10.8.0.31 role=menu item name='外部工具' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,614,318,29) actions=[1]{Show Menu}
+            0.0.10.8.0.31.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.31.0.0 role=menu item name='工具' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,67,29) actions=[1]{Show Menu}
+                0.0.10.8.0.31.0.0.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.31.0.0.0.0 role=menu item name='Clang 格式化整个文件' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,229,29) actions=[1]{Press:Alt+C}
+                  0.0.10.8.0.31.0.0.0.1 role=menu item name='Clang 格式化选中文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,229,29) actions=[1]{Press:Alt+L}
+                  0.0.10.8.0.31.0.0.0.2 role=menu item name='编译运行 cpp' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,229,29) actions=[1]{Press}
+                  0.0.10.8.0.31.0.0.0.3 role=menu item name='搜索选中文本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,229,29) actions=[1]{Press}
+                  0.0.10.8.0.31.0.0.0.4 role=menu item name='插入 UUID' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,229,29) actions=[1]{Press:Alt+U}
+                  0.0.10.8.0.31.0.0.0.5 role=menu item name='JSON 格式化整个文件' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,149,229,29) actions=[1]{Press:Alt+J}
+                  0.0.10.8.0.31.0.0.0.6 role=menu item name='使用 Prettier 格式化当前文件' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,178,229,29) actions=[1]{Press:Alt+P}
+                  0.0.10.8.0.31.0.0.0.7 role=menu item name='运行脚本' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,207,229,29) actions=[1]{Press}
+                  0.0.10.8.0.31.0.0.0.8 role=menu item name='使用 Rust Fmt 格式化整个文件' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,236,229,29) actions=[1]{Press:Alt+R}
+                  0.0.10.8.0.31.0.0.0.9 role=menu item name='搜索 KDE API' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,265,229,29) actions=[1]{Press:Alt+K}
+                  0.0.10.8.0.31.0.0.0.10 role=menu item name='搜索 Qt API' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,294,229,29) actions=[1]{Press:Alt+Q}
+                  0.0.10.8.0.31.0.0.0.11 role=menu item name='XML 格式化整个文件' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,323,229,29) actions=[1]{Press:Alt+X}
+              0.0.10.8.0.31.0.1 role=menu item name='Git' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,67,29) actions=[1]{Show Menu:Alt+G}
+                0.0.10.8.0.31.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.31.0.1.0.0 role=menu item name='git-cola' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,87,29) actions=[1]{Press:Alt+G}
+                  0.0.10.8.0.31.0.1.0.1 role=menu item name='git blame' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,87,29) actions=[1]{Press:Alt+B}
+                  0.0.10.8.0.31.0.1.0.2 role=menu item name='gitk' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,87,29) actions=[1]{Press:Alt+I}
+              0.0.10.8.0.31.0.2 role=menu item name='Go' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,67,29) actions=[1]{Show Menu:Alt+O}
+                0.0.10.8.0.31.0.2.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.31.0.2.0.0 role=menu item name='使用 Go Fmt 格式化整个文件' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,219,29) actions=[1]{Press:Alt+F}
+                  0.0.10.8.0.31.0.2.0.1 role=menu item name='GoImports 完整文件' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,219,29) actions=[1]{Press:Alt+G}
+              0.0.10.8.0.31.0.3 role=menu item name='Qt' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,67,29) actions=[1]{Show Menu:Alt+Q}
+                0.0.10.8.0.31.0.3.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+                  0.0.10.8.0.31.0.3.0.0 role=menu item name='Qt Quick 2 预览' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,4,122,29) actions=[1]{Press:Alt+Q}
+              0.0.10.8.0.31.0.4 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,120,67,5) actions=[0]
+              0.0.10.8.0.31.0.5 role=menu item name='配置...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,67,29) actions=[1]{Press}
+          0.0.10.8.0.32 role=menu item name='诊断视图' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,643,318,29) actions=[1]{Show Menu}
+            0.0.10.8.0.32.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.32.0.0 role=menu item name='快速修复' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,283,29) actions=[1]{Press:Ctrl+.}
+              0.0.10.8.0.32.0.1 role=menu item name='下一项' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,283,29) actions=[1]{Press:Alt+Shift+Right}
+              0.0.10.8.0.32.0.2 role=menu item name='上一项' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,283,29) actions=[1]{Press:Alt+Shift+Left}
+              0.0.10.8.0.32.0.3 role=menu item name='清除诊断信息过滤器' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,283,29) actions=[1]{Press:Alt+Shift+C}
+              0.0.10.8.0.32.0.4 role=menu item name='显示悬停信息' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,120,283,29) actions=[1]{Press}
+          0.0.10.8.0.33 role=menu item name='文本转语音' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,672,318,29) actions=[1]{Show Menu}
+            0.0.10.8.0.33.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.8.0.33.0.0 role=menu item name='朗读当前选中文本或者文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,186,29) actions=[1]{Press}
+              0.0.10.8.0.33.0.1 role=menu item name='停止当前输出' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,186,29) actions=[1]{Press}
+              0.0.10.8.0.33.0.2 role=menu item name='暂停当前输出' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,186,29) actions=[1]{Press}
+              0.0.10.8.0.33.0.3 role=menu item name='继续当前输出' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,91,186,29) actions=[1]{Press}
+      0.0.10.9 role=menu item name='设置(S)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(602,0,63,31) actions=[1]{Show Menu:Alt+S}
+        0.0.10.9.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.9.0.0 role=menu item name='' ifaces=[Accessible,Action,Collection] states=[] ext=<none> actions=[1]{Press}
+          0.0.10.9.0.1 role=menu item name='窗口配色方案(W)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,281,29) actions=[1]{Show Menu:Alt+W}
+            0.0.10.9.0.1.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.9.0.1.0.0 role=menu item name='默认' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,152,29) actions=[1]{Press}
+              0.0.10.9.0.1.0.1 role=menu item name='Breeze 微风经典' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,33,152,29) actions=[1]{Press:Alt+B}
+              0.0.10.9.0.1.0.2 role=menu item name='Breeze 微风深色' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,152,29) actions=[1]{Press:Alt+R}
+              0.0.10.9.0.1.0.3 role=menu item name='Breeze 微风浅色' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,91,152,29) actions=[1]{Press:Alt+E}
+              0.0.10.9.0.1.0.4 role=menu item name='Oxygen 轻氧' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,120,152,29) actions=[1]{Press:Alt+O}
+              0.0.10.9.0.1.0.5 role=menu item name='Oxygen 轻氧冷色' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,149,152,29) actions=[1]{Press:Alt+X}
+              0.0.10.9.0.1.0.6 role=menu item name='Oxygen 轻氧深色' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,178,152,29) actions=[1]{Press:Alt+Y}
+          0.0.10.9.0.2 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,33,281,5) actions=[0]
+          0.0.10.9.0.3 role=menu item name='显示菜单栏(M)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,38,281,29) actions=[1]{Press:Ctrl+M}
+          0.0.10.9.0.4 role=menu item name='显示工具栏' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,67,281,29) actions=[1]{Show Menu}
+            0.0.10.9.0.4.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+              0.0.10.9.0.4.0.0 role=menu item name='主工具栏' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,4,143,29) actions=[1]{Press}
+              0.0.10.9.0.4.0.1 role=menu item name='多层菜单工具栏' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,33,143,29) actions=[1]{Press}
+              0.0.10.9.0.4.0.2 role=menu item name='项目插件' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,62,143,29) actions=[1]{Press}
+          0.0.10.9.0.5 role=menu item name='显示状态栏(A)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,96,281,29) actions=[1]{Press:Alt+A}
+          0.0.10.9.0.6 role=menu item name='显示标签页(T)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,125,281,29) actions=[1]{Press:Alt+T}
+          0.0.10.9.0.7 role=menu item name='在标题栏显示路径(W)' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(4,154,281,29) actions=[1]{Press:Alt+W}
+          0.0.10.9.0.8 role=menu item name='显示导航栏' ifaces=[Accessible,Action,Collection,Component] states=[checkable,checked,enabled,sensitive] ext=(4,183,281,29) actions=[1]{Press}
+          0.0.10.9.0.9 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,212,281,5) actions=[0]
+          0.0.10.9.0.10 role=menu item name='配置语言(L)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,217,281,29) actions=[1]{Press:Alt+L}
+          0.0.10.9.0.11 role=menu item name='配置键盘快捷键(H)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,246,281,29) actions=[1]{Press:Ctrl+Alt+,}
+          0.0.10.9.0.12 role=menu item name='配置工具栏(B)...' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,275,281,29) actions=[1]{Press:Alt+B}
+          0.0.10.9.0.13 role=menu item name='配置 Kate(C)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,304,281,29) actions=[1]{Press:Ctrl+Shift+,}
+      0.0.10.10 role=separator name='' ifaces=[Accessible,Action,Collection] states=[showing,visible] ext=<none> actions=[0]
+      0.0.10.11 role=menu item name='帮助(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(665,0,65,31) actions=[1]{Show Menu:Alt+H}
+        0.0.10.11.0 role=popup menu name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,resizable,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.10.11.0.0 role=menu item name='Kate 使用手册(H)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,4,225,29) actions=[1]{Press:F1}
+          0.0.10.11.0.1 role=menu item name='这是什么(T)？' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,33,225,29) actions=[1]{Press:Shift+F1}
+          0.0.10.11.0.2 role=menu item name='查找操作…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,62,225,29) actions=[1]{Press:Ctrl+Alt+I}
+          0.0.10.11.0.3 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,91,225,5) actions=[0]
+          0.0.10.11.0.4 role=menu item name='欢迎页面' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,96,225,29) actions=[1]{Press}
+          0.0.10.11.0.5 role=menu item name='报告程序缺陷(R)…' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,125,225,29) actions=[1]{Press:Alt+R}
+          0.0.10.11.0.6 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,154,225,5) actions=[0]
+          0.0.10.11.0.7 role=menu item name='捐款(D)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,159,225,29) actions=[1]{Press:Alt+D}
+          0.0.10.11.0.8 role=separator name='' ifaces=[Accessible,Action,Collection,Component] states=[] ext=(4,188,225,5) actions=[0]
+          0.0.10.11.0.9 role=menu item name='关于 Kate(A)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,193,225,29) actions=[1]{Press:Alt+A}
+          0.0.10.11.0.10 role=menu item name='关于 KDE' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(4,222,225,29) actions=[1]{Press:Alt+K}
+    0.0.11 role=tool bar name='主工具栏' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(0,31,551,46) actions=[0]
+      0.0.11.0 role=check box name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(0,0,0,0) actions=[2]{Toggle|Press}
+      0.0.11.1 role=button name='新建' desc='创建新文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive,showing,visible] ext=(6,37,70,34) actions=[2]{Press|Set Focus}
+      0.0.11.2 role=button name='打开(O)' desc='打开已有文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive,showing,visible] ext=(76,37,89,34) actions=[0]
+      0.0.11.3 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(165,37,8,34) actions=[0]
+      0.0.11.4 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(360,37,8,34) actions=[0]
+      0.0.11.5 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.11.6 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.11.7 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.11.8 role=button name='保存(S)' desc='保存文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive,showing,visible] ext=(173,37,87,34) actions=[2]{Press|Set Focus}
+      0.0.11.9 role=button name='另存为(A)' desc='用新文件名保存文档' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive,showing,visible] ext=(260,37,100,34) actions=[2]{Press|Set Focus}
+      0.0.11.10 role=button name='撤销(U)' desc='撤销上一步操作' ifaces=[Accessible,Action,Collection,Component] states=[focusable,showing,visible] ext=(368,37,89,34) actions=[0]
+      0.0.11.11 role=button name='重做(D)' desc='重做上一次撤销的操作' ifaces=[Accessible,Action,Collection,Component] states=[focusable,showing,visible] ext=(457,37,88,34) actions=[0]
+    0.0.12 role=tool bar name='多层菜单工具栏' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(551,31,89,46) actions=[0]
+      0.0.12.0 role=check box name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(0,0,0,0) actions=[2]{Toggle|Press}
+      0.0.12.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(557,37,77,34) actions=[0]
+      0.0.12.2 role=button name='打开菜单(M)' desc='打开菜单(M)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive,showing,visible] ext=(634,54,0,0) actions=[0]
+    0.0.13 role=tool bar name='项目插件' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.13.0 role=check box name='' ifaces=[Accessible,Action,Collection,Component] states=[checkable,enabled,sensitive] ext=(0,0,0,0) actions=[2]{Toggle|Press}
+      0.0.13.1 role=button name='打开文件夹' desc='打开文件夹(F)' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+      0.0.13.2 role=combo box name='' desc='打开项目列表' ifaces=[Accessible,Action,Collection,Component] states=[expandable,focusable] ext=(0,0,0,0) actions=[2]{Show Menu:下方向|Press:下方向}
+        0.0.13.2.0 role=list name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,focusable,manages_descendants,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+      0.0.13.3 role=button name='重新加载项目' desc='重新加载项目' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+      0.0.13.4 role=button name='关闭项目' desc='关闭项目' ifaces=[Accessible,Action,Collection,Component] states=[focusable] ext=(0,0,0,0) actions=[0]
+    0.0.14 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus}
+      0.0.14.0 role=tree name='' ifaces=[Accessible,Action,Collection,Component,Selection,Table] states=[enabled,manages_descendants,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.14.0.0 role=table column header name='1' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+        0.0.14.0.1 role=table column header name='2' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+        0.0.14.0.2 role=table column header name='3' ifaces=[Accessible,Collection] states=[enabled,sensitive] ext=<none> actions=<none>
+    0.0.15 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.15.0 role=layered pane name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.15.0.0 role=label name='' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[enabled,focusable,multi_line,read_only,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+          0.0.15.0.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.15.0.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.15.0.0.1.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,horizontal,sensitive] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/0.0
+          0.0.15.0.0.2 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+            0.0.15.0.0.2.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,sensitive,vertical] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/0.0
+    0.0.16 role=panel name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+      0.0.16.0 role=text name='' ifaces=[Accessible,Action,Collection,Component,EditableText,Text] states=[editable,enabled,focusable,multi_line,sensitive] ext=(0,0,0,0) actions=[1]{Set Focus} text=[0ch]
+        0.0.16.0.0 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.16.0.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.16.0.1.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,horizontal,sensitive] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/0.0
+        0.0.16.0.2 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+          0.0.16.0.2.0 role=scroll bar name='' ifaces=[Accessible,Action,Collection,Component,Value] states=[enabled,sensitive,vertical] ext=(0,0,0,0) actions=[2]{Increase|Decrease} value=0.0/0.0
+      0.0.16.1 role=filler name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.16.1.0 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+        0.0.16.1.1 role=label name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,read_only,sensitive] ext=(0,0,0,0) actions=[0]
+        0.0.16.1.2 role=button name='' ifaces=[Accessible,Action,Collection,Component] states=[enabled,focusable,sensitive] ext=(0,0,0,0) actions=[2]{Press|Set Focus}
+--- summary ---
+nodes_dumped=840
+roles: menu item=380, separator=71, filler=63, button=59, popup menu=55, panel=36, check box=24, push button menu=16, layered pane=15, unknown=15, label=15, tool bar=13, split pane=11, list=11, combo box=9, scroll bar=8, text=8, table column header=8, list item=7, tree=5, table cell=3, page tab list=2, page tab=2, application=1, frame=1, spin button=1, menu bar=1
+interfaces: Accessible=840, Collection=840, Action=830, Component=809, Selection=18, Table=16, EditableText=11, Text=11, TableCell=10, Value=9, Application=1
+geometry: nonzero=503 zero=306
+text_nodes=11 nonempty=2 total_chars=564
+nodes_with_actions=495 action_slots=563
+focus_nodes=20
+  focused: 0.0.0.0.1.0.0.0.1.1.3.0.0 role=list item name='全部'
+  focused: 0.0.0.0.1.0.0.0.2.1.0.3.0.0 role=list item name=''
+  focused: 0.0.0.0.1.0.0.0.2.1.0.4.0.0 role=list item name=''
+  focused: 0.0.0.0.1.0.0.0.2.1.0.7.0.0.1 role=list item name='在打开的文件中'
+  focused: 0.0.0.0.1.0.0.0.2.1.1.0 role=page tab name=''
+  focused: 0.0.0.0.1.0.1 role=filler name=''
+  focused: 0.0.0.0.1.0.1.0.0.2.0 role=page tab name='无标题'
+  focused: 0.0.0.0.1.0.1.0.0.7.0 role=filler name=''
+  focused: 0.0.0.0.1.0.1.0.0.7.0.0 role=text name='无标题'
+  focused: 0.0.0.0.2.0.0.2.2 role=table cell name='无标题'
+  focused: 0.0.0.0.2.0.3.1.1 role=table cell name='没有用于此文档的 LSP 服务器。'
+  focused: 0.0.0.5.0 role=filler name=''
+  focused: 0.0.0.5.0.0.0 role=button name='1:1'
+  focused: 0.0.0.5.0.0.1 role=button name=''
+  focused: 0.0.0.5.0.0.2 role=button name='插入'
+  focused: 0.0.0.5.0.0.3 role=push button menu name=''
+  focused: 0.0.0.5.0.0.4 role=push button menu name='软制表符：4'
+  focused: 0.0.0.5.0.0.5 role=push button menu name='UTF-8'
+  focused: 0.0.0.5.0.0.6 role=push button menu name='LF'
+  focused: 0.0.0.5.0.0.7 role=push button menu name='正常'
+json_written=research/zp-exp-004b/logs/tree_frozen.json

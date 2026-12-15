@@ -1,0 +1,906 @@
+{
+ "T01": {
+  "E0": [
+   {
+    "id": "0.0.10.0.0.8",
+    "name": "保存(S)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.10.0.0.0",
+    "name": "新建(N)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.0.0.1",
+    "name": "新建窗口(W)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T05": {
+  "E0": [
+   {
+    "id": "0.0.10.1.0.20",
+    "name": "查找(F)…",
+    "role": "menu item",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.1.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "编辑(E)",
+    "children": 27
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.1.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "编辑(E)",
+    "children": 27
+   },
+   {
+    "id": "0.0.10.1.0.0",
+    "name": "撤销(U)",
+    "role": "menu item",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.1.0.1",
+    "name": "重做(D)",
+    "role": "menu item",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T07": {
+  "E0": [
+   {
+    "id": "0.0.10.1.0.0",
+    "name": "撤销(U)",
+    "role": "menu item",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.1.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "编辑(E)",
+    "children": 27
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.1.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "编辑(E)",
+    "children": 27
+   },
+   {
+    "id": "0.0.10.1.0.1",
+    "name": "重做(D)",
+    "role": "menu item",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.1.0.2",
+    "name": "",
+    "role": "separator",
+    "module": "编辑(E)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T08": {
+  "E0": [
+   {
+    "id": "0.0.10.3.0.0.0.9",
+    "name": "水平拆分(H)",
+    "role": "menu item",
+    "module": "视图(V)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.3.0.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "视图(V)",
+    "children": 24
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.3.0.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "视图(V)",
+    "children": 24
+   },
+   {
+    "id": "0.0.10.3.0.0.0.0",
+    "name": "上一个拆分视图",
+    "role": "menu item",
+    "module": "视图(V)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.3.0.0.0.1",
+    "name": "下一个拆分视图",
+    "role": "menu item",
+    "module": "视图(V)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T03": {
+  "E0": [
+   {
+    "id": "0.0.10.0.0.3",
+    "name": "打开(O)…",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.10.0.0.0",
+    "name": "新建(N)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.0.0.1",
+    "name": "新建窗口(W)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T09": {
+  "E0": [
+   {
+    "id": "0.0.10.9.0.11",
+    "name": "配置键盘快捷键(H)…",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.9.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "设置(S)",
+    "children": 14
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.9.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "设置(S)",
+    "children": 14
+   },
+   {
+    "id": "0.0.10.9.0.0",
+    "name": "",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.9.0.1",
+    "name": "窗口配色方案(W)",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 1
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T19": {
+  "E0": [
+   {
+    "id": "0.0.10.0.0.20",
+    "name": "关闭所有文档(E)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.0.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "文件(F)",
+    "children": 27
+   },
+   {
+    "id": "0.0.10.0.0.0",
+    "name": "新建(N)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.0.0.1",
+    "name": "新建窗口(W)",
+    "role": "menu item",
+    "module": "文件(F)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ },
+ "T21": {
+  "E0": [
+   {
+    "id": "0.0.10.9.0.5",
+    "name": "显示状态栏(A)",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E1": [
+   {
+    "id": "0.0.10.9.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "设置(S)",
+    "children": 14
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.3.0",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.1.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ],
+  "E2": [
+   {
+    "id": "0.0.10.9.0",
+    "name": "",
+    "role": "popup menu",
+    "module": "设置(S)",
+    "children": 14
+   },
+   {
+    "id": "0.0.10.9.0.0",
+    "name": "",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 0
+   },
+   {
+    "id": "0.0.10.9.0.1",
+    "name": "窗口配色方案(W)",
+    "role": "menu item",
+    "module": "设置(S)",
+    "children": 1
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.1",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   },
+   {
+    "id": "0.0.0.0.1.0.0.0.0.1.2",
+    "name": "",
+    "role": "button",
+    "module": null,
+    "children": 0
+   }
+  ]
+ }
+}

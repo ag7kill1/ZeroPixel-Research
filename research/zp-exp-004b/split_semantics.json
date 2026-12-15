@@ -1,0 +1,9 @@
+{
+ "method": "D-Bus QAction.trigger on the public action objects, then AT-SPI Component extents of KateViewInternal panes",
+ "date": "2026-12-12",
+ "view_split_horiz": {"panes": [[83, 311, 497, 135], [83, 126, 497, 135]], "orientation": "stacked", "same_x": true},
+ "view_split_vert": {"panes": [[381, 126, 199, 320], [83, 126, 199, 320]], "orientation": "side_by_side", "same_y": true},
+ "conclusion": "the label names the split line: 水平拆分 stacks panes vertically, 垂直拆分 places them side by side",
+ "history_note": "Pilot-B/C mapped '左右两个视图' to 水平拆分; that mapping was semantically wrong. Historical results are kept unchanged.",
+ "reset": "view_close_current_space restored a single pane"
+}

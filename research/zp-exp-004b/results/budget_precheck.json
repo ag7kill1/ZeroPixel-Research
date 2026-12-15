@@ -1,0 +1,22 @@
+{
+ "call_counts": {
+  "D0": 12,
+  "D1": 12,
+  "D1L": 12,
+  "D2_max": 36,
+  "RW": 12
+ },
+ "max_bytes": {
+  "D1": 1229,
+  "D1L": 2782,
+  "D2": 1229,
+  "D0": 117952,
+  "RW": 366
+ },
+ "rate_cny_per_token": 2.4e-06,
+ "output_reserve_per_call": 0.0006144,
+ "total_estimated_cny": 3.6809,
+ "cap_cny": 5.0,
+ "fits": true,
+ "note": "per-request bound: tokens <= utf8 bytes"
+}

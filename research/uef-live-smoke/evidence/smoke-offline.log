@@ -1,0 +1,2 @@
+{"model": "deepseek-flash", "endpoint": "https://api.deepseek.com/chat/completions", "max_calls": 1, "max_tokens": 32, "reservation_cny": 2.400307, "cap_cny": "3.00", "fits": true}
+offline run_ok score True

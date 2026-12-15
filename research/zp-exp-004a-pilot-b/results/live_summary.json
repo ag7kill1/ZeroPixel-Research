@@ -1,0 +1,296 @@
+{
+ "source": "live 2026-12-12",
+ "status": "completed",
+ "calls": 16,
+ "timing_ms": {
+  "local": 17.6,
+  "end_to_end": 17048.5,
+  "provider_round_trips": 16942.7
+ },
+ "tokens": {
+  "prompt_tokens": {
+   "reported_sum": 6999,
+   "reported_attempts": 16
+  },
+  "completion_tokens": {
+   "reported_sum": 282,
+   "reported_attempts": 16
+  },
+  "total_tokens": {
+   "reported_sum": 7281,
+   "reported_attempts": 16
+  },
+  "prompt_cache_hit_tokens": {
+   "reported_sum": 2432,
+   "reported_attempts": 16
+  },
+  "prompt_cache_miss_tokens": {
+   "reported_sum": 4567,
+   "reported_attempts": 16
+  },
+  "reasoning_tokens": {
+   "reported_sum": null,
+   "reported_attempts": 0
+  }
+ },
+ "billing": {
+  "currency": "CNY",
+  "estimated_known_cost": "0.013784736",
+  "unsettled_reservation": "0",
+  "cost_unknown": false,
+  "halted": null,
+  "attempts": 16,
+  "platform_budget_declared": null
+ },
+ "per_group": {
+  "RW": {
+   "calls": 4,
+   "prompt": 256,
+   "hit": 0,
+   "completion": 62,
+   "provider_ms": 2958.7,
+   "cost_cny": 0.0012096
+  },
+  "B0": {
+   "calls": 4,
+   "prompt": 1741,
+   "hit": 512,
+   "completion": 72,
+   "provider_ms": 3729.2,
+   "cost_cny": 0.003665376
+  },
+  "B1": {
+   "calls": 4,
+   "prompt": 3261,
+   "hit": 1152,
+   "completion": 76,
+   "provider_ms": 3520.5,
+   "cost_cny": 0.005846496
+  },
+  "B2": {
+   "calls": 4,
+   "prompt": 1741,
+   "hit": 768,
+   "completion": 72,
+   "provider_ms": 6734.400000000001,
+   "cost_cny": 0.003063264
+  }
+ },
+ "groups": {
+  "B0": {
+   "tasks": 4,
+   "initial_recall": 3,
+   "final_recall": 3,
+   "chosen_ok": 3,
+   "intermediate_only": 1,
+   "proactive": 0,
+   "recovered": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  "B1": {
+   "tasks": 4,
+   "initial_recall": 4,
+   "final_recall": 4,
+   "chosen_ok": 3,
+   "intermediate_only": 0,
+   "proactive": 0,
+   "recovered": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  "B2": {
+   "tasks": 4,
+   "initial_recall": 3,
+   "final_recall": 3,
+   "chosen_ok": 3,
+   "intermediate_only": 1,
+   "proactive": 0,
+   "recovered": 0,
+   "invalid": 0,
+   "loops": 0
+  }
+ },
+ "rows": [
+  {
+   "task_id": "T01",
+   "group": "B0",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.11.8",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T01",
+   "group": "B1",
+   "k": 15,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.11.8",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 15,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T01",
+   "group": "B2",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.11.8",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T05",
+   "group": "B1",
+   "k": 15,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 15,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T05",
+   "group": "B2",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T05",
+   "group": "B0",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.20",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T07",
+   "group": "B2",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T07",
+   "group": "B0",
+   "k": 5,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T07",
+   "group": "B1",
+   "k": 15,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.1.0.0",
+   "chosen_ok": true,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 8,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T08",
+   "group": "B0",
+   "k": 5,
+   "initial_recall": false,
+   "final_recall": false,
+   "chosen": "0.0.10.3.0.0",
+   "chosen_ok": false,
+   "intermediate": true,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T08",
+   "group": "B1",
+   "k": 15,
+   "initial_recall": true,
+   "final_recall": true,
+   "chosen": "0.0.10.3.0.0.0.8",
+   "chosen_ok": false,
+   "intermediate": false,
+   "terminated": "select",
+   "observed": 15,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  },
+  {
+   "task_id": "T08",
+   "group": "B2",
+   "k": 5,
+   "initial_recall": false,
+   "final_recall": false,
+   "chosen": "0.0.10.3.0.0",
+   "chosen_ok": false,
+   "intermediate": true,
+   "terminated": "select",
+   "observed": 5,
+   "extra": 0,
+   "invalid": 0,
+   "loops": 0
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+  "nodes": 608,
+  "roles": {
+    "application": 1,
+    "frame": 1,
+    "panel": 32,
+    "split pane": 11,
+    "layered pane": 13,
+    "unknown": 15,
+    "tool bar": 13,
+    "push button menu": 11,
+    "filler": 56,
+    "label": 16,
+    "scroll bar": 3,
+    "button": 55,
+    "text": 6,
+    "tree": 4,
+    "table column header": 5,
+    "combo box": 9,
+    "list": 13,
+    "list item": 7,
+    "check box": 25,
+    "spin button": 1,
+    "page tab list": 2,
+    "page tab": 2,
+    "image": 1,
+    "table cell": 5,
+    "menu bar": 1,
+    "menu item": 220,
+    "popup menu": 32,
+    "separator": 48
+  },
+  "containers_observed": 174,
+  "leaves_observed": 434,
+  "orphan_paths": 0,
+  "depth": {
+    "0": 1,
+    "1": 1,
+    "2": 14,
+    "3": 34,
+    "4": 24,
+    "5": 142,
+    "6": 35,
+    "7": 136,
+    "8": 41,
+    "9": 36,
+    "10": 23,
+    "11": 30,
+    "12": 23,
+    "13": 11,
+    "14": 23,
+    "15": 25,
+    "16": 8,
+    "17": 1
+  },
+  "collection_markers": {},
+  "child_error_lines": 0,
+  "names_nonempty": 302,
+  "descriptions_nonempty": 53,
+  "interfaces": {
+    "Accessible": 608,
+    "Application": 1,
+    "Collection": 608,
+    "Action": 602,
+    "Component": 579,
+    "EditableText": 8,
+    "Text": 8,
+    "Value": 4,
+    "Selection": 19,
+    "Table": 17,
+    "TableCell": 12
+  },
+  "text_records": 8,
+  "text_chars_positive": 2,
+  "text_snippets_nonempty": 2,
+  "text_snippets_shorter_than_chars": 1,
+  "text_count_quality": {
+    "present": 8
+  },
+  "text_snippet_quality": {
+    "present": 2,
+    "empty": 6
+  },
+  "nodes_with_action_slots": 321,
+  "action_slots": 377,
+  "action_interface_empty_list": 281,
+  "enabled_action_slots": 303,
+  "hidden_action_slots": 318,
+  "states": {
+    "enabled": {
+      "true": 442,
+      "false": 166
+    },
+    "sensitive": {
+      "true": 442,
+      "false": 166
+    },
+    "visible": {
+      "true": 80,
+      "false": 528
+    },
+    "showing": {
+      "true": 80,
+      "false": 528
+    },
+    "focused": {
+      "false": 601,
+      "true": 7
+    },
+    "active": {
+      "false": 608
+    }
+  },
+  "visible_showing": {
+    "true/true": 80,
+    "false/false": 528
+  },
+  "geometry": {
+    "valid_rectangles": 579,
+    "zero_both_dimensions": 261,
+    "zero_either_dimension": 261,
+    "positive_dimensions_valid_origin": 318,
+    "explicit_no_component": 29,
+    "other_extent_errors": 0
+  },
+  "duplicates": {
+    "name": {
+      "entries": 302,
+      "unique": 275,
+      "repeated_groups": 25,
+      "excess_entries": 27
+    },
+    "description": {
+      "entries": 53,
+      "unique": 46,
+      "repeated_groups": 6,
+      "excess_entries": 7
+    },
+    "snippet": {
+      "entries": 2,
+      "unique": 2,
+      "repeated_groups": 0,
+      "excess_entries": 0
+    },
+    "action_slots": {
+      "entries": 377,
+      "unique": 98,
+      "repeated_groups": 28,
+      "excess_entries": 279
+    }
+  },
+  "fields": {
+    "actions": {
+      "quality": {
+        "null": 6,
+        "empty": 281,
+        "present": 321
+      },
+      "bytes": 11513
+    },
+    "depth": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 5616
+    },
+    "description": {
+      "quality": {
+        "present": 53,
+        "empty": 555
+      },
+      "bytes": 11036
+    },
+    "extents": {
+      "quality": {
+        "null": 29,
+        "present": 579
+      },
+      "bytes": 12834
+    },
+    "extents_error": {
+      "quality": {
+        "present": 29,
+        "null": 579
+      },
+      "bytes": 12740
+    },
+    "interfaces": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 37416
+    },
+    "name": {
+      "quality": {
+        "present": 302,
+        "empty": 306
+      },
+      "bytes": 10160
+    },
+    "objpath": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 29786
+    },
+    "path": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 15721
+    },
+    "pid": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 6080
+    },
+    "role": {
+      "quality": {
+        "present": 608
+      },
+      "bytes": 10479
+    },
+    "states": {
+      "quality": {
+        "present": 493,
+        "empty": 115
+      },
+      "bytes": 21880
+    },
+    "text": {
+      "quality": {
+        "null": 600,
+        "present": 8
+      },
+      "bytes": 7161
+    },
+    "value": {
+      "quality": {
+        "null": 604,
+        "present": 4
+      },
+      "bytes": 7432
+    }
+  },
+  "raw_compact_bytes": 209634,
+  "raw_structural_and_header_bytes": 9780
+}

@@ -1,0 +1,242 @@
+{
+ "source": "live run 2026-12-12",
+ "attempts": 16,
+ "tokens": {
+  "prompt_tokens": {
+   "reported_sum": 3507,
+   "reported_attempts": 16
+  },
+  "completion_tokens": {
+   "reported_sum": 227,
+   "reported_attempts": 16
+  },
+  "total_tokens": {
+   "reported_sum": 3734,
+   "reported_attempts": 16
+  },
+  "prompt_cache_hit_tokens": {
+   "reported_sum": 384,
+   "reported_attempts": 16
+  },
+  "prompt_cache_miss_tokens": {
+   "reported_sum": 3123,
+   "reported_attempts": 16
+  },
+  "reasoning_tokens": {
+   "reported_sum": null,
+   "reported_attempts": 0
+  }
+ },
+ "billing": {
+  "currency": "CNY",
+  "estimated_known_cost": "0.009692832",
+  "unsettled_reservation": "0",
+  "cost_unknown": false,
+  "halted": null,
+  "attempts": 16,
+  "platform_budget_declared": null
+ },
+ "wall_seconds_from_events": 15.345,
+ "provider_round_trip_ms": 15308.896,
+ "note": "recorder timing fields were 0 in this run due to a code bug fixed afterwards; wall time is derived from event timestamps (scripts/derive_timing.py)",
+ "groups": {
+  "G0": {
+   "candidate_recall": 0.5,
+   "chosen_ok": 2,
+   "route_fallbacks": 0
+  },
+  "G1": {
+   "candidate_recall": 0.5,
+   "chosen_ok": 2,
+   "route_fallbacks": 0
+  },
+  "G2": {
+   "candidate_recall": 0.5,
+   "chosen_ok": 2,
+   "route_fallbacks": 0
+  }
+ },
+ "k": 5,
+ "expert_bytes": 166,
+ "tasks": [
+  {
+   "task_id": "T01",
+   "group": "G0",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.10.8.0.16",
+    "0.0.0.0.1.0.0.0.2.1.0.7.0.0.0",
+    "0.0.10.8.0.15",
+    "0.0.11.8"
+   ],
+   "chosen": "0.0.0.0.2.0.0.1.4"
+  },
+  {
+   "task_id": "T01",
+   "group": "G1",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.11.8",
+    "0.0.11.9",
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.0.0.2.0.0.1.5",
+    "0.0.10.0.0.12"
+   ],
+   "chosen": "0.0.11.8"
+  },
+  {
+   "task_id": "T01",
+   "group": "G2",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.11.8",
+    "0.0.11.9",
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.0.0.2.0.0.1.5",
+    "0.0.10.0.0.12"
+   ],
+   "chosen": "0.0.11.8"
+  },
+  {
+   "task_id": "T05",
+   "group": "G0",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.8.0.16",
+    "0.0.0.0.1.0.0.0.2.1.0.7.0.0.0",
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.10.8.0.15",
+    "0.0.0.0.1.0.0.0.2.1.0.7.1"
+   ],
+   "chosen": null
+  },
+  {
+   "task_id": "T05",
+   "group": "G1",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.8.0.16",
+    "0.0.0.0.1.0.0.0.2.1.0.7.0.0.0",
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.10.8.0.15",
+    "0.0.0.0.1.0.0.0.2.1.0.7.1"
+   ],
+   "chosen": null
+  },
+  {
+   "task_id": "T05",
+   "group": "G2",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.0.0.1.0.0.0.2.1.0.7.0.0.0",
+    "0.0.0.0.2.0.0.1.4",
+    "0.0.0.0.1.0.0.0.2.1.0.7.1",
+    "0.0.0.0.1.0.0.0.2.1.0.6",
+    "0.0.10.1.0.22"
+   ],
+   "chosen": null
+  },
+  {
+   "task_id": "T07",
+   "group": "G0",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.1.0.0",
+    "0.0.11.10",
+    "0.0.10.4.0.18",
+    "0.0.10.4.0.19",
+    "0.0.11.11"
+   ],
+   "chosen": "0.0.11.10"
+  },
+  {
+   "task_id": "T07",
+   "group": "G1",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.11.10",
+    "0.0.10.1.0.0",
+    "0.0.11.11",
+    "0.0.10.0.0.24",
+    "0.0.10.6.0.12"
+   ],
+   "chosen": "0.0.11.10"
+  },
+  {
+   "task_id": "T07",
+   "group": "G2",
+   "candidate_recall": true,
+   "chosen_ok": true,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.11.10",
+    "0.0.10.1.0.0",
+    "0.0.11.11",
+    "0.0.10.1.0.12"
+   ],
+   "chosen": "0.0.11.10"
+  },
+  {
+   "task_id": "T08",
+   "group": "G0",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.1",
+    "0.0.10.8.0.20.0.2",
+    "0.0.0.0.1.0.0.0.2.1.0.5.0",
+    "0.0.10.3",
+    "0.0.10.3.0.0"
+   ],
+   "chosen": "0.0.10.3.0.0"
+  },
+  {
+   "task_id": "T08",
+   "group": "G1",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.3.0.0",
+    "0.0.0.0.1.0.1.0.0.5",
+    "0.0.10.3.0.0.0.3",
+    "0.0.10.3.0.0.0.4",
+    "0.0.10.3.0.0.0.5"
+   ],
+   "chosen": "0.0.10.3.0.0"
+  },
+  {
+   "task_id": "T08",
+   "group": "G2",
+   "candidate_recall": false,
+   "chosen_ok": false,
+   "route_fallback": false,
+   "candidates": [
+    "0.0.10.3.0.0",
+    "0.0.0.0.1.0.1.0.0.5",
+    "0.0.10.3.0.0.0.3",
+    "0.0.10.3.0.0.0.4",
+    "0.0.10.3.0.0.0.5"
+   ],
+   "chosen": "0.0.10.3.0.0"
+  }
+ ]
+}

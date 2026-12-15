@@ -1,0 +1,62 @@
+[
+ {
+  "task_id": "N01",
+  "intent": "打开一个新的主窗口",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N02",
+  "intent": "关闭当前这个文档",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N03",
+  "intent": "把菜单栏显示出来",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N04",
+  "intent": "调整工具栏上有哪些按钮",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N05",
+  "intent": "回到欢迎页面",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N06",
+  "intent": "把文档导出成网页格式",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N07",
+  "intent": "切换到前一个文档",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N08",
+  "intent": "在整个项目的文件里搜索",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N09",
+  "intent": "打印或者导出这个文档",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N10",
+  "intent": "把编辑区上下分成两个",
+  "kind": "positive"
+ },
+ {
+  "task_id": "N11",
+  "intent": "给这个文档加一个打开密码",
+  "kind": "negative"
+ },
+ {
+  "task_id": "N12",
+  "intent": "在文档里插入一个表格",
+  "kind": "negative"
+ }
+]

@@ -1,0 +1,186 @@
+{
+ "T01": {
+  "label": "保存文档",
+  "primary": "0.0.10.0.0.8",
+  "parent": "0.0.10.0.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0",
+   "distractors": [
+    "0.0.10.0.0.0",
+    "0.0.10.0.0.1"
+   ]
+  }
+ },
+ "T05": {
+  "label": "查找文本",
+  "primary": "0.0.10.1.0.20",
+  "parent": "0.0.10.1.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.1.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.1.0",
+   "distractors": [
+    "0.0.10.1.0.0",
+    "0.0.10.1.0.1"
+   ]
+  }
+ },
+ "T07": {
+  "label": "撤销修改",
+  "primary": "0.0.10.1.0.0",
+  "parent": "0.0.10.1.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.1.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.1.0",
+   "distractors": [
+    "0.0.10.1.0.1",
+    "0.0.10.1.0.2"
+   ]
+  }
+ },
+ "T08": {
+  "label": "拆分视图",
+  "primary": "0.0.10.3.0.0.0.9",
+  "parent": "0.0.10.3.0.0.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.3.0.0.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.3.0.0.0",
+   "distractors": [
+    "0.0.10.3.0.0.0.0",
+    "0.0.10.3.0.0.0.1"
+   ]
+  }
+ },
+ "T03": {
+  "label": "打开文件",
+  "primary": "0.0.10.0.0.3",
+  "parent": "0.0.10.0.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0",
+   "distractors": [
+    "0.0.10.0.0.0",
+    "0.0.10.0.0.1"
+   ]
+  }
+ },
+ "T09": {
+  "label": "配置快捷键",
+  "primary": "0.0.10.9.0.11",
+  "parent": "0.0.10.9.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.9.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.9.0",
+   "distractors": [
+    "0.0.10.9.0.0",
+    "0.0.10.9.0.1"
+   ]
+  }
+ },
+ "T19": {
+  "label": "关闭所有文档",
+  "primary": "0.0.10.0.0.20",
+  "parent": "0.0.10.0.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.0.0",
+   "distractors": [
+    "0.0.10.0.0.0",
+    "0.0.10.0.0.1"
+   ]
+  }
+ },
+ "T21": {
+  "label": "显示状态栏",
+  "primary": "0.0.10.9.0.5",
+  "parent": "0.0.10.9.0",
+  "E0": {
+   "kind": "sufficient",
+   "contains_truth": true
+  },
+  "E1": {
+   "kind": "missing",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.9.0"
+  },
+  "E2": {
+   "kind": "distractor",
+   "contains_truth": false,
+   "reachable_by_expand": "0.0.10.9.0",
+   "distractors": [
+    "0.0.10.9.0.0",
+    "0.0.10.9.0.1"
+   ]
+  }
+ }
+}

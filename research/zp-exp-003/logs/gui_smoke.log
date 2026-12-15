@@ -1,0 +1,4 @@
+editor=QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateViewInternal
+before chars=0 text=''
+after  chars=21 text='ZP-EXP-003 smoke test'
+RESULT: PASS

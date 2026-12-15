@@ -1,0 +1,87 @@
+{
+ "best": {
+  "name_weight": 4.0,
+  "desc_weight": 2.0,
+  "recall@5": 0.708,
+  "hits": 17,
+  "queries": 24
+ },
+ "scan": [
+  {
+   "name_weight": 4.0,
+   "desc_weight": 2.0,
+   "recall@5": 0.708,
+   "hits": 17,
+   "queries": 24
+  },
+  {
+   "name_weight": 4.0,
+   "desc_weight": 0.5,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 4.0,
+   "desc_weight": 1.0,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 2.0,
+   "desc_weight": 0.5,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 2.0,
+   "desc_weight": 1.0,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 2.0,
+   "desc_weight": 2.0,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 1.0,
+   "desc_weight": 0.5,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 1.0,
+   "desc_weight": 1.0,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  },
+  {
+   "name_weight": 1.0,
+   "desc_weight": 2.0,
+   "recall@5": 0.667,
+   "hits": 16,
+   "queries": 24
+  }
+ ],
+ "contaminated": true,
+ "note": "the 27-query dev set CONTAINS T01/T05/T07/T08 (the four pilot tasks)",
+ "clean_excluding_four": {
+  "1.0/0.5": 0.7,
+  "1.0/1.0": 0.7,
+  "1.0/2.0": 0.7,
+  "2.0/0.5": 0.7,
+  "2.0/1.0": 0.7,
+  "2.0/2.0": 0.7,
+  "4.0/0.5": 0.7,
+  "4.0/1.0": 0.7,
+  "4.0/2.0": 0.75
+ }
+}

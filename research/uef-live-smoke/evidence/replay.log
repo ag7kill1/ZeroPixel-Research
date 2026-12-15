@@ -1,0 +1,4 @@
+configured_ceiling_200k: ceiling=200000 calls=63 settled=1.262820576 halt=None
+model_context_1M: ceiling=1000000 calls=63 settled=1.262820576 halt=None
+counterfactual_observed_max_prompt: ceiling=42123 calls=63 settled=1.262820576 halt=None
+naive sums: {'200k': '30.2787072', '1M': '151.2387072', 'note': 'summing every reservation as if spent is NOT the BudgetController rule'}

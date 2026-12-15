@@ -1,0 +1,47 @@
+{
+  "run_id": "ac73dc7523e64d878f2d70d1f78213a7",
+  "mode": "mock",
+  "status": "protocol_passed",
+  "error": null,
+  "attempts_recorded": 1,
+  "tokens": {
+    "prompt_tokens": {
+      "reported_sum": 10,
+      "reported_attempts": 1
+    },
+    "completion_tokens": {
+      "reported_sum": 3,
+      "reported_attempts": 1
+    },
+    "total_tokens": {
+      "reported_sum": 13,
+      "reported_attempts": 1
+    },
+    "prompt_cache_hit_tokens": {
+      "reported_sum": 0,
+      "reported_attempts": 1
+    },
+    "prompt_cache_miss_tokens": {
+      "reported_sum": 10,
+      "reported_attempts": 1
+    },
+    "reasoning_tokens": {
+      "reported_sum": 0,
+      "reported_attempts": 1
+    }
+  },
+  "timing_ms": {
+    "local": 15.0,
+    "end_to_end": 15.0,
+    "provider_round_trips": 0.0
+  },
+  "billing_estimate": {
+    "currency": null,
+    "estimated_known_cost": null,
+    "unsettled_reservation": null,
+    "cost_unknown": false,
+    "halted": null,
+    "attempts": 1,
+    "platform_budget_declared": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "collected_at": "2026-12-11",
+  "repo": {
+    "branch": "experiment/zp-exp-003",
+    "commit": "e67ae5c"
+  },
+  "os": {
+    "kernel": "7.2.14-arch1-1",
+    "distro": "Arch Linux",
+    "arch": "x86_64"
+  },
+  "desktop": {
+    "plasma": "plasmashell 6.8.2",
+    "kwin": "kwin 6.8.2",
+    "qt": "Using Qt version 6.12.0 in /usr/lib"
+  },
+  "display": {
+    "session_type": "wayland",
+    "wayland_display": "wayland-1",
+    "x11_display": ":1",
+    "compositor_mode": "Wayland"
+  },
+  "atspi": {
+    "package": "at-spi2-core 2.62.1-1",
+    "is_enabled": "b true"
+  },
+  "apps": {
+    "kate": {
+      "version": "/bin/sh: 行 1: kate: 未找到命令",
+      "install": "local unpacked prefix (no system install)",
+      "running": true,
+      "pid": "u 9002",
+      "toolkit": "Qt 6.12.0"
+    }
+  },
+  "tools": {
+    "git": "/usr/bin/git",
+    "python3": "/usr/bin/python3",
+    "gcc": "/usr/bin/gcc",
+    "busctl": "/usr/bin/busctl",
+    "gdbus": "/usr/bin/gdbus",
+    "qdbus6": "/usr/bin/qdbus6",
+    "wayland-info": "/usr/bin/wayland-info",
+    "xprop": "/usr/bin/xprop",
+    "xdotool": "MISSING",
+    "wtype": "MISSING",
+    "ydotool": "MISSING",
+    "gh": ""
+  },
+  "python": {
+    "version": "Python 3.14.9",
+    "gi_atspi": "ok"
+  },
+  "llm": {
+    "independent_session_available": false,
+    "reason": "no LLM API access permitted or configured in this environment; executor is a single ongoing session and must not be treated as multiple models",
+    "api_key_env_present": {
+      "OPENAI_API_KEY": false,
+      "ANTHROPIC_API_KEY": false,
+      "DEEPSEEK_API_KEY": false,
+      "GEMINI_API_KEY": false,
+      "GOOGLE_API_KEY": false,
+      "AZURE_OPENAI_API_KEY": false,
+      "MISTRAL_API_KEY": false,
+      "OPENROUTER_API_KEY": false
+    },
+    "usage_metering_available": false,
+    "tokenizer_available": false
+  },
+  "capabilities": {
+    "screenshot_ocr_vlm": false,
+    "process_injection": false,
+    "privilege_escalation": false,
+    "proc_of_target_visible": false,
+    "atspi_tree": true,
+    "dbus_actions": true,
+    "filesystem_verification": true,
+    "gui_actions_via_atspi_or_dbus": true
+  },
+  "limits": [
+    "no independent LLM calls -> all token/success claims are unmeasured in this round",
+    "PID namespace isolated (bwrap): /proc of target applications unavailable",
+    "no screenshot/OCR/VLM by protocol",
+    "no injection, no memory read, no privilege escalation (sudo blocked by no_new_privs)",
+    "clipboard read is restricted to test content only"
+  ]
+}

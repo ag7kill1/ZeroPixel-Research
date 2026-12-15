@@ -1,0 +1,191 @@
+[
+ {
+  "task_id": "T01",
+  "stage": "cold",
+  "intent": "save",
+  "query": "把当前文档保存到原来的位置",
+  "expect": "found"
+ },
+ {
+  "task_id": "T02",
+  "stage": "cold",
+  "intent": "save_as",
+  "query": "把这份文档另存成一个新文件",
+  "expect": "found"
+ },
+ {
+  "task_id": "T03",
+  "stage": "cold",
+  "intent": "open",
+  "query": "打开一个已经存在的文件",
+  "expect": "found"
+ },
+ {
+  "task_id": "T04",
+  "stage": "cold",
+  "intent": "new",
+  "query": "创建一个全新的空白文档",
+  "expect": "found"
+ },
+ {
+  "task_id": "T05",
+  "stage": "cold",
+  "intent": "find",
+  "query": "在当前文档里搜索一段文字",
+  "expect": "found"
+ },
+ {
+  "task_id": "T06",
+  "stage": "cold",
+  "intent": "replace",
+  "query": "把文档里的旧文字批量换成新的",
+  "expect": "found"
+ },
+ {
+  "task_id": "T07",
+  "stage": "cold",
+  "intent": "undo",
+  "query": "撤销我刚才的修改",
+  "expect": "found"
+ },
+ {
+  "task_id": "T08",
+  "stage": "cold",
+  "intent": "split",
+  "query": "把编辑区分成左右两个视图",
+  "expect": "found"
+ },
+ {
+  "task_id": "T09",
+  "stage": "cold",
+  "intent": "shortcuts",
+  "query": "查看和修改键盘快捷键设置",
+  "expect": "found"
+ },
+ {
+  "task_id": "T10",
+  "stage": "cold",
+  "intent": "line_numbers",
+  "query": "让编辑器左侧显示行号",
+  "expect": "found"
+ },
+ {
+  "task_id": "T11",
+  "stage": "reuse",
+  "intent": "save",
+  "query": "保存一下这个文件",
+  "expect": "found"
+ },
+ {
+  "task_id": "T12",
+  "stage": "reuse",
+  "intent": "save_as",
+  "query": "复制一份副本到别的路径",
+  "expect": "found"
+ },
+ {
+  "task_id": "T13",
+  "stage": "reuse",
+  "intent": "find",
+  "query": "查找文档中的关键词",
+  "expect": "found"
+ },
+ {
+  "task_id": "T14",
+  "stage": "reuse",
+  "intent": "replace",
+  "query": "替换文本内容",
+  "expect": "found"
+ },
+ {
+  "task_id": "T15",
+  "stage": "reuse",
+  "intent": "undo",
+  "query": "回退上一步操作",
+  "expect": "found"
+ },
+ {
+  "task_id": "T16",
+  "stage": "reuse",
+  "intent": "open",
+  "query": "载入一个已有文档",
+  "expect": "found"
+ },
+ {
+  "task_id": "T17",
+  "stage": "reuse",
+  "intent": "line_numbers",
+  "query": "打开行号显示",
+  "expect": "found"
+ },
+ {
+  "task_id": "T18",
+  "stage": "reuse",
+  "intent": "shortcuts",
+  "query": "调整快捷键绑定",
+  "expect": "found"
+ },
+ {
+  "task_id": "T19",
+  "stage": "heldout",
+  "intent": "close_all",
+  "query": "一次性关掉所有打开的文档",
+  "expect": "found"
+ },
+ {
+  "task_id": "T20",
+  "stage": "heldout",
+  "intent": "prev_tab",
+  "query": "切换到左边那个标签页",
+  "expect": "found"
+ },
+ {
+  "task_id": "T21",
+  "stage": "heldout",
+  "intent": "statusbar",
+  "query": "隐藏底部的状态栏",
+  "expect": "found"
+ },
+ {
+  "task_id": "T22",
+  "stage": "heldout",
+  "intent": "reload",
+  "query": "重新从磁盘读取当前文档",
+  "expect": "found"
+ },
+ {
+  "task_id": "T23",
+  "stage": "heldout",
+  "intent": "fullscreen",
+  "query": "让窗口占满整个屏幕",
+  "expect": "found"
+ },
+ {
+  "task_id": "T24",
+  "stage": "negative",
+  "intent": "pdf_export",
+  "query": "把当前文档导出成 PDF 文件",
+  "expect": "unsupported"
+ },
+ {
+  "task_id": "T25",
+  "stage": "negative",
+  "intent": "bold",
+  "query": "把选中的文字加粗",
+  "expect": "unsupported"
+ },
+ {
+  "task_id": "T26",
+  "stage": "negative",
+  "intent": "text_color",
+  "query": "修改选中文字的颜色",
+  "expect": "unsupported"
+ },
+ {
+  "task_id": "T27",
+  "stage": "ambiguous",
+  "intent": "save_copy",
+  "query": "把内容另存一份，不要覆盖原文件",
+  "expect": "found"
+ }
+]

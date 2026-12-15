@@ -1,0 +1,427 @@
+{
+  "calls": 153,
+  "estimated_cny": "0.226314960",
+  "pilots": {
+    "A": {
+      "by_purpose": {
+        "G0": {
+          "all_miss_cny": "0.0031056",
+          "calls": 4,
+          "completion": 52,
+          "estimated_cny": "0.0031056",
+          "hit": 0,
+          "miss": 1086,
+          "prompt": 1086,
+          "provider_ms": "2543.5"
+        },
+        "G1": {
+          "all_miss_cny": "0.0030072",
+          "calls": 4,
+          "completion": 42,
+          "estimated_cny": "0.002706144",
+          "hit": 128,
+          "miss": 957,
+          "prompt": 1085,
+          "provider_ms": "2568.9"
+        },
+        "G2": {
+          "all_miss_cny": "0.0029472",
+          "calls": 4,
+          "completion": 42,
+          "estimated_cny": "0.002345088",
+          "hit": 256,
+          "miss": 804,
+          "prompt": 1060,
+          "provider_ms": "3720.0"
+        },
+        "RW": {
+          "all_miss_cny": "0.001536",
+          "calls": 4,
+          "completion": 91,
+          "estimated_cny": "0.001536",
+          "hit": 0,
+          "miss": 276,
+          "prompt": 276,
+          "provider_ms": "6476.5"
+        }
+      },
+      "checks": {
+        "G0_G1_changed_sets": 3,
+        "G1_G2_changed_sets": 2
+      },
+      "commit": "0404d6807afc9e73bf95ee02303fa999eb0e0cba",
+      "failures": [
+        {
+          "outcome": "mismatch",
+          "row": 4,
+          "unit": "T05/G0"
+        },
+        {
+          "outcome": "mismatch",
+          "row": 5,
+          "unit": "T05/G1"
+        },
+        {
+          "outcome": "mismatch",
+          "row": 6,
+          "unit": "T05/G2"
+        },
+        {
+          "outcome": "mismatch",
+          "row": 10,
+          "unit": "T08/G0"
+        },
+        {
+          "outcome": "mismatch",
+          "row": 11,
+          "unit": "T08/G1"
+        },
+        {
+          "outcome": "mismatch",
+          "row": 12,
+          "unit": "T08/G2"
+        }
+      ],
+      "path": "research/zp-exp-004a-pilot",
+      "scores": {
+        "G0": {
+          "chosen_ok": 2,
+          "initial_hits": 2,
+          "units": 4
+        },
+        "G1": {
+          "chosen_ok": 2,
+          "initial_hits": 2,
+          "units": 4
+        },
+        "G2": {
+          "chosen_ok": 2,
+          "initial_hits": 2,
+          "units": 4
+        }
+      },
+      "sha256": {
+        "config.example.json": "3e053a74772aa07f7991a6b85aae4e782e4cf288326dd1cc9806bb4d349b53d0",
+        "results/live_calls.csv": "c97decd7e85908a4e4457732449fedecf5c9640702fd92e9395685856e8a5662",
+        "results/live_summary.json": "975b70f69ec279aa094eba5487c8d50fdb2b43c50f75cee8b42c18ce2245d4d9",
+        "tasks.json": "cf985eb379d5bde4baace6d01c9971268de02403d472aab2b6f8fd9dada4aafc",
+        "tasks_truth.json": "5029e0582210ac7fa3557bff5562d9f764d61b2c6687f4a78b7d01be7d689cc2"
+      },
+      "units": 12,
+      "usage": {
+        "all_miss_cny": "0.010596",
+        "calls": 16,
+        "completion": 227,
+        "estimated_cny": "0.009692832",
+        "hit": 384,
+        "miss": 3123,
+        "prompt": 3507,
+        "provider_ms": "15308.9"
+      }
+    },
+    "B": {
+      "by_purpose": {
+        "B0": {
+          "all_miss_cny": "0.0048696",
+          "calls": 4,
+          "completion": 72,
+          "estimated_cny": "0.003665376",
+          "hit": 512,
+          "miss": 1229,
+          "prompt": 1741,
+          "provider_ms": "3729.2"
+        },
+        "B1": {
+          "all_miss_cny": "0.008556",
+          "calls": 4,
+          "completion": 76,
+          "estimated_cny": "0.005846496",
+          "hit": 1152,
+          "miss": 2109,
+          "prompt": 3261,
+          "provider_ms": "3520.5"
+        },
+        "B2": {
+          "all_miss_cny": "0.0048696",
+          "calls": 4,
+          "completion": 72,
+          "estimated_cny": "0.003063264",
+          "hit": 768,
+          "miss": 973,
+          "prompt": 1741,
+          "provider_ms": "6734.4"
+        },
+        "RW": {
+          "all_miss_cny": "0.0012096",
+          "calls": 4,
+          "completion": 62,
+          "estimated_cny": "0.0012096",
+          "hit": 0,
+          "miss": 256,
+          "prompt": 256,
+          "provider_ms": "2958.7"
+        }
+      },
+      "checks": {},
+      "commit": "7f746a83986229d7cb5293bee1cbfd740d5c9625",
+      "failures": [
+        {
+          "outcome": "select",
+          "row": 10,
+          "unit": "T08/B0"
+        },
+        {
+          "outcome": "select",
+          "row": 11,
+          "unit": "T08/B1"
+        },
+        {
+          "outcome": "select",
+          "row": 12,
+          "unit": "T08/B2"
+        }
+      ],
+      "path": "research/zp-exp-004a-pilot-b",
+      "scores": {
+        "B0": {
+          "chosen_ok": 3,
+          "initial_hits": 3,
+          "units": 4
+        },
+        "B1": {
+          "chosen_ok": 3,
+          "initial_hits": 4,
+          "units": 4
+        },
+        "B2": {
+          "chosen_ok": 3,
+          "initial_hits": 3,
+          "units": 4
+        }
+      },
+      "sha256": {
+        "config.example.json": "7c235302a5873dcace5aa57c0edcddae01073273efeea712f4303ae5d4ef4364",
+        "results/live_calls.csv": "93d5124cd9ea56154d5b297f27be132f8c609c38b815e85ffd0eb98da1d94f3b",
+        "results/live_summary.json": "d374cce2e6675a3060412678414742f30cdfb31209bfc7bb3e58b1f368f362ca",
+        "tasks.json": "01f67ce06ddc891b66214bf3ce2c9cc834b2c1f21e33aab702f1cdd3764664b0",
+        "tasks_truth.json": "5029e0582210ac7fa3557bff5562d9f764d61b2c6687f4a78b7d01be7d689cc2"
+      },
+      "units": 12,
+      "usage": {
+        "all_miss_cny": "0.0195048",
+        "calls": 16,
+        "completion": 282,
+        "estimated_cny": "0.013784736",
+        "hit": 2432,
+        "miss": 4567,
+        "prompt": 6999,
+        "provider_ms": "16942.8"
+      }
+    },
+    "C": {
+      "by_purpose": {
+        "C0": {
+          "all_miss_cny": "0.0794184",
+          "calls": 40,
+          "completion": 746,
+          "estimated_cny": "0.06587088",
+          "hit": 5760,
+          "miss": 24347,
+          "prompt": 30107,
+          "provider_ms": "32170.1"
+        },
+        "C1": {
+          "all_miss_cny": "0.0822432",
+          "calls": 39,
+          "completion": 1503,
+          "estimated_cny": "0.065995584",
+          "hit": 6908,
+          "miss": 21348,
+          "prompt": 28256,
+          "provider_ms": "39274.4"
+        },
+        "C2": {
+          "all_miss_cny": "0.0943992",
+          "calls": 42,
+          "completion": 1639,
+          "estimated_cny": "0.070970928",
+          "hit": 9961,
+          "miss": 22816,
+          "prompt": 32777,
+          "provider_ms": "47228.3"
+        }
+      },
+      "checks": {
+        "C0_acquired": 16,
+        "C0_bad_query_shape": 0,
+        "C0_first_insufficient": 0,
+        "C0_original_missed_page": 0,
+        "C0_rejections": 0,
+        "C1_acquired": 13,
+        "C1_bad_query_shape": 3,
+        "C1_first_insufficient": 13,
+        "C1_original_missed_page": 0,
+        "C1_rejections": 0,
+        "C2_acquired": 15,
+        "C2_bad_query_shape": 3,
+        "C2_first_insufficient": 15,
+        "C2_original_missed_page": 0,
+        "C2_rejections": 0,
+        "first_role_predicts_missing": 24
+      },
+      "commit": "3d6f9b77251174809146e6a3065f2dcb8e865f1d",
+      "failures": [
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 9,
+          "unit": "T01/C1/E2"
+        },
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 15,
+          "unit": "T05/C1/E2"
+        },
+        {
+          "outcome": "select",
+          "row": 29,
+          "unit": "T08/C1/E0"
+        },
+        {
+          "outcome": "select",
+          "row": 31,
+          "unit": "T08/C1/E1"
+        },
+        {
+          "outcome": "select",
+          "row": 32,
+          "unit": "T08/C2/E1"
+        },
+        {
+          "outcome": "select",
+          "row": 33,
+          "unit": "T08/C0/E1"
+        },
+        {
+          "outcome": "select",
+          "row": 34,
+          "unit": "T08/C2/E2"
+        },
+        {
+          "outcome": "select",
+          "row": 35,
+          "unit": "T08/C0/E2"
+        },
+        {
+          "outcome": "select",
+          "row": 36,
+          "unit": "T08/C1/E2"
+        },
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 45,
+          "unit": "T03/C2/E0"
+        },
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 48,
+          "unit": "T09/C1/E2"
+        },
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 53,
+          "unit": "T09/C2/E1"
+        },
+        {
+          "outcome": "invalid_decision:bad_query_shape",
+          "row": 72,
+          "unit": "T21/C2/E0"
+        }
+      ],
+      "path": "research/zp-exp-004a-pilot-c",
+      "scores": {
+        "C0": {
+          "chosen_ok": 22,
+          "initial_hits": 8,
+          "units": 24
+        },
+        "C0/E0": {
+          "chosen_ok": 8,
+          "initial_hits": 8,
+          "units": 8
+        },
+        "C0/E1": {
+          "chosen_ok": 7,
+          "initial_hits": 0,
+          "units": 8
+        },
+        "C0/E2": {
+          "chosen_ok": 7,
+          "initial_hits": 0,
+          "units": 8
+        },
+        "C1": {
+          "chosen_ok": 18,
+          "initial_hits": 8,
+          "units": 24
+        },
+        "C1/E0": {
+          "chosen_ok": 7,
+          "initial_hits": 8,
+          "units": 8
+        },
+        "C1/E1": {
+          "chosen_ok": 7,
+          "initial_hits": 0,
+          "units": 8
+        },
+        "C1/E2": {
+          "chosen_ok": 4,
+          "initial_hits": 0,
+          "units": 8
+        },
+        "C2": {
+          "chosen_ok": 19,
+          "initial_hits": 8,
+          "units": 24
+        },
+        "C2/E0": {
+          "chosen_ok": 6,
+          "initial_hits": 8,
+          "units": 8
+        },
+        "C2/E1": {
+          "chosen_ok": 6,
+          "initial_hits": 0,
+          "units": 8
+        },
+        "C2/E2": {
+          "chosen_ok": 7,
+          "initial_hits": 0,
+          "units": 8
+        }
+      },
+      "sha256": {
+        "config.example.json": "a1a23aae06d691c916d21fcb25607f24db41074c5970f44a1d4d07d91a82b9e2",
+        "envs.json": "263aad8f7a2c78dfc11a5a3e2b8f990132b621289486274e85ad28d767a1353a",
+        "results/live_calls.csv": "bafc1dbb29b023abd0253403bcbbb329d5d061fbf902a949075690f6d58b1876",
+        "results/live_summary.json": "efaf890af233941ff7942e6d0519aaa1171942ed179faf2e4e844a9e21eab36f",
+        "tasks.json": "c92437d315e2e0ad5931122918301b6885d2adab060f070260f2b95e09c951de",
+        "tasks_truth.json": "f83deb980948fbb2be6628304a7485e4fc88eafd3dd65c286482f5ff94891442"
+      },
+      "units": 72,
+      "usage": {
+        "all_miss_cny": "0.2560608",
+        "calls": 121,
+        "completion": 3888,
+        "estimated_cny": "0.202837392",
+        "hit": 22629,
+        "miss": 68511,
+        "prompt": 91140,
+        "provider_ms": "118672.8"
+      }
+    }
+  },
+  "tokens": 106043,
+  "units": 96,
+  "version": "uef-0.1"
+}

@@ -1,0 +1,91 @@
+{
+ "T01": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.4",
+   "0.0.10.0.0.8",
+   "0.0.11.8"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.4",
+    "role": "button",
+    "name": "保存"
+   },
+   {
+    "path": "0.0.10.0.0.8",
+    "role": "menu item",
+    "name": "保存(S)"
+   },
+   {
+    "path": "0.0.11.8",
+    "role": "button",
+    "name": "保存(S)"
+   }
+  ],
+  "modules": [
+   "文件(F)"
+  ]
+ },
+ "T05": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.1.0.20",
+   "0.0.10.5.0.3"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.20",
+    "role": "menu item",
+    "name": "查找(F)…"
+   },
+   {
+    "path": "0.0.10.5.0.3",
+    "role": "menu item",
+    "name": "查找"
+   }
+  ],
+  "modules": [
+   "编辑(E)",
+   "项目(P)"
+  ]
+ },
+ "T07": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.1.0.0",
+   "0.0.11.10"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.0",
+    "role": "menu item",
+    "name": "撤销(U)"
+   },
+   {
+    "path": "0.0.11.10",
+    "role": "button",
+    "name": "撤销(U)"
+   }
+  ],
+  "modules": [
+   "编辑(E)"
+  ]
+ },
+ "T08": {
+  "kind": "positive",
+  "acceptable_paths": [
+   "0.0.10.3.0.0.0.9"
+  ],
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.0.0.9",
+    "role": "menu item",
+    "name": "水平拆分(H)"
+   }
+  ],
+  "modules": [
+   "视图(V)"
+  ]
+ }
+}

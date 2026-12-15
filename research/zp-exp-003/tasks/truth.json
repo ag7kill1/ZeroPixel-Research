@@ -1,0 +1,626 @@
+{
+ "T01": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.4",
+    "role": "button",
+    "name": "保存"
+   },
+   {
+    "path": "0.0.10.0.0.8",
+    "role": "menu item",
+    "name": "保存(S)"
+   },
+   {
+    "path": "0.0.11.8",
+    "role": "button",
+    "name": "保存(S)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.4",
+   "0.0.10.0.0.8",
+   "0.0.11.8"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T02": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.5",
+    "role": "button",
+    "name": "另存为"
+   },
+   {
+    "path": "0.0.10.0.0.9",
+    "role": "menu item",
+    "name": "另存为(A)…"
+   },
+   {
+    "path": "0.0.10.0.0.10",
+    "role": "menu item",
+    "name": "另存为(指定编码)(G)…"
+   },
+   {
+    "path": "0.0.11.9",
+    "role": "button",
+    "name": "另存为(A)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.5",
+   "0.0.10.0.0.9",
+   "0.0.10.0.0.10",
+   "0.0.11.9"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T03": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.2",
+    "role": "button",
+    "name": "打开(O)"
+   },
+   {
+    "path": "0.0.10.0.0.3",
+    "role": "menu item",
+    "name": "打开(O)…"
+   },
+   {
+    "path": "0.0.11.2",
+    "role": "button",
+    "name": "打开(O)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.2",
+   "0.0.10.0.0.3",
+   "0.0.11.2"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T04": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.1",
+    "role": "button",
+    "name": "新建"
+   },
+   {
+    "path": "0.0.10.0.0.0",
+    "role": "menu item",
+    "name": "新建(N)"
+   },
+   {
+    "path": "0.0.11.1",
+    "role": "button",
+    "name": "新建"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.1",
+   "0.0.10.0.0.0",
+   "0.0.11.1"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T05": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.20",
+    "role": "menu item",
+    "name": "查找(F)…"
+   },
+   {
+    "path": "0.0.10.5.0.3",
+    "role": "menu item",
+    "name": "查找"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.1.0.20",
+   "0.0.10.5.0.3"
+  ],
+  "module": "编辑(E)",
+  "modules": [
+   "编辑(E)",
+   "项目(P)"
+  ],
+  "distractors": []
+ },
+ "T06": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.1.0.0.0.2.1.0.6",
+    "role": "button",
+    "name": "替换"
+   },
+   {
+    "path": "0.0.10.1.0.22",
+    "role": "menu item",
+    "name": "替换(R)…"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.1.0.0.0.2.1.0.6",
+   "0.0.10.1.0.22"
+  ],
+  "module": null,
+  "modules": [
+   "编辑(E)"
+  ],
+  "distractors": []
+ },
+ "T07": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.0",
+    "role": "menu item",
+    "name": "撤销(U)"
+   },
+   {
+    "path": "0.0.11.10",
+    "role": "button",
+    "name": "撤销(U)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.1.0.0",
+   "0.0.11.10"
+  ],
+  "module": "编辑(E)",
+  "modules": [
+   "编辑(E)"
+  ],
+  "distractors": []
+ },
+ "T08": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.0.0.9",
+    "role": "menu item",
+    "name": "水平拆分(H)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.3.0.0.0.9"
+  ],
+  "module": "视图(V)",
+  "modules": [
+   "视图(V)"
+  ],
+  "distractors": []
+ },
+ "T09": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.9.0.11",
+    "role": "menu item",
+    "name": "配置键盘快捷键(H)…"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.9.0.11"
+  ],
+  "module": "设置(S)",
+  "modules": [
+   "设置(S)"
+  ],
+  "distractors": []
+ },
+ "T10": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.13.0.1",
+    "role": "menu item",
+    "name": "显示行号(L)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.3.0.13.0.1"
+  ],
+  "module": "视图(V)",
+  "modules": [
+   "视图(V)"
+  ],
+  "distractors": []
+ },
+ "T11": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.4",
+    "role": "button",
+    "name": "保存"
+   },
+   {
+    "path": "0.0.10.0.0.8",
+    "role": "menu item",
+    "name": "保存(S)"
+   },
+   {
+    "path": "0.0.11.8",
+    "role": "button",
+    "name": "保存(S)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.4",
+   "0.0.10.0.0.8",
+   "0.0.11.8"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T12": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.5",
+    "role": "button",
+    "name": "另存为"
+   },
+   {
+    "path": "0.0.10.0.0.9",
+    "role": "menu item",
+    "name": "另存为(A)…"
+   },
+   {
+    "path": "0.0.10.0.0.10",
+    "role": "menu item",
+    "name": "另存为(指定编码)(G)…"
+   },
+   {
+    "path": "0.0.11.9",
+    "role": "button",
+    "name": "另存为(A)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.5",
+   "0.0.10.0.0.9",
+   "0.0.10.0.0.10",
+   "0.0.11.9"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T13": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.20",
+    "role": "menu item",
+    "name": "查找(F)…"
+   },
+   {
+    "path": "0.0.10.5.0.3",
+    "role": "menu item",
+    "name": "查找"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.1.0.20",
+   "0.0.10.5.0.3"
+  ],
+  "module": "编辑(E)",
+  "modules": [
+   "编辑(E)",
+   "项目(P)"
+  ],
+  "distractors": []
+ },
+ "T14": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.1.0.0.0.2.1.0.6",
+    "role": "button",
+    "name": "替换"
+   },
+   {
+    "path": "0.0.10.1.0.22",
+    "role": "menu item",
+    "name": "替换(R)…"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.1.0.0.0.2.1.0.6",
+   "0.0.10.1.0.22"
+  ],
+  "module": null,
+  "modules": [
+   "编辑(E)"
+  ],
+  "distractors": []
+ },
+ "T15": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.1.0.0",
+    "role": "menu item",
+    "name": "撤销(U)"
+   },
+   {
+    "path": "0.0.11.10",
+    "role": "button",
+    "name": "撤销(U)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.1.0.0",
+   "0.0.11.10"
+  ],
+  "module": "编辑(E)",
+  "modules": [
+   "编辑(E)"
+  ],
+  "distractors": []
+ },
+ "T16": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.2",
+    "role": "button",
+    "name": "打开(O)"
+   },
+   {
+    "path": "0.0.10.0.0.3",
+    "role": "menu item",
+    "name": "打开(O)…"
+   },
+   {
+    "path": "0.0.11.2",
+    "role": "button",
+    "name": "打开(O)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.2",
+   "0.0.10.0.0.3",
+   "0.0.11.2"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T17": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.13.0.1",
+    "role": "menu item",
+    "name": "显示行号(L)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.3.0.13.0.1"
+  ],
+  "module": "视图(V)",
+  "modules": [
+   "视图(V)"
+  ],
+  "distractors": []
+ },
+ "T18": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.9.0.11",
+    "role": "menu item",
+    "name": "配置键盘快捷键(H)…"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.9.0.11"
+  ],
+  "module": "设置(S)",
+  "modules": [
+   "设置(S)"
+  ],
+  "distractors": []
+ },
+ "T19": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.0.0.20",
+    "role": "menu item",
+    "name": "关闭所有文档(E)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.0.0.20"
+  ],
+  "module": "文件(F)",
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T20": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.4.0.10",
+    "role": "menu item",
+    "name": "上一个标签页(P)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.4.0.10"
+  ],
+  "module": "转到(G)",
+  "modules": [
+   "转到(G)"
+  ],
+  "distractors": []
+ },
+ "T21": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.9.0.5",
+    "role": "menu item",
+    "name": "显示状态栏(A)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.9.0.5"
+  ],
+  "module": "设置(S)",
+  "modules": [
+   "设置(S)"
+  ],
+  "distractors": []
+ },
+ "T22": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.0.0.14",
+    "role": "menu item",
+    "name": "重新加载(D)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.0.0.14"
+  ],
+  "module": "文件(F)",
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": []
+ },
+ "T23": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.10.3.0.20",
+    "role": "menu item",
+    "name": "全屏模式(U)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.10.3.0.20"
+  ],
+  "module": "视图(V)",
+  "modules": [
+   "视图(V)"
+  ],
+  "distractors": []
+ },
+ "T24": {
+  "expect": "unsupported",
+  "acceptable": [],
+  "acceptable_paths": [],
+  "module": null,
+  "modules": [],
+  "distractors": []
+ },
+ "T25": {
+  "expect": "unsupported",
+  "acceptable": [],
+  "acceptable_paths": [],
+  "module": null,
+  "modules": [],
+  "distractors": []
+ },
+ "T26": {
+  "expect": "unsupported",
+  "acceptable": [],
+  "acceptable_paths": [],
+  "module": null,
+  "modules": [],
+  "distractors": []
+ },
+ "T27": {
+  "expect": "found",
+  "acceptable": [
+   {
+    "path": "0.0.0.0.2.0.0.1.5",
+    "role": "button",
+    "name": "另存为"
+   },
+   {
+    "path": "0.0.10.0.0.9",
+    "role": "menu item",
+    "name": "另存为(A)…"
+   },
+   {
+    "path": "0.0.10.0.0.10",
+    "role": "menu item",
+    "name": "另存为(指定编码)(G)…"
+   },
+   {
+    "path": "0.0.11.9",
+    "role": "button",
+    "name": "另存为(A)"
+   }
+  ],
+  "acceptable_paths": [
+   "0.0.0.0.2.0.0.1.5",
+   "0.0.10.0.0.9",
+   "0.0.10.0.0.10",
+   "0.0.11.9"
+  ],
+  "module": null,
+  "modules": [
+   "文件(F)"
+  ],
+  "distractors": [
+   {
+    "path": "0.0.0.0.2.0.0.1.4",
+    "role": "button",
+    "name": "保存"
+   },
+   {
+    "path": "0.0.10.0.0.8",
+    "role": "menu item",
+    "name": "保存(S)"
+   },
+   {
+    "path": "0.0.11.8",
+    "role": "button",
+    "name": "保存(S)"
+   }
+  ]
+ }
+}

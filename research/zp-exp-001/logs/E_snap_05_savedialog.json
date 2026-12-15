@@ -1,0 +1,1277 @@
+{
+ "label": "05_savedialog",
+ "atspi": {
+  "kate": {
+   "pid": 9001,
+   "windows": [
+    {
+     "name": "无标题 (ZeroPixel_2026_Test) * — Kate",
+     "role": "frame",
+     "extents": [
+      0,
+      0,
+      640,
+      722
+     ],
+     "states": [
+      "enabled",
+      "resizable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "name": "保存文件 — Kate",
+     "role": "dialog",
+     "extents": [
+      0,
+      0,
+      912,
+      570
+     ],
+     "states": [
+      "active",
+      "enabled",
+      "resizable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "name": "保存文件 — Kate",
+     "role": "dialog",
+     "extents": [
+      260,
+      306,
+      100,
+      30
+     ],
+     "states": [
+      "enabled",
+      "resizable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    }
+   ],
+   "nodes": 1131,
+   "roles": {
+    "application": 1,
+    "frame": 1,
+    "panel": 40,
+    "split pane": 13,
+    "layered pane": 15,
+    "unknown": 18,
+    "tool bar": 14,
+    "push button menu": 22,
+    "filler": 79,
+    "label": 19,
+    "scroll bar": 8,
+    "button": 79,
+    "text": 9,
+    "tree": 6,
+    "table column header": 15,
+    "combo box": 12,
+    "list": 15,
+    "list item": 24,
+    "check box": 31,
+    "spin button": 1,
+    "page tab list": 2,
+    "page tab": 2,
+    "table cell": 38,
+    "menu bar": 1,
+    "menu item": 504,
+    "popup menu": 87,
+    "separator": 71,
+    "dialog": 2,
+    "progress bar": 1,
+    "slider": 1
+   },
+   "text_nodes": [
+    {
+     "path": "0.0.0.0.1.0.0.0.0.1.0",
+     "role": "label",
+     "chars": 559,
+     "snippet": "[00:00:00 ￼ PATH 信息] /home/zpuser/ZeroPixelSandbox/zp-exp-001/opt/kate/usr/bin:/home/zpuser/.npm/_npx/0000000000000000/n"
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.10.1.0.12",
+     "role": "spin button",
+     "chars": 5,
+     "snippet": "128MB"
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.0",
+     "role": "text",
+     "chars": 19,
+     "snippet": "ZeroPixel_2026_Test"
+    }
+   ],
+   "focus_nodes": [
+    {
+     "path": "0.0.0.0.1.0.0.0.1.1.3.0.0",
+     "role": "list item",
+     "name": "全部"
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.3.0.0",
+     "role": "list item",
+     "name": ""
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.4.0.0",
+     "role": "list item",
+     "name": ""
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.7.0.0.1",
+     "role": "list item",
+     "name": "在打开的文件中"
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.1.0",
+     "role": "page tab",
+     "name": ""
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.2.0",
+     "role": "page tab",
+     "name": "无标题 (ZeroPixel_2026_Test)"
+    },
+    {
+     "path": "0.0.0.0.2.0.0.2.2",
+     "role": "table cell",
+     "name": "无标题 (ZeroPixel_2026_Test)"
+    },
+    {
+     "path": "0.0.0.0.2.0.3.1.1",
+     "role": "table cell",
+     "name": "没有用于此文档的 LSP 服务器。"
+    },
+    {
+     "path": "0.1.0.0.1.0.0.3.0.0",
+     "role": "list item",
+     "name": "/home/zpuser/ZeroPixelSandbox/zp-exp-001/"
+    },
+    {
+     "path": "0.1.0.0.1.1",
+     "role": "filler",
+     "name": ""
+    },
+    {
+     "path": "0.1.0.0.1.1.0.0",
+     "role": "tree",
+     "name": ""
+    },
+    {
+     "path": "0.1.0.0.1.10.0.1",
+     "role": "list item",
+     "name": "所有文件"
+    }
+   ],
+   "editor_like": [
+    {
+     "path": "0.0.0.0.1.0.0.0.0.1.3",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.KateOutputView.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.1.1.2",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.DiagnosticsView.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.3.1",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.ContainerWidget.SearchDialog.replaceCombo.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.4.1",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.ContainerWidget.SearchDialog.searchCombo.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.0.0.2.1.0.10.0.0.0.1",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.ContainerWidget.SearchDialog.stackedWidget.resultPage.resultWidget.Results.filterLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.0",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QToolButton",
+     "extents": null,
+     "states": [
+      "focusable",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.1",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QToolButton",
+     "extents": null,
+     "states": [
+      "focusable",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.2",
+     "role": "page tab list",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateTabBar",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.2.0",
+     "role": "page tab",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateTabBar",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "focused",
+      "selectable",
+      "selected",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.2.2",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateTabBar.ScrollRightButton",
+     "extents": null,
+     "states": [
+      "focusable"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.3",
+     "role": "check box",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QToolButton",
+     "extents": null,
+     "states": [
+      "checkable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.4",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QToolButton",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.5",
+     "role": "push button menu",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QToolButton",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "has_popup",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0",
+     "role": "layered pane",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0.0",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "read_only",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0.1",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget.QWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0.1.0",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget.QWidget.QToolButton",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0.1.1",
+     "role": "list",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget.QWidget.BreadCrumbView",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "manages_descendants",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.6.0.1.2",
+     "role": "list",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.KateUrlBar.QStackedWidget.QWidget.BreadCrumbView",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "manages_descendants",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7",
+     "role": "layered pane",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.0",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateViewInternal",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "multi_line",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.1",
+     "role": "scroll bar",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateScrollBar",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "vertical",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.1.0",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateScrollBar.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "read_only",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.2",
+     "role": "scroll bar",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.QScrollBar",
+     "extents": null,
+     "states": [
+      "enabled",
+      "horizontal",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.3",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.QWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.4",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateIconBorder",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive",
+      "showing",
+      "visible"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.5",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.5.0",
+     "role": "panel",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.5.0.0",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "read_only",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.5.0.1",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "read_only",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.5.0.2",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QToolButton",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.6",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.6.0",
+     "role": "panel",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.6.0.0",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "read_only",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.6.0.1",
+     "role": "label",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QLabel",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "read_only",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.6.0.2",
+     "role": "button",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.KateMessageWidget.KMessageWidget.QToolButton",
+     "extents": null,
+     "states": [
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.7",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.Breeze::FrameShadow",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.1.0.1.0.0.7.0.8",
+     "role": "filler",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QFrame.QSplitter.QWidget.KateViewManager.KateViewSpace.QStackedWidget.KTextEditor::ViewPrivate.Breeze::FrameShadow",
+     "extents": null,
+     "states": [
+      "enabled",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.0.0.2.0.0.3",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.KateCentralWidget.QSplitter.QSplitter.QStackedWidget.KateMDI::ToolView.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.0.16.0",
+     "role": "text",
+     "id": "QApplication.MainWindow#1.QFrame.QPlainTextEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "multi_line",
+      "sensitive"
+     ]
+    },
+    {
+     "path": "0.1.0.0.1.6.1",
+     "role": "text",
+     "id": "QApplication.KDEPlatformFileDialog.KFileWidget.QSplitter.QWidget.QWidget.QLineEdit",
+     "extents": null,
+     "states": [
+      "editable",
+      "enabled",
+      "focusable",
+      "sensitive"
+     ]
+    }
+   ],
+   "interfaces": {
+    "Accessible": 1131,
+    "Application": 1,
+    "Collection": 1131,
+    "Action": 1114,
+    "Component": 1096,
+    "EditableText": 12,
+    "Text": 12,
+    "Value": 11,
+    "Selection": 23,
+    "Table": 21,
+    "TableCell": 62
+   }
+  },
+  "frames": [
+   {
+    "app": "Firefox",
+    "pid": 9004,
+    "role": "frame",
+    "name": "_________________________________________________________________________________________",
+    "extents": [
+     45,
+     45,
+     640,
+     750
+    ],
+    "states": [
+     "enabled",
+     "focusable",
+     "opaque",
+     "resizable",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "kwin",
+    "pid": 901,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     -278,
+     0,
+     918,
+     750
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   },
+   {
+    "app": "konsole",
+    "pid": 9005,
+    "role": "frame",
+    "name": "_______________________________________________",
+    "extents": [
+     0,
+     0,
+     1280,
+     722
+    ],
+    "states": [
+     "enabled",
+     "resizable",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "kate",
+    "pid": 9001,
+    "role": "frame",
+    "name": "无标题 (ZeroPixel_2026_Test) * — Kate",
+    "extents": [
+     0,
+     0,
+     640,
+     722
+    ],
+    "states": [
+     "enabled",
+     "resizable",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "kate",
+    "pid": 9001,
+    "role": "dialog",
+    "name": "保存文件 — Kate",
+    "extents": [
+     0,
+     0,
+     912,
+     570
+    ],
+    "states": [
+     "active",
+     "enabled",
+     "resizable",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "kate",
+    "pid": 9001,
+    "role": "dialog",
+    "name": "保存文件 — Kate",
+    "extents": [
+     260,
+     306,
+     100,
+     30
+    ],
+    "states": [
+     "enabled",
+     "resizable",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "桌面 @ QRect(0,0 1280x800) ",
+    "extents": [
+     0,
+     0,
+     1280,
+     800
+    ],
+    "states": [
+     "enabled",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     0,
+     734,
+     1280,
+     66
+    ],
+    "states": [
+     "enabled",
+     "sensitive",
+     "showing",
+     "visible"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     0,
+     0,
+     617,
+     526
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     233,
+     564,
+     296,
+     186
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     0,
+     0,
+     440,
+     440
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   },
+   {
+    "app": "plasmashell",
+    "pid": 902,
+    "role": "frame",
+    "name": "",
+    "extents": [
+     0,
+     0,
+     568,
+     459
+    ],
+    "states": [
+     "enabled",
+     "sensitive"
+    ]
+   }
+  ],
+  "active_frame": "kate: 保存文件 — Kate"
+ },
+ "dbus": {
+  "action_count": 62,
+  "actions": [
+   {
+    "action": "activate_next_pin_document",
+    "enabled": true,
+    "text": "打开下一个固定文档"
+   },
+   {
+    "action": "detach_active_view_doc",
+    "enabled": true,
+    "text": "分离显示活动文档"
+   },
+   {
+    "action": "file_close",
+    "enabled": true,
+    "text": "关闭(&C)"
+   },
+   {
+    "action": "file_close_all",
+    "enabled": true,
+    "text": "关闭所有文档(&E)"
+   },
+   {
+    "action": "file_close_orphaned",
+    "enabled": true,
+    "text": "关闭孤立文档(&H)"
+   },
+   {
+    "action": "file_close_other",
+    "enabled": true,
+    "text": "关闭其他文档(&T)"
+   },
+   {
+    "action": "file_close_window",
+    "enabled": true,
+    "text": "关闭窗口(&W)"
+   },
+   {
+    "action": "file_compare",
+    "enabled": true,
+    "text": "比较"
+   },
+   {
+    "action": "file_copy_filename",
+    "enabled": false,
+    "text": "复制文件名"
+   },
+   {
+    "action": "file_copy_filepath",
+    "enabled": false,
+    "text": "复制位置"
+   },
+   {
+    "action": "file_delete",
+    "enabled": false,
+    "text": "删除"
+   },
+   {
+    "action": "file_new",
+    "enabled": true,
+    "text": "新建(&N)"
+   },
+   {
+    "action": "file_open",
+    "enabled": true,
+    "text": "打开(&O)…"
+   },
+   {
+    "action": "file_open_containing_folder",
+    "enabled": false,
+    "text": "打开所在文件夹(&O)"
+   },
+   {
+    "action": "file_properties",
+    "enabled": false,
+    "text": "属性"
+   },
+   {
+    "action": "file_quit",
+    "enabled": true,
+    "text": "退出(&Q)"
+   },
+   {
+    "action": "file_reload_all",
+    "enabled": true,
+    "text": "重新加载所有文档(&L)"
+   },
+   {
+    "action": "file_rename",
+    "enabled": false,
+    "text": "重命名..."
+   },
+   {
+    "action": "file_save_all",
+    "enabled": true,
+    "text": "保存所有文档(&V)"
+   },
+   {
+    "action": "git_show_file_history",
+    "enabled": true,
+    "text": "显示文件Git历史"
+   },
+   {
+    "action": "go_downward_split_view",
+    "enabled": true,
+    "text": "下方拆分视图"
+   },
+   {
+    "action": "go_left_split_view",
+    "enabled": true,
+    "text": "左侧拆分视图"
+   },
+   {
+    "action": "go_next_split_view",
+    "enabled": false,
+    "text": "下一个拆分视图"
+   },
+   {
+    "action": "go_prev_split_view",
+    "enabled": false,
+    "text": "上一个拆分视图"
+   },
+   {
+    "action": "go_right_split_view",
+    "enabled": true,
+    "text": "右侧拆分视图"
+   },
+   {
+    "action": "go_upward_split_view",
+    "enabled": true,
+    "text": "上方拆分视图"
+   },
+   {
+    "action": "hamburger_menu",
+    "enabled": true,
+    "text": "打开菜单(&M)"
+   },
+   {
+    "action": "help_plugins_contents",
+    "enabled": true,
+    "text": "插件手册(&P)"
+   },
+   {
+    "action": "help_welcome_page",
+    "enabled": true,
+    "text": "欢迎页面"
+   },
+   {
+    "action": "open_kcommand_bar",
+    "enabled": true,
+    "text": "查找操作…"
+   },
+   {
+    "action": "options_configure",
+    "enabled": true,
+    "text": "配置 Kate(&C)…"
+   },
+   {
+    "action": "options_configure_keybinding",
+    "enabled": true,
+    "text": "配置键盘快捷键(&H)…"
+   },
+   {
+    "action": "options_configure_toolbars",
+    "enabled": true,
+    "text": "配置工具栏(&B)..."
+   },
+   {
+    "action": "options_show_menubar",
+    "enabled": true,
+    "text": "显示菜单栏(&M)"
+   },
+   {
+    "action": "options_show_statusbar",
+    "enabled": true,
+    "text": "显示状态栏(&A)"
+   },
+   {
+    "action": "pin_active_document",
+    "enabled": true,
+    "text": "固定/取消固定活动文档"
+   },
+   {
+    "action": "reopen_latest_closed_document",
+    "enabled": true,
+    "text": "重新打开最近关闭的文档(&R)"
+   },
+   {
+    "action": "sessions",
+    "enabled": true,
+    "text": "会话(&I)"
+   },
+   {
+    "action": "sessions_manage",
+    "enabled": true,
+    "text": "管理会话(&M)..."
+   },
+   {
+    "action": "sessions_new",
+    "enabled": true,
+    "text": "新建会话(&N)"
+   },
+   {
+    "action": "sessions_save",
+    "enabled": true,
+    "text": "保存会话(&S)"
+   },
+   {
+    "action": "sessions_save_as",
+    "enabled": true,
+    "text": "会话另存为(&A)..."
+   },
+   {
+    "action": "toggle_active_viewspace_scroll_sync",
+    "enabled": true,
+    "text": "打开/关闭滚动同步"
+   },
+   {
+    "action": "view_close_current_space",
+    "enabled": false,
+    "text": "关闭当前视图(&O)"
+   },
+   {
+    "action": "view_close_others",
+    "enabled": false,
+    "text": "关闭不活动视图"
+   },
+   {
+    "action": "view_hide_others",
+    "enabled": false,
+    "text": "隐藏不活动视图"
+   },
+   {
+    "action": "view_history_back",
+    "enabled": true,
+    "text": "跳转到上一个位置"
+   },
+   {
+    "action": "view_history_forward",
+    "enabled": true,
+    "text": "跳转到下一个位置"
+   },
+   {
+    "action": "view_new_view",
+    "enabled": true,
+    "text": "新建窗口(&W)"
+   },
+   {
+    "action": "view_next_tab",
+    "enabled": true,
+    "text": "下一个标签页(&N)"
+   },
+   {
+    "action": "view_prev_tab",
+    "enabled": true,
+    "text": "上一个标签页(&P)"
+   },
+   {
+    "action": "view_quick_open",
+    "enabled": true,
+    "text": "快速打开(&Q)"
+   },
+   {
+    "action": "view_split_horiz",
+    "enabled": true,
+    "text": "水平拆分(&H)"
+   },
+   {
+    "action": "view_split_horiz_move_doc",
+    "enabled": true,
+    "text": "移动文档到新的水平拆分视图"
+   },
+   {
+    "action": "view_split_move_down",
+    "enabled": true,
+    "text": "下移拆分线"
+   },
+   {
+    "action": "view_split_move_left",
+    "enabled": true,
+    "text": "左移拆分线"
+   },
+   {
+    "action": "view_split_move_right",
+    "enabled": true,
+    "text": "右移拆分线"
+   },
+   {
+    "action": "view_split_move_up",
+    "enabled": true,
+    "text": "上移拆分线"
+   },
+   {
+    "action": "view_split_toggle",
+    "enabled": false,
+    "text": "切换方向"
+   },
+   {
+    "action": "view_split_vert",
+    "enabled": true,
+    "text": "垂直拆分(&R)"
+   },
+   {
+    "action": "view_split_vert_move_doc",
+    "enabled": true,
+    "text": "移动文档到新的垂直拆分视图"
+   },
+   {
+    "action": "viewspace_focus_nav_bar",
+    "enabled": true,
+    "text": "焦点移至导航栏"
+   }
+  ],
+  "save_actions": [
+   "file_save_all",
+   "sessions_save",
+   "sessions_save_as"
+  ],
+  "disabled": [
+   "file_copy_filename",
+   "file_copy_filepath",
+   "file_delete",
+   "file_open_containing_folder",
+   "file_properties",
+   "file_rename",
+   "go_next_split_view",
+   "go_prev_split_view",
+   "view_close_current_space",
+   "view_close_others",
+   "view_hide_others",
+   "view_split_toggle"
+  ],
+  "windowTitle": "(<'无标题 (ZeroPixel_2026_Test) [*]'>,)",
+  "geometry": "(<(0, 0, 640, 722)>,)",
+  "hidden_actions": []
+ }
+}

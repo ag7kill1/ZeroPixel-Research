@@ -1,0 +1,17 @@
+{
+ "snapshot": "logs/tree_frozen.json",
+ "snapshot_sha256": "7b77c85e89eb6440893aa1ea835f1322ff9adccfda2a7321c25382c4fa876e73",
+ "snapshot_nodes": 840,
+ "tasks_sha256": "a53f03462753464b35ba7104655f156285f9608ce26e5a8cf238e55d9050d970",
+ "truth_sha256": "2984d92e653f584c6d28d1f1ac3a8ed8a8c45fe1053c5255c8c7e4b5c1a71aa1",
+ "retrieval_sha256": "3839186d816d4985754e2448c1b8a4223f475550e7da2889c60cc3a971e4f957",
+ "dev_tasks_excluded": true,
+ "note": "12 new tasks; labels are absent from the 27-query dev set",
+ "revision": "N10 label corrected 垂直拆分 -> 水平拆分 after live AT-SPI split verification; correction before any real call",
+ "corrections": {
+  "split_semantics": "split_semantics.json",
+  "history": "Pilot-B/C mapping of '左右视图' to 水平拆分 was wrong; history unchanged"
+ },
+ "snapshot_sha256_after_redaction": "1cdae5e9ce1e5cbe0e036ed80ece62fd7346f045c53c9d8c70be4b2f5a31d525",
+ "redaction_note": "local home paths in node text were replaced with ~ after the live run; node ids, names and retrieval inputs are unchanged"
+}

@@ -1,0 +1,46 @@
+{
+ "protocol.md": {
+  "sha256": "3d0eac38f4d144ccd1471cb81d7ee147368b753cbe2d15e237f00455d408fbcf",
+  "bytes": 40392
+ },
+ "logs/tree_frozen.json": {
+  "sha256": "61525c9b8a2efc4c0f67f3d442433d8fe2a43f85777fbc9fe02e7f5bd087fcdc",
+  "bytes": 489417
+ },
+ "tasks/queries.json": {
+  "sha256": "e58b92dbef464edbf7e2e8252f6e09d2e35c8e9f5d387087a7646710185e92a9",
+  "bytes": 3679
+ },
+ "tasks/truth.json": {
+  "sha256": "c0eeb0fb3f4e8327d7db11335378835b393c03b3755a433ef9a8a4a9cb3031ed",
+  "bytes": 10073
+ },
+ "results/retrieval.csv": {
+  "sha256": "190208c20d80708bb6a4630ad94348157a3f6c06c9c69e1c8784afc0100771f9",
+  "bytes": 8647
+ },
+ "results/summary.json": {
+  "sha256": "1dd0486a4e1bb3aae8632c7ff7d4f5cfdaa84cecb628f5d4c07649a6a15c6a7a",
+  "bytes": 2005
+ },
+ "results/budget.csv": {
+  "sha256": "7d754cf13041041e582cad384e7bd59c269271c4e143463b9cc229880cfb9cd2",
+  "bytes": 232
+ },
+ "results/corrupt.csv": {
+  "sha256": "fd8597c9c100a85eb540a4e09e6fbac6019a55a26f372b490e47b30df329b06f",
+  "bytes": 182
+ },
+ "scripts/offline_eval.py": {
+  "sha256": "d391eaefe8b46adaf4694748a90273d76ed86a40ed1dc28fade9d5edc6d16310",
+  "bytes": 12381
+ },
+ "scripts/retrieval.py": {
+  "sha256": "7b2d7d1b6765fba2f73618fc2fa26caaa435adf889fad3af7a75b020b9d0a515",
+  "bytes": 2364
+ },
+ "scripts/build_tasks.py": {
+  "sha256": "381bbec631a4600fc68c6f7c69e55176ed8e5edc65c4213359f8a090c60326cb",
+  "bytes": 7055
+ }
+}

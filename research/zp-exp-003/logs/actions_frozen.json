@@ -1,0 +1,1242 @@
+[
+ {
+  "path": "/kate/MainWindow_1/actions/activate_next_pin_document",
+  "action": "activate_next_pin_document",
+  "text": "打开下一个固定文档",
+  "iconText": "打开下一个固定文档",
+  "toolTip": "打开下一个固定文档",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/detach_active_view_doc",
+  "action": "detach_active_view_doc",
+  "text": "分离显示活动文档",
+  "iconText": "分离显示活动文档",
+  "toolTip": "用新窗口打开活动文档，并在当前窗口关闭它",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_close",
+  "action": "file_close",
+  "text": "关闭(&C)",
+  "iconText": "关闭",
+  "toolTip": "关闭文档",
+  "statusTip": "",
+  "whatsThis": "关闭当前文档。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108951,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+W"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_close_all",
+  "action": "file_close_all",
+  "text": "关闭所有文档(&E)",
+  "iconText": "关闭所有文档",
+  "toolTip": "关闭所有文档(E)",
+  "statusTip": "",
+  "whatsThis": "关闭所有打开的文档。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_close_orphaned",
+  "action": "file_close_orphaned",
+  "text": "关闭孤立文档(&H)",
+  "iconText": "关闭孤立文档",
+  "toolTip": "关闭孤立文档(H)",
+  "statusTip": "",
+  "whatsThis": "关闭文件列表中所有不能重新打开的文档，因为它们已无法访问。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_close_other",
+  "action": "file_close_other",
+  "text": "关闭其他文档(&T)",
+  "iconText": "关闭其他文档",
+  "toolTip": "关闭其他文档(T)",
+  "statusTip": "",
+  "whatsThis": "关闭其他打开的文档。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_close_window",
+  "action": "file_close_window",
+  "text": "关闭窗口(&W)",
+  "iconText": "关闭窗口",
+  "toolTip": "关闭窗口(W)",
+  "statusTip": "",
+  "whatsThis": "关闭该窗口",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663383,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+W"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_compare",
+  "action": "file_compare",
+  "text": "比较",
+  "iconText": "比较",
+  "toolTip": "比较",
+  "statusTip": "",
+  "whatsThis": "显示如何比较文档的提示。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_copy_filename",
+  "action": "file_copy_filename",
+  "text": "复制文件名",
+  "iconText": "复制文件名",
+  "toolTip": "复制文件名",
+  "statusTip": "",
+  "whatsThis": "复制当前文件的路径到剪贴板。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_copy_filepath",
+  "action": "file_copy_filepath",
+  "text": "复制位置",
+  "iconText": "复制位置",
+  "toolTip": "复制位置",
+  "statusTip": "",
+  "whatsThis": "复制当前文件的路径到剪贴板。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_delete",
+  "action": "file_delete",
+  "text": "删除",
+  "iconText": "删除",
+  "toolTip": "删除",
+  "statusTip": "",
+  "whatsThis": "删除属于当前文档的文件。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_new",
+  "action": "file_new",
+  "text": "新建(&N)",
+  "iconText": "新建",
+  "toolTip": "创建新文档",
+  "statusTip": "",
+  "whatsThis": "创建新文档",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108942,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+N"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_open",
+  "action": "file_open",
+  "text": "打开(&O)…",
+  "iconText": "打开(O)",
+  "toolTip": "打开已有文档",
+  "statusTip": "",
+  "whatsThis": "打开已有文档进行编辑",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108943,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+O"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_open_containing_folder",
+  "action": "file_open_containing_folder",
+  "text": "打开所在文件夹(&O)",
+  "iconText": "打开所在文件夹",
+  "toolTip": "打开所在文件夹(O)",
+  "statusTip": "",
+  "whatsThis": "复制当前文件的路径到剪贴板。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_properties",
+  "action": "file_properties",
+  "text": "属性",
+  "iconText": "属性",
+  "toolTip": "属性",
+  "statusTip": "",
+  "whatsThis": "删除属于当前文档的文件。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_quit",
+  "action": "file_quit",
+  "text": "退出(&Q)",
+  "iconText": "退出",
+  "toolTip": "退出应用程序",
+  "statusTip": "",
+  "whatsThis": "退出应用程序",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108945,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Q"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_reload_all",
+  "action": "file_reload_all",
+  "text": "重新加载所有文档(&L)",
+  "iconText": "重新加载所有文档",
+  "toolTip": "重新加载所有文档(L)",
+  "statusTip": "",
+  "whatsThis": "重新加载所有打开的文档。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_rename",
+  "action": "file_rename",
+  "text": "重命名...",
+  "iconText": "重命名",
+  "toolTip": "重命名",
+  "statusTip": "",
+  "whatsThis": "重命名属于当前文档的文件。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/file_save_all",
+  "action": "file_save_all",
+  "text": "保存所有文档(&V)",
+  "iconText": "保存所有文档",
+  "toolTip": "保存所有文档(V)",
+  "statusTip": "",
+  "whatsThis": "把所有打开、修改过的文档保存到磁盘上。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108940,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+L"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/git_show_file_history",
+  "action": "git_show_file_history",
+  "text": "显示文件Git历史",
+  "iconText": "显示文件Git历史",
+  "toolTip": "显示文件Git历史",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_downward_split_view",
+  "action": "go_downward_split_view",
+  "text": "下方拆分视图",
+  "iconText": "下方拆分视图",
+  "toolTip": "下方拆分视图",
+  "statusTip": "",
+  "whatsThis": "将位于下方的拆分视图设为活动视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_left_split_view",
+  "action": "go_left_split_view",
+  "text": "左侧拆分视图",
+  "iconText": "左侧拆分视图",
+  "toolTip": "左侧拆分视图",
+  "statusTip": "",
+  "whatsThis": "将位于左侧的拆分视图设为活动视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_next_split_view",
+  "action": "go_next_split_view",
+  "text": "下一个拆分视图",
+  "iconText": "下一个拆分视图",
+  "toolTip": "下一个拆分视图",
+  "statusTip": "",
+  "whatsThis": "使下一个拆分视图成为活动视图。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   16777271,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "F8"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_prev_split_view",
+  "action": "go_prev_split_view",
+  "text": "上一个拆分视图",
+  "iconText": "上一个拆分视图",
+  "toolTip": "上一个拆分视图",
+  "statusTip": "",
+  "whatsThis": "使上一个拆分视图成为活动视图。",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   50331703,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Shift+F8"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_right_split_view",
+  "action": "go_right_split_view",
+  "text": "右侧拆分视图",
+  "iconText": "右侧拆分视图",
+  "toolTip": "右侧拆分视图",
+  "statusTip": "",
+  "whatsThis": "将位于右侧的拆分视图设为活动视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/go_upward_split_view",
+  "action": "go_upward_split_view",
+  "text": "上方拆分视图",
+  "iconText": "上方拆分视图",
+  "toolTip": "上方拆分视图",
+  "statusTip": "",
+  "whatsThis": "将位于上方的拆分视图设为活动视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/hamburger_menu",
+  "action": "hamburger_menu",
+  "text": "打开菜单(&M)",
+  "iconText": "打开菜单(M)",
+  "toolTip": "打开菜单(M)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   16777273,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "F10"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/help_plugins_contents",
+  "action": "help_plugins_contents",
+  "text": "插件手册(&P)",
+  "iconText": "插件手册(P)",
+  "toolTip": "插件手册(P)",
+  "statusTip": "",
+  "whatsThis": "这会显示各类可用插件的帮助文件。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/help_welcome_page",
+  "action": "help_welcome_page",
+  "text": "欢迎页面",
+  "iconText": "欢迎页面",
+  "toolTip": "欢迎页面",
+  "statusTip": "",
+  "whatsThis": "显示欢迎页面",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/open_kcommand_bar",
+  "action": "open_kcommand_bar",
+  "text": "查找操作…",
+  "iconText": "查找操作",
+  "toolTip": "查找操作",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   201326665,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Alt+I"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/options_configure",
+  "action": "options_configure",
+  "text": "配置 Kate(&C)…",
+  "iconText": "配置 Kate(C)",
+  "toolTip": "配置 Kate(C)",
+  "statusTip": "",
+  "whatsThis": "从多个方面配置本应用程序和编辑组件",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663340,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+,"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/options_configure_keybinding",
+  "action": "options_configure_keybinding",
+  "text": "配置键盘快捷键(&H)…",
+  "iconText": "配置键盘快捷键(H)",
+  "toolTip": "配置键盘快捷键(H)",
+  "statusTip": "",
+  "whatsThis": "配置应用程序的键盘快捷键指派。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   201326636,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Alt+,"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/options_configure_toolbars",
+  "action": "options_configure_toolbars",
+  "text": "配置工具栏(&B)...",
+  "iconText": "配置工具栏",
+  "toolTip": "配置工具栏(B)",
+  "statusTip": "",
+  "whatsThis": "配置要在工具栏上出现的项目。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/options_show_menubar",
+  "action": "options_show_menubar",
+  "text": "显示菜单栏(&M)",
+  "iconText": "显示菜单栏",
+  "toolTip": "显示或者隐藏菜单栏",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": true,
+  "checked": true,
+  "shortcut_raw": [
+   67108941,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+M"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/options_show_statusbar",
+  "action": "options_show_statusbar",
+  "text": "显示状态栏(&A)",
+  "iconText": "显示状态栏",
+  "toolTip": "显示或者隐藏状态栏",
+  "statusTip": "",
+  "whatsThis": "使用此命令来显示或隐藏视图的状态栏",
+  "enabled": true,
+  "visible": true,
+  "checkable": true,
+  "checked": true,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/pin_active_document",
+  "action": "pin_active_document",
+  "text": "固定/取消固定活动文档",
+  "iconText": "固定/取消固定活动文档",
+  "toolTip": "固定/取消固定活动文档",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/reopen_latest_closed_document",
+  "action": "reopen_latest_closed_document",
+  "text": "重新打开最近关闭的文档(&R)",
+  "iconText": "重新打开最近关闭的文档(R)",
+  "toolTip": "重新打开最近关闭的文档(R)",
+  "statusTip": "",
+  "whatsThis": "重新打开最近关闭的单个或者多个文档",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/sessions",
+  "action": "sessions",
+  "text": "会话(&I)",
+  "iconText": "会话(I)",
+  "toolTip": "会话(I)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/sessions_manage",
+  "action": "sessions_manage",
+  "text": "管理会话(&M)...",
+  "iconText": "管理会话",
+  "toolTip": "管理会话(M)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/sessions_new",
+  "action": "sessions_new",
+  "text": "新建会话(&N)",
+  "iconText": "新建会话",
+  "toolTip": "新建会话(N)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/sessions_save",
+  "action": "sessions_save",
+  "text": "保存会话(&S)",
+  "iconText": "保存会话",
+  "toolTip": "保存会话(S)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/sessions_save_as",
+  "action": "sessions_save_as",
+  "text": "会话另存为(&A)...",
+  "iconText": "会话另存为",
+  "toolTip": "会话另存为(A)",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/toggle_active_viewspace_scroll_sync",
+  "action": "toggle_active_viewspace_scroll_sync",
+  "text": "打开/关闭滚动同步",
+  "iconText": "打开/关闭滚动同步",
+  "toolTip": "打开/关闭当前视图的滚动同步",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_close_current_space",
+  "action": "view_close_current_space",
+  "text": "关闭当前视图(&O)",
+  "iconText": "关闭当前视图",
+  "toolTip": "关闭当前视图(O)",
+  "statusTip": "",
+  "whatsThis": "关闭当前活动的拆分视图",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663378,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+R"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_close_others",
+  "action": "view_close_others",
+  "text": "关闭不活动视图",
+  "iconText": "关闭不活动视图",
+  "toolTip": "关闭不活动视图",
+  "statusTip": "",
+  "whatsThis": "关闭活动视图外的所有视图",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_hide_others",
+  "action": "view_hide_others",
+  "text": "隐藏不活动视图",
+  "iconText": "隐藏不活动视图",
+  "toolTip": "隐藏不活动视图",
+  "statusTip": "",
+  "whatsThis": "隐藏活动视图外的所有视图",
+  "enabled": false,
+  "visible": true,
+  "checkable": true,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_history_back",
+  "action": "view_history_back",
+  "text": "跳转到上一个位置",
+  "iconText": "跳转到上一个位置",
+  "toolTip": "跳转到上一个位置",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   67108913,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+1"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_history_forward",
+  "action": "view_history_forward",
+  "text": "跳转到下一个位置",
+  "iconText": "跳转到下一个位置",
+  "toolTip": "跳转到下一个位置",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663345,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+1"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_new_view",
+  "action": "view_new_view",
+  "text": "新建窗口(&W)",
+  "iconText": "新建窗口",
+  "toolTip": "新建窗口(W)",
+  "statusTip": "",
+  "whatsThis": "创建新窗口",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663374,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+N"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_next_tab",
+  "action": "view_next_tab",
+  "text": "下一个标签页(&N)",
+  "iconText": "下一个标签页",
+  "toolTip": "下一个标签页(N)",
+  "statusTip": "",
+  "whatsThis": "焦点转移到下一个标签页。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   150994964,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Alt+Right"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_prev_tab",
+  "action": "view_prev_tab",
+  "text": "上一个标签页(&P)",
+  "iconText": "上一个标签页",
+  "toolTip": "上一个标签页(P)",
+  "statusTip": "",
+  "whatsThis": "焦点转移到上一个标签页。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   150994962,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Alt+Left"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_quick_open",
+  "action": "view_quick_open",
+  "text": "快速打开(&Q)",
+  "iconText": "快速打开",
+  "toolTip": "快速打开(Q)",
+  "statusTip": "",
+  "whatsThis": "打开一个窗口以快速打开文档。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   201326671,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Alt+O"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_horiz",
+  "action": "view_split_horiz",
+  "text": "水平拆分(&H)",
+  "iconText": "水平拆分",
+  "toolTip": "水平拆分(H)",
+  "statusTip": "",
+  "whatsThis": "把当前的活动视图水平拆分成两个视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663380,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+T"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_horiz_move_doc",
+  "action": "view_split_horiz_move_doc",
+  "text": "移动文档到新的水平拆分视图",
+  "iconText": "移动文档到新的水平拆分视图",
+  "toolTip": "移动文档到新的水平拆分视图",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图水平拆分成两个视图，并将当前活动文档移动到下方视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_move_down",
+  "action": "view_split_move_down",
+  "text": "下移拆分线",
+  "iconText": "下移拆分线",
+  "toolTip": "下移拆分线",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图的拆分线下移",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_move_left",
+  "action": "view_split_move_left",
+  "text": "左移拆分线",
+  "iconText": "左移拆分线",
+  "toolTip": "左移拆分线",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图的拆分线左移",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_move_right",
+  "action": "view_split_move_right",
+  "text": "右移拆分线",
+  "iconText": "右移拆分线",
+  "toolTip": "右移拆分线",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图的拆分线右移",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_move_up",
+  "action": "view_split_move_up",
+  "text": "上移拆分线",
+  "iconText": "上移拆分线",
+  "toolTip": "上移拆分线",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图的拆分线上移",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_toggle",
+  "action": "view_split_toggle",
+  "text": "切换方向",
+  "iconText": "切换方向",
+  "toolTip": "切换方向",
+  "statusTip": "",
+  "whatsThis": "切换当前视图的拆分方向",
+  "enabled": false,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_vert",
+  "action": "view_split_vert",
+  "text": "垂直拆分(&R)",
+  "iconText": "垂直拆分",
+  "toolTip": "垂直拆分(R)",
+  "statusTip": "",
+  "whatsThis": "把当前的活动视图垂直拆分成两个视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663372,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+L"
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/view_split_vert_move_doc",
+  "action": "view_split_vert_move_doc",
+  "text": "移动文档到新的垂直拆分视图",
+  "iconText": "移动文档到新的垂直拆分视图",
+  "toolTip": "移动文档到新的垂直拆分视图",
+  "statusTip": "",
+  "whatsThis": "将当前活动视图垂直拆分成两个视图，并将当前活动文档移动到右边视图。",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "shortcut": ""
+ },
+ {
+  "path": "/kate/MainWindow_1/actions/viewspace_focus_nav_bar",
+  "action": "viewspace_focus_nav_bar",
+  "text": "焦点移至导航栏",
+  "iconText": "焦点移至导航栏",
+  "toolTip": "焦点移至导航栏",
+  "statusTip": "",
+  "whatsThis": "",
+  "enabled": true,
+  "visible": true,
+  "checkable": false,
+  "checked": false,
+  "shortcut_raw": [
+   100663342,
+   0,
+   0,
+   0
+  ],
+  "shortcut": "Ctrl+Shift+."
+ }
+]

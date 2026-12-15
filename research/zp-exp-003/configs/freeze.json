@@ -1,0 +1,16 @@
+{
+ "freeze_id": "20261211T160800",
+ "tree": "logs/tree_frozen.json",
+ "tree_nodes": 997,
+ "tree_sha256": "b1e14f43ba488acfcb27c894b38f49dd1cbe593df7890338c2426e5c7604a14d",
+ "tasks": 27,
+ "stages": {
+  "cold": 10,
+  "reuse": 8,
+  "heldout": 5,
+  "negative": 3,
+  "ambiguous": 1
+ },
+ "truth_revision": "v2: accept any role with equal normalised label",
+ "queries_sha256": "79e466b8f1f7de8d430bc09fcde56740d52d07b3efcf2474a214a6a002058951"
+}

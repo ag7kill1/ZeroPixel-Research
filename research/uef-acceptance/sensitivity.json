@@ -1,0 +1,11 @@
+{
+ "units": 96,
+ "correct": 74,
+ "accuracy": 0.771,
+ "t08_units": 15,
+ "t08_original_correct": 2,
+ "t08_corrected_correct": 7,
+ "delta": 5,
+ "corrected_accuracy": 0.823,
+ "note": "sensitivity only; original historical scores are not modified"
+}

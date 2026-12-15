@@ -1,0 +1,14 @@
+{
+ "freeze_id": "20261211T162334",
+ "tree": "../zp-exp-003/logs/tree_frozen.json",
+ "tree_sha256": "61525c9b8a2efc4c0f67f3d442433d8fe2a43f85777fbc9fe02e7f5bd087fcdc",
+ "tasks": 17,
+ "kinds": {
+  "positive": 13,
+  "negative": 3,
+  "ambiguous": 1
+ },
+ "queries_sha256": "7d29279ac96d25381e04b87936e4c43caad469673f98d1a538b8b49f93f18163",
+ "truth_sha256": "a05b67178fd236476b31de3aa7202a798edb25d9112e39c06990157c545390e0",
+ "note": "v2 held-out set, frozen after EXP-003; not used to tune retrieval"
+}

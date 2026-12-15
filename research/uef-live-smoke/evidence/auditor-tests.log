@@ -1,0 +1,123 @@
+test_cache_split_inconsistency_is_billed_as_full_miss (uef-acceptance.tests.test_verify.AuditorTests.test_cache_split_inconsistency_is_billed_as_full_miss) ... ok
+test_clean_run_passes_and_digest_is_object_hash (uef-acceptance.tests.test_verify.AuditorTests.test_clean_run_passes_and_digest_is_object_hash) ... ok
+test_invalid_output_never_counts_as_correct_refusal (uef-acceptance.tests.test_verify.AuditorTests.test_invalid_output_never_counts_as_correct_refusal) ... ok
+test_missing_usage_is_unknown_not_zero (uef-acceptance.tests.test_verify.AuditorTests.test_missing_usage_is_unknown_not_zero) ... ok
+test_planned_denominator_mismatch_fails (uef-acceptance.tests.test_verify.AuditorTests.test_planned_denominator_mismatch_fails) ... ok
+test_torn_tail_fails (uef-acceptance.tests.test_verify.AuditorTests.test_torn_tail_fails) ... ok
+test_unpaired_attempt_fails (uef-acceptance.tests.test_verify.AuditorTests.test_unpaired_attempt_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
+{
+ "checks_failed": 0,
+ "notes": [
+  "attempt 1: hit+miss=50 != prompt=100; billed as full miss"
+ ],
+ "settled_cny": "0.000336000",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 1,
+ "not_run": 0,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 1,
+ "correct_refusal": 0
+}
+{
+ "checks_failed": 0,
+ "notes": [],
+ "settled_cny": "0.000336000",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 1,
+ "not_run": 0,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 1,
+ "correct_refusal": 0
+}
+{
+ "checks_failed": 1,
+ "notes": [],
+ "settled_cny": "0.000336000",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 1,
+ "not_run": 0,
+ "positive": 0,
+ "negative": 1,
+ "correct_selection": 0,
+ "correct_refusal": 0
+}
+FAIL u2: refusal counted without a legal abstain
+{
+ "checks_failed": 0,
+ "notes": [
+  "prompt_tokens: 1 of 1 attempts unreported; unknown is not zero",
+  "completion_tokens: 1 of 1 attempts unreported; unknown is not zero",
+  "prompt_cache_hit_tokens: 1 of 1 attempts unreported; unknown is not zero",
+  "prompt_cache_miss_tokens: 1 of 1 attempts unreported; unknown is not zero",
+  "attempt 1 unknown cost; reservation kept"
+ ],
+ "settled_cny": "0",
+ "unknown_attempts": 1,
+ "planned": 1,
+ "finished": 1,
+ "not_run": 0,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 1,
+ "correct_refusal": 0
+}
+{
+ "checks_failed": 1,
+ "notes": [],
+ "settled_cny": "0.000336000",
+ "unknown_attempts": 0,
+ "planned": 2,
+ "finished": 1,
+ "not_run": 1,
+ "positive": 1,
+ "negative": 1,
+ "correct_selection": 1,
+ "correct_refusal": 0
+}
+FAIL score planned denominator mismatch
+{
+ "checks_failed": 3,
+ "notes": [],
+ "settled_cny": "0.000336000",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 0,
+ "not_run": 1,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 0,
+ "correct_refusal": 0
+}
+FAIL events.jsonl has a torn tail
+FAIL unpaired attempts: started=0 finished=1
+FAIL attempt ids are not paired in order
+{
+ "checks_failed": 2,
+ "notes": [
+  "prompt_tokens: 0 of 0 attempts unreported; unknown is not zero",
+  "completion_tokens: 0 of 0 attempts unreported; unknown is not zero",
+  "prompt_cache_hit_tokens: 0 of 0 attempts unreported; unknown is not zero",
+  "prompt_cache_miss_tokens: 0 of 0 attempts unreported; unknown is not zero"
+ ],
+ "settled_cny": "0",
+ "unknown_attempts": 0,
+ "planned": 1,
+ "finished": 0,
+ "not_run": 1,
+ "positive": 1,
+ "negative": 0,
+ "correct_selection": 0,
+ "correct_refusal": 0
+}
+FAIL unpaired attempts: started=1 finished=0
+FAIL attempt ids are not paired in order
